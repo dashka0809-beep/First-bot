@@ -18374,5 +18374,325 @@
   "https://www.who.int/news/item/24-08-2020-172-countries-and-multiple-candidate-vaccines-engaged-in-covid-19-vaccine-global-access-facility": {
     "title": "172 улс орон болон олон тооны туршилтын вакцинууд COVID-19-ийн вакциныг дэлхий дахинд хүргэх хөтөлбөрт хамрагдсан",
     "summary": "CEPI-ийн дэмжлэгтэй есөн вакцин нэр дэвшигч нь COVAX санаачилгын нэг хэсэг бөгөөд үүнээс гадна есөн нэр дэвшигчийг үнэлж байгаа бөгөөд одоогоор COVAX-аар судалгаа, хөгжлийн (R&D) санхүүжилт авч буй бусад үйлдвэрлэгчидтэй худалдан авалтын талаар ярилцаж байна. Энэ нь COVAX-д..."
+  },
+  "https://github.com/pocketbase/pocketbase/issues/7872": {
+    "title": "PocketBase нь GitHub-ээс гарсан",
+    "summary": "Сэтгэгдлүүд"
+  },
+  "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks": {
+    "title": "Audible нь худалдаж авсан аудио номын татаж авах сонголтыг устгасан",
+    "summary": "Сэтгэгдлүүд"
+  },
+  "https://tinysfo.com/": {
+    "title": "HN-ийг харуулах: Би SFO-ийн жижигхэн хуулбарыг хийсэн",
+    "summary": "Сэтгэгдлүүд"
+  },
+  "https://blog.jsbarretto.com/post/understanding": {
+    "title": "Юу болж байгааг ойлгохын ач холбогдол",
+    "summary": "Сэтгэгдлүүд"
+  },
+  "https://remy.wang/blog/lua-ql.html": {
+    "title": "Lua нь क्वेри хэл",
+    "summary": "Сэтгэгдлүүд"
+  },
+  "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing": {
+    "title": "Gmail-ийн \"Ингэж илгээх\" функц 2027 оны 1-р сард дуусна",
+    "summary": "Сэтгэгдлүүд"
+  },
+  "https://xinyadu.github.io/blog/claude-code-sabotage.html": {
+    "title": "Даалгаврын хүрээ нь Claude Code-ийн ажиллах байдалд өөрчлөлт оруулдаг уу? Урьдчилсан судалгаа",
+    "summary": "Сэтгэгдлүүд"
+  },
+  "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/": {
+    "title": "Компьютерийн өвчин (2020)",
+    "summary": "Сэтгэгдлүүд"
+  },
+  "https://github.com/Zabaca/peat": {
+    "title": "HN-ийг харуулах: Peat, Neon-ийн сервергүй Postgres-ийн хувилбар, Postgres 18 ба 19 дээр",
+    "summary": "Сэтгэгдлүүд"
+  },
+  "https://twitter.com/TimSweeneyEpic/status/2126682647862862063": {
+    "title": "Загварын чадавхийг чимээгүйгээр доройтуулах нь саботаж юм",
+    "summary": "Сэтгэгдлүүд"
+  },
+  "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/": {
+    "title": "Иран улс АНУ-ын эсрэг цэргийн ажиллагаанд Starlink-ийг ашигласан гэсэн мэдээлэл байна.",
+    "summary": "SpaceX-ийн Гүйцэтгэх захирал Илон Маск үүнийг мэдсэн үедээ тийм ч таатай байгаагүй бололтой."
+  },
+  "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/": {
+    "title": "Антропик нь Клод \"ажилд саад учруулахаар сургагдсан\" гэдгийг үгүйсгэж байна",
+    "summary": "Антропик компани нь өөрийн чатбот Клод тодорхой төрлийн ажлыг саатуулж байна гэсэн буруутгалыг арилгахыг оролдож байна."
+  },
+  "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/": {
+    "title": "OpenAI-ийн шинэ эсрэг нэхэмжлэлд Apple-ийг \"нийлүүлэгчдэд хууль бусаар дарамт учруулсан\" гэж буруутгаж байна",
+    "summary": "Энэ зун Apple OpenAI-д нэхэмжлэл гаргасны дараа OpenAI өөрийн эсрэг нэхэмжлэл гаргасан."
+  },
+  "https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/": {
+    "title": "Энэхүү шинэ спортын аппликейшн нь тусгайлан эмэгтэйчүүдийн спортод зориулагдсан болно",
+    "summary": "Шинэ спортын аппликэйшн нь фэнүүдийн эмэгтэйчүүдийн спортод оролцох арга замыг жинхэнэ мөнгөөр мөрийцөхгүйгээр өөрчлөхийг зорьж байна."
+  },
+  "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/": {
+    "title": "Sakana AI-ийн Гүйцэтгэх захирал өөрсдийн бүтээсэн загварууд нь зөвхөн Японы үндэсний аюулгүй байдлаас илүүтэй ач холбогдолтой гэж хэлж байна.",
+    "summary": "Sakana AI нь Японы аж үйлдвэрийн өрсөлдөх чадварыг дотоодын хиймэл оюун ухааны загваруудаар бэхжүүлэхийг зорьж байна."
+  },
+  "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas": {
+    "title": "Бараг бүх гайхалтай Хар Баасан гарагийн хямдрал одоо ч хүчин төгөлдөр байна",
+    "summary": "Хар Баасан гарсан өнгөрчээ, гэхдээ энэ нь та хямдралыг алдсан гэсэн үг биш. Тийм биш ээ. Өчигдрийн бараг бүх хямдрал одоо ч хүчин төгөлдөр хэвээр байгаа ч зарим жижиглэнгийн худалдаачид Ням гарагийн өглөө эрт болоход хямдралаа дуусгахаар төлөвлөж байна. Үнэн шүү, таны сонирхож байсан дууссан хямдралууд дахин..."
+  },
+  "https://www.theverge.com/gadgets/1044073/govee-permanent-outdoor-lights-2-black-friday-2026-deal-sale": {
+    "title": "Govee-ийн ухаалаг гадна гэрэлтүүлэг баярын өмнөхөн 30 хувийн хөнгөлөлттэй боллоо",
+    "summary": "Хэрэв та баярын өдрүүдэд чимэглэл хийж эхэлж байгаа бол Govee-ийн 50 футын Байнгын Гадна Гэрэл 2 нь одоогоор Amazon болон Govee-д Хар Баасан гарагийн үнээр 125.99 доллар ($54 хөнгөлөлттэй) буюу одоог хүртэлх хамгийн хямд үнээр худалдаалагдаж байна. Хэрэв танд илүү урт гэрэл хэрэгтэй бол 100 футын гэрэл нь 179.99 доллар болж буурсан (..."
+  },
+  "https://www.theverge.com/gadgets/1045324/tech-girlies-press-on-nail-sets-accessories-black-friday": {
+    "title": "Гайхалтай хумсны тухай техник технологийн охидын Хар Баасан гарагийн гарын авлага",
+    "summary": "Та сүүлийн хэдэн жилийн хугацаанд The Verge-ийн бүтээгдэхүүний зураг дээр зарим нэг загварлаг наадаг хумсыг анзаарсан байх. Би үүнийг хэлж байгаа нь та нарын зарим нь бичлэгүүд дээр сэтгэгдэл бичиж, эдгээр хумсыг хаанаас авдаг вэ гэж асуусан учраас юм. Хариулт: Би тэдгээрийг Хар Баасан гараг, Кибер Даваа гараг гэх мэт янз бүрийн худалдааны баярын өдрүүдэд бөөнөөр нь худалдаж авдаг..."
+  },
+  "https://www.theverge.com/entertainment/1045450/people-are-pissed-about-shrek-5s-new-look": {
+    "title": "Хүмүүс Шрек 5-ын шинэ төрхөнд уурлаж байна",
+    "summary": "Өнөө өглөө \"Шрэк 5\"-ын шинэ тийзер X дээр нийтлэгдсэн бөгөөд олон шүтэн бишрэгчид дүрүүдийн сонгодог төрхөнд оруулсан өөрчлөлтүүдэд тийм ч сэтгэл хангалуун бус байна. Зургадугаар сард тизер гарсан үед хүмүүс илүү орчин үеийн хөдөлгөөнт дүрслэлийн хэв маягийн талаар аль хэдийн гомдоллож байсан. Гэхдээ өнөөдрийн нийтлэлд өргөтгөсөн жүжигчдийн бүрэлдэхүүнийг харуулсан..."
+  },
+  "https://www.theverge.com/gadgets/1042303/birdbuddy-nook-home-smart-bird-feeders-black-friday-2026-deal-sale": {
+    "title": "Birdbuddy-ийн хамгийн сүүлийн үеийн ухаалаг тэжээгчүүд Хар баасан гарагийн хямдралтай үнээрээ хэвээр байна",
+    "summary": "Хэрэв та өөрийн хойд талбайд ямар далавчтай зочид ирж байгааг гайхаж байсан бол цаашид гайхах хэрэггүй, учир нь Birdbuddy-ийн ухаалаг тэжээгчдийн бүх цуврал Хар Баасан гарагийн хямдралтай байгаа бөгөөд үүнд саяхан гарсан Nook болон Home загварууд багтаж байна. Таны сонгох хэд хэдэн сонголт байгаа ч манай..."
+  },
+  "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera": {
+    "title": "Samsung нь таны аль хэдийн дарсан зургуудын өнцгийг өөрчлөх функцийг туршиж байна",
+    "summary": "Android Authority нь One UI 9.5-ын бета хувилбараас Recompose гэх функцтэй холбоотой кодыг олсон бөгөөд энэ нь таныг зураг авасны дараа өнцгийг нь өөрчлөх боломжийг олгож магадгүй юм. Энэ код нь Samsung-ийн Photo Editor аппликэйшний нэг хэсэг бөгөөд одоо байгаа Move хэрэгсэл дээр суурилсан. Хэрэглэгчид ...-г сольж чадна."
+  },
+  "https://www.theverge.com/gadgets/1044906/nimble-sharepower-portable-charger-black-friday-2026-deal-sale": {
+    "title": "Та одоо Nimble-ийн хувааж болох 10,000мАч-ын хүчин чадалтай цэнэглэгчээс 20 долларын хөнгөлөлттэй худалдаж авах боломжтой.",
+    "summary": "Хар Баасан гарагийн урт удаан үргэлжилсэн урамшууллын ачаар Nimble-ийн 10,000 мАц-ийн SharePower зөөврийн цэнэглэгчийг Nimble болон Amazon (Prime гишүүдэд зориулсан) -аас 59.96 доллараар (20 долларын хөнгөлөлттэй) худалдаж авах боломжтой бөгөөд энэ нь ухаалаг цэнэглэгч төхөөрөмжийн бидний харсан хамгийн хямд үнэ юм. Хөнгөлөлт нь дөрвөн өнгөнд ч мөн хамаарна..."
+  },
+  "https://www.theverge.com/gadgets/1042667/google-pixel-11-pro-xl-10a-black-friday-2026-deal-sale": {
+    "title": "Та тэргүүлэх утаснуудын өмнөх үнээр Pixel 11 Pro-г худалдаж авах боломжтой",
+    "summary": "RAM-ын хямралаас өмнө та шинэ, өндөр зэрэглэлийн утсыг 1,000 доллараас хамаагүй хямдаар худалдаж авах боломжтой байсан. Тэр өдрүүд өнгөрсөн бөгөөд одоо тэргүүлэх утаснуудын үнэ мянгаас эхэлж байна. Хагасаар нь нугалах боломжтой утсанд үүнээс хоёр дахин их мөнгө зарцуулж болохыг дурдах ч үгүй юм. Гэхдээ цагийг түр зуур эргүүлж үзье..."
+  },
+  "https://www.theverge.com/gadgets/1045251/what-verge-readers-bought-black-friday": {
+    "title": "Хар Баасан гарагийн үеэр Verge-ийн бусад уншигчид юу худалдаж авсныг эндээс үзнэ үү",
+    "summary": "Бид одоо хүртэл Хар Баасан гарагийн үеэр гайхалтай гэж боддог олон хямдралыг танилцуулсан боловч уншигчид заримд нь бусдаас илүү татагдсан байна. Үнэ нь гол хүчин зүйл гэдэг нь гайхах зүйл биш ч, баярын өдрүүдэд зарим хүмүүс юу юунаас илүү шинэлэг зүйлд илүү анхаардаг. Тэд зүгээр л ямар нэгэн зүйл бэлэглэхийг хүсдэг..."
+  },
+  "https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices": {
+    "title": "Цагдаа нар Энэтхэг дэх Метагийн оффисын гадна жагсагчдыг усан буугаар шүршсэн гэсэн мэдээлэл байна",
+    "summary": "Reuters агентлагийн мэдээлснээр, Энэтхэгийн Харьяна мужийн цагдаа нар Мета компанийн оффисын гадна жагсаж буй сөрөг хүчний Конгресс намын эсэргүүцэгчдийн эсрэг ус цацагч буу ашиглажээ. Энэхүү жагсаал нь Ерөнхий сайдын шахалтад автсан гэж Мета компанийг буруутгасан тус намын залуучуудын салбарын хамгийн сүүлийн үеийн жагсаал юм..."
+  },
+  "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcV9zcFNSVVJsY0hadEd4cVJnSWljOGgyZHNQNXV0WUZJWmEwUlptRWlrVzBvNVdFVjM4QmRqNURXMU15SF9FNG9sV0ZkWEktQlZJWHBINUZpZkN2Nk9fa3daSG5KTzdodmNrbDd0eXFkTWdSd3NyNEE2QWlXc1JXaEtuNnlURnYtcXdMazhJbU9tOUlmWkE?oc=5": {
+    "title": "Антропик Клод нь \"ажилд саад учруулахаар сургагдсан\" гэдгийг үгүйсгэж байна - TechCrunch",
+    "summary": "Антропик нь Клод \"ажлыг саатуулахаар сургагдсан\" гэдгийг үгүйсгэж байна  TechCrunch"
+  },
+  "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTm5iaGEzcFZVb2hNZnJjOXJ3OVJ4SDAyRXFsZnJjejJWTU5saWNEczNXM2syUUdidkNCZ0dnTkI3VUJjTDVreDUwbk9yT21nVDRfTFNjSTZ6NXdTYjF0VVlwczVRRjNsRUVSTU5XQjd6YUpVWkVVNFp6MWhQTG5mWUNzMXNtYXllbW92MUtQcko2cC0yUEZDc2R2dFk3OGduN3c?oc=5": {
+    "title": "Урьдчилсан таамаглал: Энэ бол Anthropic-ийн хувьцааны 1 жилийн дараах үнэ - Yahoo Finance",
+    "summary": "Урьдчилсан таамаглал: Энэ бол Anthropic-ийн хувьцааны 1 жилийн дараах үнэ  Yahoo Finance"
+  },
+  "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE91blh2eENvd0hsR25fTlhrSkktUlc3djUxb3NYdGo2dm1maGJfZlhvU3NhSS1rWk45WDczZnpiUzVrOEFWVVA1aDRfSXo3YkpfY0RuSzdESDVlU1FqN1VBV1N3Mm5ZdTQ?oc=5": {
+    "title": "Бидний Мессеж API-г Rust руу шилжүүлэх - Anthropic",
+    "summary": "Бидний Мессеж API-г Rust  Anthropic руу шилжүүлэх"
+  },
+  "https://news.google.com/rss/articles/CBMimAFBVV95cUxQODAyVUJmYWRCeGNYSmZCM2RSckRZTHhxSVRUYmc0bzJQWF82Mnd2LUlPVVUwNnZ4eTRLZm9vM0tfTm5VVF81dmRwY1RGdEFpSGZGa3ZJcFNjSXZzdm91V3V6Q0N5eTJwWHAtZjYwNWY3ZkFVZmR5SlRvcDQ4RGlxSW8tWmc1X0VxUmgxdjVQeW1GTWxKZDhmRg?oc=5": {
+    "title": "Anthropic-д хөрөнгө оруулсан 1,000 доллар 2030 он гэхэд ийм үнэ цэнэтэй байж магадгүй - The Motley Fool",
+    "summary": "Anthropic-д хөрөнгө оруулсан 1,000 доллар 2030 он гэхэд хэдэн доллар болох вэ  The Motley Fool"
+  },
+  "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVGVSMUl4d1BvblJWU0R6dEI0VnJrSU1qYmZWNnJkZXZ6N0QyM09idk5nVWhTZWstUXFMQ1JyUUM3eFY0b05VUWpmMWxtZjh5VjVJUjNmZThCM3laak14X2ZZWmtXM0ktbVFXV214UkNSb2pUeEFfYUIwbWpTSG93Y1drbFJPRVd0QmJ4clUySU5VeC1KWEpqRXlBaGY?oc=5": {
+    "title": "Антропикийн хувьд түүхийн сэрэмжлүүлгийн хичээл - Экономист",
+    "summary": "Anthropic-д зориулсан түүхийн сэрэмжлүүлгийн хичээл  The Economist"
+  },
+  "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQYmZyRHN4OGd2MXRVQnh6cVFwOFdaTzU0aG5PdXhzY1k3bVJQT0NGbTVQYkhJb08zUW5IRXgtSnhSUTBGdVFJYkM3ZEdxcnUzNlRDZ2N5SkR6b3BMT0dZLVA5am4xMjFOUmVaYlhvbjIxSFlxZkNFVlkwQTZCcTdFek1JcFBVd0hVTWx3OUlpc28wd2Zac2x6OC0xNi01TmFQdEJLbHpwZzlIX2g3aGVpZWlTNU41YjExWlZyaERrc2FWQ2RhVWJyTUx1bEFYQWJiTDdUTU1OYk1ndEQxRVE?oc=5": {
+    "title": "Anthropic компани IPO-гоор 81 тэрбум доллар босгож байхад, хүндэтгэмжт Ал Шарптон хиймэл оюун ухааны эдийн засгийн оролцоог хангахыг хүсэж байна - Forbes",
+    "summary": "Anthropic компани IPO-гоор 81 тэрбум доллар босгож байхад, хүндэтгэмжт Ал Шарптон хиймэл оюун ухааны эдийн засгийн оролцоог хангахыг хүсэж байна  Forbes"
+  },
+  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPb0pyWndTN2d0MkpuNlBaQXFQS3g3Z0cwWHRVY281ck1FaTRGNnFLUTFRWC10b1NFRmZqSjVXX2NlRHRRY0FaVlVzcmlaUWdIQmgzQklyQjJxNElqM2xMS3ByV0JOaWh5WWRydnVsSllPTlQ0VVpfbjJhcmJWVlVYeU5raWEzc0Zq?oc=5": {
+    "title": "Anthropic-ийн хувьцааны анхны гараа нь технологийн стартап компаниудад хохирол учруулж магадгүй - The New York Times",
+    "summary": "Anthropic-ийн хувьцааны анхны гаралт нь технологийн стартап компаниудад хохирол учруулж болзошгүй  The New York Times"
+  },
+  "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWXhBYnBEVUY4cXdmOWtsSXlUbktvN1dkYUJkU1dRc2Mya0JFakRzMDZMVnpyTHJ2amxfdHF4S0w3VUFwdFl4YjRFaXhXZ3h2WXFOODdLTFRZUEREOEVfXy1BT2ZMTXpEXzhsb19hakpSbG9Oc1VQejY0Rlg3ckZHS29zNWxhQThiZ0Fjem1xRGdldw?oc=5": {
+    "title": "Антропикийн соёлын мөргөлдөөний дотор: Үнэнч итгэгчид, Үр дүнтэй буянлагчид, IPO-д найдагчид - Fortune",
+    "summary": "Anthropic-ийн соёлын зөрчилдөөний дотор: Үнэнч итгэгчид, Үр дүнтэй буянлагчид, IPO-д найдагчид  Fortune"
+  },
+  "https://www.bloomberg.com/news/audio/2026-11-29/netanyahu-offers-unity-deal-wpt-iran-used-starlink-against-us": {
+    "title": "Нетаньяху нэгдлийн гэрээ санал болгов: WPT: Иран улс АНУ-ын эсрэг Старлинк ашигласан",
+    "summary": "Эх сурвалж: Bloomberg, 5:35"
+  },
+  "https://www.bloomberg.com/news/audio/2026-11-29/netanyahu-s-offer-wpt-iran-used-starlink-in-attacks-against-us": {
+    "title": "Нетаньяхугийн санал, WPT: Иран АНУ-ын эсрэг халдлагад Starlink-ийг ашигласан",
+    "summary": "Эх сурвалж: Bloomberg, 5:15"
+  },
+  "https://www.bloomberg.com/news/audio/2026-11-28/netanyahu-offers-unity-deal-wpt-iran-used-starlink-against-us-mx10wufr": {
+    "title": "Нетаньяху нэгдлийн гэрээ санал болгов, WPT: Иран АНУ-ын эсрэг Старлинк ашигласан",
+    "summary": "Эх сурвалж: Bloomberg, 4:31"
+  },
+  "https://www.bloomberg.com/news/audio/2026-11-28/netanyahu-offers-unity-deal-wpt-iran-used-starlink-against-us": {
+    "title": "Нетаньяху нэгдлийн гэрээ санал болгов. WPT: Иран АНУ-ын эсрэг Старлинк ашигласан",
+    "summary": "Эх сурвалж: Bloomberg, 5:10"
+  },
+  "https://www.bloomberg.com/news/audio/2026-11-28/netanyahu-s-offer-wpt-iran-used-starlink-in-attacks-against-us": {
+    "title": "Нетаньяхугийн санал, WPT: Иран АНУ-ын эсрэг халдлагад Starlink-ийг ашигласан",
+    "summary": "Эх сурвалж: Bloomberg, 5:02"
+  },
+  "https://www.bloomberg.com/news/audio/2026-11-28/netanyahu-offers-to-step-aside-5-0-los-angeles-earthquake-more": {
+    "title": "Нетаньяху албан тушаалаасаа огцрох санал тавилаа, Лос Анжелест 5.0 магнитудын хүчтэй газар хөдлөлт боллоо, Бусад",
+    "summary": "Эх сурвалж: Блумберг, 4:50"
+  },
+  "https://www.bloomberg.com/news/audio/2026-11-28/netanyahu-to-let-eisenkot-serve-as-pm-us-power-outages-more": {
+    "title": "Нетаньяху Эйзенкотыг Ерөнхий сайдаар ажиллуулах, АНУ-ын цахилгаан тасрах, бусад",
+    "summary": "Эх сурвалж: Bloomberg, 0:00"
+  },
+  "https://www.bloomberg.com/news/articles/2026-11-28/paris-airport-unions-call-for-strike-before-christmas-over-pay": {
+    "title": "Парисын нисэх онгоцны буудлын үйлдмэрчний эвлэлүүд цалингийн асуудлаар Зул сарын баярын өмнө ажил хаялт зарлалаа",
+    "summary": "Парисын нисэх онгоцны буудлуудын ажилчдыг төлөөлсөн хоёр үйлдвэрчний эвлэл цалингийн шаардлага тавьж, 12-р сарын 17-ноос 20-ны өдрүүдэд ажил хаялт зарласан тухай мэдэгдсэн байна."
+  },
+  "https://www.bloomberg.com/news/audio/2026-11-28/postponed-macy-s-parade-underway-east-coast-power-outages-more": {
+    "title": "Хойшлогдсон Мэйсигийн парад эхэллээ, Зүүн эрэгт цахилгаан тасарч байна, Бусад",
+    "summary": "Эх сурвалж: Bloomberg, 5:54"
+  },
+  "https://www.bloomberg.com/news/newsletters/2026-11-28/norse-atlantic-is-the-latest-airline-victim-of-surging-jet-fuel-prices": {
+    "title": "Норс Атлантик нь онгоцны түлшний үнэ өсөлтийн хамгийн сүүлийн хохирогч агаарын тээврийн компани юм",
+    "summary": "Өртөг өндөр байгаа нь салбарт сөргөөр нөлөөлж байгаа тул Норс Атлантик нь дампуурлын өргөдөл гаргасан хамгийн сүүлийн компани боллоо."
+  },
+  "https://www.entrepreneur.com/building-a-business/i-run-a-marketing-agency-heres-where-founders-go-wrong-when-they-copy-big-brands": {
+    "title": "Би маркетингийн агентлаг удирддаг. Үүсгэн байгуулагчид том брэндүүдийг хуулбарлахдаа ямар алдаа гаргадгийг эндээс харж болно.",
+    "summary": "Өрсөлдөгчийн сурталчилгааны кампанит ажлыг дагаснаар үнэндээ түүнийг амжилттай болгосон ажлыг орхигдуулдаг: эхлээд байр сууриа эзлэх, мессеж, сувгуудыг зөв тодорхойлох."
+  },
+  "https://www.entrepreneur.com/building-a-business/the-ai-setup-so-powerful-you-give-it-a-million-dollar-goal-instead-of-a-prompt": {
+    "title": "Зааварчилгааг дагахын оронд сая долларын бизнесийн зорилгод хүрэхэд чиглэсэн хиймэл оюун ухааны агентуудыг хэрхэн тохируулах вэ",
+    "summary": "Хиймэл оюун ухаанаар ажилладаг нэг хүний бизнесийн шинэ төрөл гарч ирж байна — энэ нь асуудлыг илрүүлж, өөрийн хиймэл оюун ухааны багийг дайчилж, орлогын өндөр зорилтуудыг биелүүлэх боломжтой."
+  },
+  "https://www.entrepreneur.com/building-a-business/a-bigger-business-isnt-automatically-a-better-one-heres-what-to-ask-before-scaling": {
+    "title": "Том бизнес нь автоматаар илүү сайн байдаггүй. Өргөтгөхөөс өмнө асуух зүйлс энд байна.",
+    "summary": "Бизнесийг өргөжүүлэх гэдэг нь зөвхөн илүү олон хүнийг ажилд авах, орлогыг нэмэгдүүлэх тухай биш юм. Өсөлт нь менежментийн шинэ сорилтууд, үйл ажиллагааны нарийн төвөгтэй байдал, үйлчлүүлэгчдээ алдах эрсдэлийг дагуулдаг."
+  },
+  "https://www.entrepreneur.com/business-news/tech/stop-building-ai-into-your-product-let-your-customers-bring-their-own": {
+    "title": "Бүтээгдэхүүндээ хиймэл оюун ухаан нэмж оруулахаа зогсоо. Үйлчлүүлэгчдэдээ өөрсдийнхөө хиймэл оюун ухааныг ашиглах боломжийг олго.",
+    "summary": "Таны B2B үйлчлүүлэгчид аль хэдийн хиймэл оюун ухааны туслахын төлөө төлбөр төлдөг. \"Өөрийн агентаа авчир\" нь танд түүнтэй өрсөлдөхын оронд түүнтэй холбогдох боломжийг олгодог."
+  },
+  "https://www.entrepreneur.com/building-a-business/how-to-finance-your-businesss-next-stage-of-growth": {
+    "title": "Бизнесийнхээ дараагийн өсөлтийн үе шатыг хэрхэн санхүүжүүлэх вэ",
+    "summary": "Зөв санхүүжилтийн стратеги нь өргөтгөлийг санхүүжүүлж, эрсдлийг тэнцвэржүүлж, уян хатан байдлыг хадгалж, хөрөнгө оруулагчид болон компанид тодорхой давуу талуудыг бий болгодог."
+  },
+  "https://www.entrepreneur.com/business-news/your-career-is-probably-ignoring-your-strongest-leadership-training-community": {
+    "title": "Таны карьер магадгүй таны хамгийн хүчтэй манлайллын сургалтыг үл тоомсорлож байна: Олон нийт",
+    "summary": "Олон нийтийн оролцоо нь манлайллын ур чадвар, мэргэжлийн холбоо, карьерын боломжуудын хүчирхэг эх үүсвэр байж болно. Мэргэжилтнүүд олон нийтийн туршлагаа үнэлж, жинхэнэ харилцаа тогтоож, дэмжлэг хүсэх хүсэлтээ тодорхой илэрхийлснээр одоо байгаа..."
+  },
+  "https://www.entrepreneur.com/business-news/how-to-build-influence-without-waiting-for-authority": {
+    "title": "Эрх мэдэл хүлээлгүйгээр нөлөөллийг хэрхэн бий болгох вэ",
+    "summary": "Нөлөө бүхий байдлыг бий болгохын тулд удирдагчийн албан тушаал эсвэл ажлын өндөр үр дүн гаргахаас илүү зүйл шаардлагатай. Мэргэжилтнүүд харилцаа тогтоож, нотолгоо цуглуулж, итгэл хүлээж, санаачилга гаргаснаар шийдвэр гаргахад нөлөөлж, утга учиртай өөрчлөлт бий болгож, удирдах албан тушаалд томилогдохоос өмнө өөрсдийгөө удирдагч болгон бэхжүүлж чадна..."
+  },
+  "https://www.bloomberg.com/news/articles/2026-11-29/options-show-skepticism-in-world-s-best-stock-market-this-month": {
+    "title": "Опционууд энэ сард дэлхийн шилдэг хөрөнгийн зах зээлд эргэлзээ төрүүлж байна",
+    "summary": "Энэтхэгийн хөрөнгийн зах зээл дахин хүчтэй өсөж байна. Гэхдээ гадаргууны доор худалдаачид болгоомжтой байгаагийн шинж тэмдгүүдийг харуулж байна."
+  },
+  "https://www.bloomberg.com/news/articles/2026-11-29/korean-stocks-116-run-gives-way-to-a-bust-with-few-parallels": {
+    "title": "Солонгосын хувьцааны 116%-ийн өсөлт нь цөөн тохиолдолтой уналтад хүргэж байна",
+    "summary": "Байнгын тогтворгүй байдалтай хөрөнгийн зах зээлийн ертөнцөд ч гэсэн 2026 онд Коспи-гийн нэг жилийн дотор өсч, унасан хэмжээнд цөөн тооны жишиг индексүүд өсч, унасан байдаг."
+  },
+  "https://www.bloomberg.com/news/articles/2026-11-28/brazil-s-police-arrests-banker-with-ties-to-banco-master-case": {
+    "title": "Бразилийн цагдаа нар Банко Мастерын хэрэгтэй холбоотой банкны ажилтныг баривчилжээ",
+    "summary": "Энэ асуудлыг сайн мэддэг нэгэн хүний хэлснээр Бразилийн Холбооны цагдаагийн газар \"Banco Master SA\"-ийн хуучин түншийг \"Compliance Zero\" хэрэгт холбогдуулан баривчилжээ."
+  },
+  "https://www.bloomberg.com/news/articles/2026-11-28/israeli-arab-leader-indicates-he-sees-hamas-as-a-terrorist-group": {
+    "title": "Израилийн Араб удирдагч Хамасыг террорист бүлэг гэж үзэж байгаагаа илэрхийлэв",
+    "summary": "Израилийн Араб Раам намын дарга Мансур Аббас телевизийн ярилцлагад өгсөн ярилцлагадаа Гади Эйзенкотын засгийн газрыг байгуулах, Ерөнхий сайд Бенжамин Нетаньяхуг огцруулах оролдлогын дэвсгэр дээр Хамасыг террорист байгууллага гэж үзэж байгаагаа илэрхийлсэн байна."
+  },
+  "https://www.bloomberg.com/news/videos/2026-11-28/bloomberg-this-weekend-11-28-2026-video": {
+    "title": "Баярын худалдаа хийх хамгийн завгүй амралтын өдөр",
+    "summary": "Зах зээл хаагдахад мэдээ зогсдоггүй. Хөтлөгч Дэвид Гура, Кристина Руффини, Лиза Матео нар Нью-Йоркоос шууд дамжуулан амралтын өдрүүдийн хамгийн том мэдээнд тодорхой байдал, нөхцөл байдал, бага зэрэг хошин шог оруулж өгдөг. Walmart-ын худалдааны ерөнхий менежер Жюли Барбер, \"Водкагийн улс төр\" номын зохиогч Марк Лоренс Шр..."
+  },
+  "https://www.bloomberg.com/news/articles/2026-11-28/nigeria-central-bank-plans-2027-launch-of-repo-and-swap-markets": {
+    "title": "Нигерийн Төв банк 2027 онд репо болон своп зах зээлийг нээхээр төлөвлөж байна",
+    "summary": "Нигерийн төв банк нь ликвид байдлын менежментийг бэхжүүлж, бодлогын шийдвэрүүдийн дамжуулалтыг сайжруулах зорилгоор 2027 оны эхний улиралд репо болон шөнийн индексийн своп зах зээлийг нээхээр зорьж байна."
+  },
+  "https://www.bloomberg.com/news/videos/2026-11-28/travel-demand-holds-despite-higher-prices-video": {
+    "title": "Үнэ өндөр байгаа хэдий ч аялалын эрэлт тогтвортой байна",
+    "summary": "Аялагчид 2027 он руу орж ирэхэд онгоцны тийз, зочид буудлын үнэ өндөр байх болно. Учир нь эрэлт их байгаа нь аяллын хөлөг онгоцны аяллыг нэмэгдүүлж байгаа бөгөөд аяллын хэв маягийн өөрчлөлт нь сэдэвчилсэн цэцэрлэгүүдэд дарамт учруулж байна. Энэ амралтын өдрүүдэд Bloomberg-ийн Bloomberg Intelligence-ийн ахлах зээлийн шинжээч Жоди Лури болон нисэх, аялал жуулчлалын сэтгүүлч..."
+  },
+  "https://www.bloomberg.com/news/videos/2026-11-28/higher-prices-test-holiday-shoppers-video": {
+    "title": "Өндөр үнэ нь баярын худалдан авагчдыг шалгаж байна",
+    "summary": "Энэ улиралд баярын худалдаа өсөх төлөвтэй байгаа ч инфляцийн улмаас худалдан авагчид илүү их бараа худалдаж авалгүйгээр илүү их мөнгө зарцуулах магадлалтай бөгөөд үнэ цэнэ, тав тухтай байдал нь гол хүчин зүйл хэвээр байна. Энэ амралтын өдрүүдэд Bloomberg-ийн Bloomberg Intelligence-ийн жижиглэн худалдааны ахлах шинжээч Пунам Гоял хөтлөгч Дав..."
+  },
+  "https://www.bloomberg.com/news/articles/2026-11-28/india-s-sebi-weighs-exchange-platform-for-pre-ipo-shares": {
+    "title": "Энэтхэгийн SEBI нь IPO-ийн өмнөх хувьцааны биржийн платформыг үнэлж байна",
+    "summary": "Энэтхэгийн зах зээлийн зохицуулагч байгууллага нь анх удаагаа олон нийтэд хувьцаагаа гаргаж буй компаниудын хувьцааны саарал зах зээлийг хянах хүчин чармайлтын нэг хэсэг болгон тусгайлан зориулсан арилжааны платформыг боловсруулж байна."
+  },
+  "https://www.bloomberg.com/news/articles/2026-11-28/modi-nears-majority-needed-to-increase-india-s-parliament-seats": {
+    "title": "Моди Энэтхэгийн парламентын суудал нэмэгдүүлэхэд шаардлагатай олонхийн дэмжлэгт ойртлоо",
+    "summary": "Энэтхэгийн парламентын хэмжээг өргөтгөх маргаантай хуулийг батлахад Ерөнхий сайд Нарендра Модигийн засгийн газар улам ойртлоо. Учир нь бүс нутгийн сөрөг хүчний нэгэн нам уг хуулийг дэмжихээ мэдэгдсэн байна."
+  },
+  "https://www.ft.com/content/260cdf2f-f878-4b00-9ea3-5253d7697d13?syn-25a6b1a6=1": {
+    "title": "Тэтерт нууцаар хувьцаа эзэмшдэг Оросын тэрбумтан",
+    "summary": "Бага мэдэгддэг венчур хөрөнгө оруулагч Виталий Безродных нь хувийн крипто аваргад эрт хөрөнгө оруулалт хийсэн хүн юм."
+  },
+  "https://www.ft.com/content/c9de05b8-0916-436a-87fc-40337067b0d2?syn-25a6b1a6=1": {
+    "title": "Хиймэл оюун ухааны агентууд том бизнес рүү орж ирж байна",
+    "summary": "Энэ технологи нь хамаагүй их өрсөлдөөнийг бий болгож магадгүй юм. Гэхдээ хэрэглэгчид хэт их зүйл өгөхөөс болгоомжилдог"
+  },
+  "https://www.ft.com/content/7b8a9115-6d0a-4678-ac78-7fda5b8b7217?syn-25a6b1a6=1": {
+    "title": "Хятадын ногоон эрчим хүчний худалдааны хувьсгал",
+    "summary": "Бээжин нарны болон салхины эрчим хүчийг бодит цаг хугацаанд арилжаалах, нүүрсний хэрэглээг бууруулах үндэсний зах зээл байгуулж байна"
+  },
+  "https://www.ft.com/content/322f3ecd-f513-45aa-9b2f-adf63e104638?syn-25a6b1a6=1": {
+    "title": "\"Зөвхөн Америкт\" болон бусад сайн худал үгс",
+    "summary": "Олон янзын нийгэмд бүрэн бүтэн байдлаа хадгалахын тулд эрхэмсэг домог хэрэгтэй байдаг"
+  },
+  "https://www.ft.com/content/f9c4da80-cc2c-4b0b-b083-b7acd0337790?syn-25a6b1a6=1": {
+    "title": "Иран улс Хормузын хоолойгоор дамжих хөдөлгөөнийг зогсоохын тулд ижил хөлөг онгоцыг хоёр удаа цохиж байна",
+    "summary": "Сүүлийн хоёр сарын хугацаанд дор хаяж зургаан хөлөг онгоц \"хоёр удаагийн цохилтын\" хохирогч болсон байна."
+  },
+  "https://www.ft.com/content/57795d58-2b9e-45cb-81e3-6c63aee434a4?syn-25a6b1a6=1": {
+    "title": "АНУ-ын цэргийнхэн RAF баазад нисгэгчгүй онгоцны довтолгоог няцаав",
+    "summary": "Энэ сарын эхээр Саффолк дахь RAF Лейкенхит дэх осолтой холбоотой шинэ дэлгэрэнгүй мэдээлэл гарч ирлээ"
+  },
+  "https://www.ft.com/content/26da81df-9d4c-48d4-b72b-081090948649?syn-25a6b1a6=1": {
+    "title": "Нетаньяху Эйзенкотод их эвслийн саналын хүрээнд Ерөнхий сайдаар анх удаа ажиллахыг санал болгов",
+    "summary": "Израилийн Ерөнхий сайд сонгуулийн үр дүн тодорхойгүй байгаа тул эрх мэдлээ хадгалахын тулд өрсөлдөгчдөө боломжит зөвшилцөл санал болгов"
+  },
+  "https://www.ft.com/content/b50e55af-58a3-452b-a282-4d4be735229c?syn-25a6b1a6=1": {
+    "title": "Израилийн цохилтын улмаас Газад \"Хил хязгааргүй эмч нар\"-ын хоёр ажилтан амиа алджээ",
+    "summary": "Израилийн цэргийн алба хаагчид Хамас бүлэглэлтэй холбоотой байсан гэж мэдэгдсэн тул эмнэлгийн сайн дурын байгууллага хариуцлага нэхэж байна"
+  },
+  "https://www.ft.com/content/13566b4a-e996-4029-829b-94fb89a76841?syn-25a6b1a6=1": {
+    "title": "Брекситийн дараах Английн загас аж ахуйн гэнэтийн орлогыг Голландын магнат авсан байна",
+    "summary": "Жижиг операторууд эхэндээ квотын дөрөвний нэгийг авч байсан ч 2025 он гэхэд тэдний эзлэх хувь 1 хувиас бага болж буурсан."
+  },
+  "https://www.marketwatch.com/story/my-husband-spent-80-000-on-a-boat-yet-says-my-plans-for-a-100-000-pottery-studio-are-irresponsible-whos-right-1a69436a?mod=mw_rss_topstories": {
+    "title": "Нөхөр маань завь авахад 80,000 доллар зарцуулсан ч миний 100,000 доллараар ваарны цех байгуулах төлөвлөгөөг хариуцлагагүй гэж хэлдэг. Хэн нь зөв юм бэ?",
+    "summary": "“Бид тэтгэврийн дансандаа 2.9 сая доллартай. Үүнд бидний ойролцоогоор 10 жилийн өмнө өвлөж авсан мөнгө орно.”"
+  },
+  "https://www.marketwatch.com/story/whats-the-most-tax-efficient-way-to-donate-to-charity-3f5864bb?mod=mw_rss_topstories": {
+    "title": "Хандив өгөх хамгийн татварын үр ашигтай арга зам юу вэ?",
+    "summary": "Хананд өгөх хандив нь танд болон хүлээн авагчид хэрхэн ашигтай байх вэ"
+  },
+  "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss": {
+    "title": "Аргентины Фолклендийн газрын тосны өрөмдлөгийг зогсоох санал татгалзсан",
+    "summary": "Их Британи-Израилийн компаниудын хамтарсан аж ахуйн нэгж газрын тос, байгалийн хий хайх ажлыг эхлүүлэхээр болсон ч Аргентин улс тус бүс нутгийн эзэмшлийг өөртөө нэхэмжлэх хүрээнд үүнийг хориглохыг оролдсон юм."
+  },
+  "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss": {
+    "title": "Мьянмарын цэргийн хүчний ажиллагааны үеэр хуримын ёслолын газар болон сургууль дээр арван хэдэн хүн амиа алджээ",
+    "summary": "Мьянмарын цэргийн засгийн газрын агаарын цохилтуудын улмаас сүүлийн өдрүүдэд Зүүн Өмнөд Азийн энэ улсад арван хэдэн иргэн амиа алджээ."
+  },
+  "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss": {
+    "title": "Газын эмнэлэгт Израилын цохилтын улмаас хоёр ажилтан амиа алдсан гэж ЭМХБ мэдэгдлээ",
+    "summary": "Израилийн цэргийнхэн уг цохилтоор \"Хамас бүлэглэлийн террористуудыг\" онилсон гэж мэдэгдсэн бөгөөд үүнийг Дэлхийн Эрүүл Мэндийн Байгууллага буруушаасан байна."
+  },
+  "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss": {
+    "title": "OpenAI компани Apple компаниас худалдааны нууцыг хулгайлсан гэх үндэслэлээр эсрэг нэхэмжлэл гаргав",
+    "summary": "ChatGPT-ийг бүтээгч компани технологийн аварга Apple компани хуучин ажилтнаараа дамжуулан худалдааны нууцыг хулгайлсан гэж мэдэгджээ."
+  },
+  "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss": {
+    "title": "Афганистанд болсон дэлбэрэлтээр 10 оюутан амиа алдаж, 100 гаруй хүн гэмтсэн гэж албаны хүн мэдэгдлээ",
+    "summary": "Афганистаны дотоод хэргийн яамны төлөөлөгчийн хэлснээр, дэлбэрэлт нь ойролцоох тэсрэх бодисын агуулахад болсон болгоомжгүй байдлаас үүдэлтэй аж."
+  },
+  "https://www.bbc.co.uk/news/articles/cvwy08g70ldko?at_medium=RSS&at_campaign=rss": {
+    "title": "Австралийн бөхийн тамирчин Бронсон Рийд 38 насандаа нас барлаа гэж WWE мэдэгдлээ",
+    "summary": "38 настай Австрали эр, түүний жирэмсэн эхнэр Пэйж, охиныг нь хүмүүс хүндэтгэн дурсаж байна."
+  },
+  "https://www.bbc.co.uk/news/articles/c8wy5p4gdnwvo?at_medium=RSS&at_campaign=rss": {
+    "title": "Испанийн Ерөнхий сайд болон өрсөлдөгчид нь санал авахын тулд дэмжигчдээ цуглуулж байна",
+    "summary": "Ерөнхий сайд Педро Санчес санал хураалтыг үл тоомсорлохыг хүсэж байгаа бөгөөд түүний гол өрсөлдөгчид нь түүнийг үнэнийг хэлээгүй, \"урвасан\" гэж буруутгаж байна."
+  },
+  "https://www.bbc.co.uk/news/articles/cwp9d85mlp88o?at_medium=RSS&at_campaign=rss": {
+    "title": "Перугийн цэргийн нисдэг тэрэг осолдож найман хүн амиа алдлаа",
+    "summary": "Мансууруулах бодисын хууль бус худалдаагаараа алдартай алслагдсан бүсэд аврах ажиллагааны үеэр болсон осолд нисгэгч ганцаараа амьд үлдсэн."
+  },
+  "https://www.bbc.co.uk/news/articles/cmx2898wq2qjo?at_medium=RSS&at_campaign=rss": {
+    "title": "\"Хорын худалдагч\" Кеннет Ло хохирогчдынхоо ар гэрийнхнээс шүүхэд уучлалт гуйв",
+    "summary": "Энэ оны эхээр амиа хориход тусалсан, хутгалсан 14 зүйл ангиар буруутгагдсан Канадын иргэн үйлдэлдээ харамсаж байгаагаа хэлсэн байна."
   }
 }
