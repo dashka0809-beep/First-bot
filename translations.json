@@ -19618,5 +19618,301 @@
   "https://www.marketwatch.com/story/how-to-invest-your-retirement-account-like-warren-buffett-f8b1f469?mod=mw_rss_topstories": {
     "title": "Уоррен Баффет шиг тэтгэврийн дансандаа хэрхэн хөрөнгө оруулах вэ",
     "summary": "Энэ гурван зарчим нь хувьцаа сонгох эсвэл зах зээлийн цаг хугацаатай холбоотой зүйл бараг байхгүй."
+  },
+  "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html": {
+    "title": "Би eMudhra d=4 Хувийн түлхүүрийг бараг олсон нь",
+    "summary": "Сэтгэгдлүүд"
+  },
+  "https://blog.google/security/keeping-https-connections-safe-in-chrome/": {
+    "title": "Chrome дээр HTTPS холболтыг аюулгүй байлгах",
+    "summary": "Сэтгэгдлүүд"
+  },
+  "https://www.timdbg.com/posts/dbgos-actor-model/": {
+    "title": "Утасгүй үйлдлийн систем: Actor загвар",
+    "summary": "Сэтгэгдлүүд"
+  },
+  "https://drawsolve.com/blog/building-with-ai": {
+    "title": "Би хиймэл оюун ухаантай хамтран ажиллахын тулд том технологийн компаниас гарсан",
+    "summary": "Сэтгэгдлүүд"
+  },
+  "https://tornikeo.com/avoiding-embarrassment/": {
+    "title": "Ичгүүрээс зайлсхийх нь үнэтэй болж байна",
+    "summary": "Сэтгэгдлүүд"
+  },
+  "https://bexx.io/post/future-of-software-is-open-source/": {
+    "title": "Програм хангамжийн ирээдүй бол нээлттэй эх сурвалж юм",
+    "summary": "Сэтгэгдлүүд"
+  },
+  "https://www.noemamag.com/intellectual-debt-after-generative-ai/": {
+    "title": "Үүсгэгч хиймэл оюун ухааны дараах оюуны өр",
+    "summary": "Сэтгэгдлүүд"
+  },
+  "https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10": {
+    "title": "Memtest86+ v9.10 нь олон сокет бүхий серверүүдэд NUMA дэмжлэгийг нэмдэг",
+    "summary": "Сэтгэгдлүүд"
+  },
+  "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/": {
+    "title": "Литвийн хуучин нэхмэлийн үйлдвэр Европын хамгийн том технологийн кампус болохыг зорьж байна",
+    "summary": "Литвийн хөгжиж буй технологийн салбар өргөжин тэлж буйтай зэрэгцэн Европын хамгийн том технологийн кампус болох зорилготой \"Tech Zity Vilnius\" албан ёсоор үүд хаалгаа нээлээ."
+  },
+  "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/": {
+    "title": "T. Rowe Price компани хожуу үе шатны стартапуудад зориулж 880 сая доллар босголоо",
+    "summary": "Харилцан сангуудаараа алдартай 89 настай T. Rowe Price компани саяхан Anthropic, Databricks зэрэг том стартапуудыг олон нийтэд нээлттэй болохоос нь өмнө худалдаж авахын тулд ойролцоогоор 880 сая доллар босгосон байна."
+  },
+  "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/": {
+    "title": "Nvidia-гийн Гүйцэтгэх захирал Женсен Хуангийн нэр хүнд Сенат дахь сонсголын үеэр унасан байна",
+    "summary": "Хоёр намын сенаторууд Nvidia-ийн Гүйцэтгэх захирал Женсен Хуангийн итгэмжлэлд эргэлзэж, түүнийг Хятад руу чип нууцаар гаргах, Трамптай харилцах харилцаа, Megaspeed-ийн хуучин удирдах ажилтныг хайр сэтгэлийн харилцаатай байсан талаар шахалт үзүүлсэн."
+  },
+  "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/": {
+    "title": "Женсен Хуан Конгресст худлаа хэлсэн тул түүнийг шүүхэд өгөх ёстой гэж Уоррен хэлэв",
+    "summary": "Сенатын Банкны хорооны тэргүүн Ардчилсан намын гишүүн Хуангийг эрүүгийн хэрэг үүсгэн шалгах боломжийн талаар Хууль зүйн яамтай холбогдуулан хамтран ажиллагсадтайгаа ярилцах болно гэжээ."
+  },
+  "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/": {
+    "title": "Өгөгдөл дүгнэлт гаргах стартап Baseten нь 30 тэрбум долларын үнэлгээтэйгээр 3 тэрбум доллар босголоо",
+    "summary": "Энэхүү хамгийн сүүлийн үеийн хөрөнгө оруулалт нь хамгийн сүүлийн том хэмжээний хөрөнгө оруулалтаас ердөө зургаан сарын дараа хийгдсэн бөгөөд үнэлгээ нь хоёр дахин нэмэгдсэн байна."
+  },
+  "https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/": {
+    "title": "Трамп Nvidia-ийн Гүйцэтгэх захирал Женсен Хуангийн талаар Конгрессын мөрдөн байцаалтыг дэмжлээ",
+    "summary": "Ерөнхийлөгч Трамп нь Nvidia-гийн хүнд байдалд орсон Гүйцэтгэх захирал Женсен Хуан нь түүний засаг захиргааны бүх хугацаанд Трампын гол холбоотон байсан тул Nvidia-д \"хатуу, ширүүн, товч\" шалгалт хийхийг дэмжиж байгаагаа илэрхийлсэн."
+  },
+  "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/": {
+    "title": "Vibe-coding стартапууд өсөлтийн төлөө сурталчилгаа хийхийг эрмэлздэг ч спамын эрсдэл нүүрлэж байна",
+    "summary": "Google-ийн дэмжлэгтэй Emergent болон Силикон хөндийн стартап Replit нь хэрэглэгчдэд үйлчлүүлэгчдийг татахад нь туслахын тулд Google Ads-ийг өөрсдийн хиймэл оюун ухааны код бичих платформууддаа нэгтгэж байна."
+  },
+  "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/": {
+    "title": "АНУ-ын банкууд Нийгмийн даатгалын дугаарыг зар сурталчилгааны аварга компаниуд болох Reddit болон X-тэй хуваалцаж байна",
+    "summary": "Судлаачид банкны данс нээлгэхээр өргөдөл гаргасан хүмүүсийн нийгмийн даатгалын дугаар болон хувийн мэдээллийг технологи, сурталчилгааны компаниудтай хуваалцдагийг тогтоосны дараа нэг банк зөрчсөн өгөгдөл цуглуулах кодыг устгасан байна."
+  },
+  "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/": {
+    "title": "Тесла ба СпейсЭкс одоогоор нэгдэхгүй байна: \"Бид нэгдэхээ баталгаажуулж чадахгүй байна\"",
+    "summary": "Тесла болон СпейсЭкс компаниуд нэгдэх гэрээнд хүрэхэд ойртсонгүй гэж Теслагийн ТУЗ-ийн дарга Робин Денхолм хэлэв."
+  },
+  "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/": {
+    "title": "Cognition компани 48 тэрбум ам.долларын үнэлгээнд хүрснээс ердөө 3 сарын дараа 78 тэрбум ам.долларын үнэлгээнд хүрэв",
+    "summary": "2026 онд хэдэн сар тутамд Cognition компани үнэлгээний асар том өсөлттэйгээр мега хэмжээний хөрөнгө босгосон. Компанийн мэдээлснээр, жилийн орлогын өсөлтийн хурд нь одоо 1.4 тэрбум долларт хүрч байна."
+  },
+  "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence": {
+    "title": "Теслагийн хувьцаа эзэмшигчид Илон Маск болон түүний роботуудыг ихэд магтан, SpaceX-тэй нэгдэх тухай яриа хэлэлцлэгээс зайлсхийлээ",
+    "summary": "Пүрэв гарагт Остинд болсон Теслагийн жил бүрийн хурал дээр хувьцаа эзэмшигчид Илон Маскийн шинжлэх ухааны уран зөгнөлийн төлөвлөгөө буюу робот такси, хүний хэлбэртэй роботуудын арми, \"арвин\" ирээдүйг магтан дуулахдаа 90 минут зарцуулсан ч 3.7 их наяд долларын асуудлыг анхааралдаа аваагүй байна. Энэ бол SpaceX-тэй нэгдэх боломж юм. Үүний шалтгаан нь..."
+  },
+  "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress": {
+    "title": "Силикон хөндий, энэ чиний хаан уу?",
+    "summary": "Та мэдэх үү, олон хиймэл оюун ухааны дэмжигчид надад Жэнсэн Хуан бол зайлшгүй шаардлагатай авьяаслаг хүн, Nvidia - үгүй ээ, хиймэл оюун ухааны бүх салбар - түүнгүйгээр байж чадахгүй, тэр маш чадварлаг бөгөөд өөр хэн ч чадахгүй байсан нийлүүлэлтийн гинжин хэлэлцээрийг хийсэн гэж хэлсэн. Тэгээд би..."
+  },
+  "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors": {
+    "title": "Шифрлэлтийн хиймэл оюун ухааны апокалипсисийн тухай цуурхал үргэлжилсээр байна",
+    "summary": "Анхааруулга улам ноцтой болж байна. \"Үүнийг үл тоомсорлож болохгүй. Үүнийг бүү үл тооц\" гэж Cloudflare-ийн Гүйцэтгэх захирал Мэттью Принс X дээр бичжээ. \"Сонсоход... [Биткойны] хувьд магадгүй дууссан байх\" гэж нэгэн алдартай X-ийн бичлэгт бичсэн байна. Илүү дэвшилтэт шифрлэлтийн стандартууд \"аль болох хурдан\" шаардлагатай гэж нэгэн бүлэг мэдэгдсэн..."
+  },
+  "https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments": {
+    "title": "Женсен Хуангийн сонсголын 9 чухал мөч",
+    "summary": "Nvidia-гийн Гүйцэтгэх захирал Жэнсэн Хуан саяхан Сенатын Банкны хорооны өмнө ойролцоогоор гурван цаг өнгөрүүлсэн бөгөөд хууль тогтоогчид түүнийг үндэсний аюулгүй байдлын асуудал болон хиймэл оюун ухааны чипсийг Хятад руу нууцаар гаргах асуудлаар шалгаасан байна. Тэд мөн түүнийг Мегаспидийн хуучин удирдах ажилтан, Хятадын тагнуулч гэж сэжиглэгдэж буй хүнтэй холбоотой асуудлаар асууж байсан..."
+  },
+  "https://www.theverge.com/policy/1049918/jensen-huang-nvidia-senate-banking-hearing": {
+    "title": "Конгресс Женсенд хандаж: Үнэхээр үү?",
+    "summary": "Хятадын тагнуулын сэжигтэн эмэгтэйтэй дотно харьцаатай байсан нь ил болсноос хойш анх удаагаа олон нийтийн сонсголд оролцсон Nvidia-гийн Гүйцэтгэх захирал Женсен Хуан өөрийгөө гэмшсэн хүнээр харуулсан юм. Сүүлийн хэдэн жилийн хугацаанд тэрээр хурдацтай хөгжиж буй технологийн тэргүүн эгнээнд байгаа дэлхийн хамгийн үнэ цэнэтэй компаниудын нэгийг удирдаж байна..."
+  },
+  "https://www.theverge.com/tech/1049976/twitch-new-ceo-stephen-gillett-gaming": {
+    "title": "Twitch-ийн шинэ Гүйцэтгэх захирал тоглоом тоглох нь түүнийг удирдах ажилтан болоход бэлтгэсэн гэж хэлэв",
+    "summary": "Twitch өнөөдөр шинэ гүйцэтгэх захирлаараа одоогоор эрүүл мэндийн технологийн Verily компанийн гүйцэтгэх захирлаар ажиллаж буй Стивен Гиллеттийг томилсноо зарлалаа. Энэ мэдээ нь Twitch-ийн одоогийн Гүйцэтгэх захирал Дэн Клэнси албан тушаалаасаа огцрохоо мэдэгдсэнээс нэг өдрийн дараа гарч байна. 2019 онд \"Тоглоом хэрхэн...\" гэсэн гарчигтай блог нийтлэл гаргасан Жиллетт..."
+  },
+  "https://www.theverge.com/gadgets/1049855/google-nest-wifi-pro-mesh-router-cyber-week-deal-sale-2026": {
+    "title": "Google-ийн хэрэглэхэд хялбар меш чиглүүлэгч нь ердийн үнээсээ бараг гуравны нэгээр хямдарсан байна",
+    "summary": "Гэрийн Wi-Fi-ийн тухайд би \"Хэрэв эвдрээгүй бол засварлах хэрэггүй\" гэсэн байр суурьтай байдаг ч Google Nest WiFi Pro нь намайг эцэст нь хуучирсан тоног төхөөрөмжөө шинэчлэхэд итгүүлж магадгүй юм. Best Buy-аас нэгж бүрийг ердөө 69.99 доллараар худалдаж авах боломжтой бөгөөд энэ нь нэгж бүрийн 199.99 долларын үнээс буурсан үзүүлэлт юм. Ингэснээр тоноглох боломж..."
+  },
+  "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5yaUwyYmFabEtVLUNMMlhMYTZYbU9tZmI2M0hsWVBaNzdvdnZyektfcl9kUTNldUNxNlFMRzJqNWdmZkNYemNVQm84cUhZNnhidjFMNTN4b0VmcFRQejRjSQ?oc=5": {
+    "title": "Сайн сайхан байдал ба хиймэл оюун ухааны хэрэглээ: 2,000 Claude хэрэглэгчийн судалгаа - Anthropic",
+    "summary": "Сайн сайхан байдал ба хиймэл оюун ухааны хэрэглээ: 2,000 Claude хэрэглэгчийн судалгаа  Anthropic"
+  },
+  "https://news.google.com/rss/articles/CBMiywFBVV95cUxNYllNeVd2VDZFRU5MbWVPeldmbUJWZktCcllPS2tsVkVLUzRBenhOTXVybEdlQzltTEh0ZEdDX2dzZnl3dy1vX0F4X2tyZXR4SWsySGJGaHhDbUNkSC1OTUNlSDFHQzBWdTM1U3hPM2tONHU1U0lVLVJ0NEhxSjhJRm1udWdwWUM1am5aM0hGd25lNE1oQ0ZGUVJFTWVnMEs2NVNWTTBfODFlQXVaR0tZUm9VdWxOaGxpZ2RzWGxpa3dOdlBlSHJETmlWWQ?oc=5": {
+    "title": "Клод хэрхэн стартапын бүх код баазыг хулгайлах хуйвалдаанд хамсаатан болсон тухай - Bloomberg.com",
+    "summary": "Клод хэрхэн стартап компанийн бүх кодын баазыг хулгайлах хуйвалдаанд оролцогч болсон тухай  Bloomberg.com"
+  },
+  "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeUtiTHh3SGR5OF90ajZSXzZ3aTh0blBNWWNHQUxXSEh3SXF5ZUxnd3dINjROa3ZFQkdyaldwM2VVV0htZDhvQkxPZFFIZVpVRlljRjBmeV9Fam5lSUtiSmcxOWpKWmVJM0VMWGhVdkNOelgwWXBKSGI4TlpwWWZUQUFvT2EtZGFIWGl0ZkY3MERIYko1c2kydTNhLXJMNjVOQ0VXUC0yRkRnVFZ1Rk1ZZV91MWF5elFGaWhuOA?oc=5": {
+    "title": "Цагдаагийнхан Өмнөд Солонгосын иргэний гэрт нэгжлэг хийж, Клод AI чатбот руу чиглэсэн аюул заналхийллийн талаар мэдээлэл авлаа - Euronews.com",
+    "summary": "Цагдаагийнхан Клод AI чатботыг заналхийлсэн Өмнөд Солонгосын иргэний гэрт нэгжлэг хийлээ  Euronews.com"
+  },
+  "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeGREYWJVN05CNUlxR3hhTFkzRVdlU1FYVkZ6QnQ4Zjlpd25VU3RkeXZ0MjRiQjFCTmJrWEpyVy16OUw5Y3M1SW1KbnRGemdBanJMVThZeVR5NGhTal9uUGhMc08tOGR5WUd4RjlVTUFaSjlGWms1SmtTYlprUDdtSGZjTGdaMHdtVXZsNnJYdVJnak42Z1pzNVhnN3pEemEwWlZpM242S1Vkdw?oc=5": {
+    "title": "AWS нь Anthropic Claude-ийг анх удаа орон нутагт ашиглах боломжтой болгож байна - TechCrunch",
+    "summary": "AWS нь Anthropic Claude-ийг анх удаа орон нутагт ашиглах боломжтой болгож байна  TechCrunch"
+  },
+  "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQXRFa2JVZHZidS0tOUdqeDlZVktDSzBTQ2RGOElrbEw1M0hVbzNSWEhDNVlac1diRjBmeTFXODJXaWxEQ2NFd1YtNVlBa3owZlMtTnVIWmQ2NDJPcHgzTXY2R3RPR2tzdG9uTWdMdDNjX2dvNnlXQnR4aDNSQVZqZTFFYUtpd2daTEJ5OA?oc=5": {
+    "title": "AWS болон Anthropic нь улам олон байгууллагад хиймэл оюун ухааныг ашиглахад нь туслахын тулд түншлэлээ өргөжүүлж байна - Amazon-ы тухай",
+    "summary": "AWS болон Anthropic нь улам олон байгууллагад хиймэл оюун ухааныг ашиглах боломжийг өргөжүүлэхэд туслахын тулд түншлэлээ өргөжүүлж байна  Amazon-ийн тухай"
+  },
+  "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTEZTVjBGYllraV93U2szcFRVbXExcTNuZUNCR1l6TXptbE5yMkdOLTBtaEtSSGhJWkduN2I0SVBFVllFTVU4LS1QUnpoZm52c2ktSm5aQS1mek95S1hZOHRqUlZyT19hbExVRzQtLXBOaUJMd1E1dTBBSm1fR1pacEJZRmtVbnhaaUIyN25fcHFidnNqb2hqWGlJY2w0TWhVRElCeW9CMl9ieEZDelVuTVZB?oc=5": {
+    "title": "AWS болон Anthropic нь Claude-ийг AWS-ийн орон нутгийн AI үйлчилгээнд нэвтрүүлэхээр хамтран ажиллаж байна - Дата төвийн динамик",
+    "summary": "AWS болон Anthropic нь Claude-ийг AWS-ийн орон нутгийн хиймэл оюун ухааны үйлчилгээнд нэвтрүүлэхээр хамтран ажиллаж байна  Data Center Dynamics"
+  },
+  "https://news.google.com/rss/articles/CBMirwJBVV95cUxQUThhTUY2c3dmZVFJRENjZGhuU3ptWXliWDlDWnoycUdLRkt1OHV2R2dfOHRsYW54bEt2ZVRlZWpvSVctSDZselkwTzlfb00xaC00bFl5cGJ1cnRUNUh1ZVozTW9hNExUWVdUbE0wZE9iTU5Ba09rTGRjNVFwdnlxVzVIbF9nUTVIVEtnWG9HZzBQNngyZkVlQ0dUR3FYbkduN2prY3prSTlOMnAwVnp6dVZTcVRheG82MXZ3WERwNTNrY0hSeWM3VnItQ3lMTlJWU1cyQ3FEdWxRdF92S2taV2VVZFVlWTFnOEJHZDY5aGdmWlNQbktReTlvR2ttWjRPV0NoUmRxQmRnanV3aDBPbUxFRjB5X1cyOWhrcWVqWDJXTHVLZndMWG94SlpsNzA?oc=5": {
+    "title": "САＮＡЛ ӨГӨХ: Та хиймэл оюун ухаан таны нууц мэдээлэлд нэвтрэх вий гэж санаа зовж байна уу? - Үндэсний мэдээний төв",
+    "summary": "САＮＡЛ ӨГӨХ: Та хиймэл оюун ухаан таны нууц мэдээлэлд нэвтрэх вий гэж санаа зовж байна уу?  The National Desk"
+  },
+  "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5DaUN2bW1lZUZOdXRCZE5XZ2dHcUJCamgxYXIyMmhpMm90SS04RmRETnIydzI5dXVWd0pXbFN6c0hMMzUxNG1SNHBvdGd2RThnc2c?oc=5": {
+    "title": "Яагаад Anthropic RSA-г эвдэж чадаагүй вэ: Түүний \"эвдэж\" чадсан квант шифрлэлт нь бараг ашиггүй юм - Emerald Book",
+    "summary": "Яагаад Anthropic RSA-г эвдэж чадаагүй вэ: Түүний \"эвдэж\" чадсан квант шифрлэлт нь бараг хэрэггүй  Emerald Book"
+  },
+  "https://www.bloomberg.com/news/audio/2026-12-04/bloomberg-daybreak-nvidia-senate-drama-podcast": {
+    "title": "Bloomberg Daybreak: Nvidia-гийн Сенатын жүжиг (Подкаст)",
+    "summary": "Эх сурвалж: Bloomberg, 17:40"
+  },
+  "https://www.bloomberg.com/news/newsletters/2026-12-04/openai-s-dour-revenue-report-sours-nascent-ai-recovery": {
+    "title": "OpenAI-ийн тааруу орлогын тайлан шинээр сэргэж буй хиймэл оюун ухааныг бууруулж байна",
+    "summary": "Хоцрогдсон зүйлээ гүйцээрэй."
+  },
+  "https://www.bloomberg.com/news/audio/2026-12-04/jensen-huang-s-bruising-testimony-ai-fears-persist-more": {
+    "title": "Женсен Хуангийн хүнд мэдүүлэг, хиймэл оюун ухааны айдас үргэлжилсээр, бусад",
+    "summary": "Эх сурвалж: Bloomberg, 6:29"
+  },
+  "https://www.bloomberg.com/news/audio/2026-12-04/stock-movers-asml-swiss-re-d-ieteren-podcast": {
+    "title": "Хувьцааны хөдөлгөөн: ASML, Swiss Re, D'Ieteren (Подкаст)",
+    "summary": "Эх сурвалж: Bloomberg, 4:50"
+  },
+  "https://www.bloomberg.com/news/audio/2026-12-04/huang-faces-senate-fury-bitcoin-s-death-cross-more": {
+    "title": "Хуан Сенатын уур хилэнг хүртэж, Биткойны үхлийн огтлолцол, бусад",
+    "summary": "Эх сурвалж: Bloomberg, 0:00"
+  },
+  "https://www.bloomberg.com/news/audio/2026-12-04/stock-movers-asml-swiss-re-verisure-podcast": {
+    "title": "Хувьцааны хөдөлгөөн: ASML, Swiss Re, Verisure (Подкаст)",
+    "summary": "Эх сурвалж: Bloomberg, 3:49"
+  },
+  "https://www.bloomberg.com/news/audio/2026-12-04/huang-s-bruising-testimony-global-ai-selloff-more": {
+    "title": "Хуангийн цохилтын гэрчлэл, хиймэл оюун ухааны дэлхий нийтийн борлуулалт, бусад",
+    "summary": "Эх сурвалж: Bloomberg, 0:00"
+  },
+  "https://www.bloomberg.com/news/audio/2026-12-04/stock-movers-samsung-sk-hynix-axis-bank-podcast": {
+    "title": "Хувьцааны хөдөлгөөн: Самсунг, СК Хайникс, Акシス Банк (Подкаст)",
+    "summary": "Эх сурвалж: Bloomberg, 5:45"
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-04/spar-profit-slumps-as-retailer-s-debt-adds-to-turnaround-woes": {
+    "title": "Жижиглэнгийн худалдаачны өр нь эргэлтийн асуудалд нэмэгдсэнээр Спар компанийн ашиг буурч байна",
+    "summary": "Өмнөд Африкийн орлогоор хоёр дахь том хүнсний дэлгүүрийн эзэмшигч Spar Group Ltd.-ийн жилийн үйл ажиллагааны ашиг 29%-иар буурсан нь бие даасан дэлгүүрийн эздийн өсөн нэмэгдэж буй өрнөөс шалтгаалсан бөгөөд энэ нь тус компанийн бизнесийг сэргээх оролдлогод дарамт нэмсэн байна."
+  },
+  "https://www.bloomberg.com/news/audio/2026-12-04/next-africa-aliko-dangote-on-his-record-breaking-ipo-podcast": {
+    "title": "Дараагийн Африкийн: Алико Дангот дээд амжилт тогтоосон анхдагч олон нийтийн санал болгох ажиллагааны талаар (Подкаст)",
+    "summary": "Эх сурвалж: Bloomberg, 0:00"
+  },
+  "https://techcrunch.com/2026/12/03/this-geothermal-startup-is-betting-lasers-can-slash-drilling-costs-95/": {
+    "title": "Геотермаль стартап компани лазерууд өрөмдлөгийн зардлыг 95%-иар бууруулж чадна гэж бодож байна",
+    "summary": "Нийтлэлийн URL: https://techcrunch.com/2026/12/03/this-geothermal-startup-is-betting-lasers-can-slash-drilling-costs-95/ Сэтгэгдлийн URL: https://news.ycombinator.com/item?id=50754497 Оноо: 3 # Сэтгэгдэл: 0"
+  },
+  "https://twitter.com/joshconstine/status/2128221317895995509": {
+    "title": "TechCrunch өнөөдөр стартап компаниудад чиглэсэн сүүлийн 5 сурвалжлагчаа ажлаас халсан байна",
+    "summary": "Нийтлэлийн URL: https://twitter.com/joshconstine/status/2128221317895995509 Сэтгэгдлийн URL: https://news.ycombinator.com/item?id=50754472 Оноо: 4 # Сэтгэгдэл: 0"
+  },
+  "https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html": {
+    "title": "Робот стартап сангийн гүйцэтгэх захирал 4.6 сая долларын зээлийн маргааны улмаас хамтран үүсгэн байгуулагчаа ажлаас халсан байна",
+    "summary": "Нийтлэлийн URL: https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html Сэтгэгдлийн URL: https://news.ycombinator.com/item?id=50753181 Оноо: 1 # Сэтгэгдэл: 1"
+  },
+  "https://techxplore.com/news/2026-12-world-ai-chip-startup-milliseconds.html": {
+    "title": "Анхны хиймэл оюун ухааны систем-чип нь эхлэх хугацааг 65.7 миллисекунд хүртэл багасгана",
+    "summary": "Нийтлэлийн URL: https://techxplore.com/news/2026-12-world-ai-chip-startup-milliseconds.html Сэтгэгдлийн URL: https://news.ycombinator.com/item?id=50748298 Оноо: 1 # Сэтгэгдэл: 0"
+  },
+  "https://www.bloomberg.com/news/features/2026-12-03/anthropic-s-claude-helped-in-an-insider-plot-to-steal-code-from-a-danish-startup": {
+    "title": "Клод стартап компанийн код баазыг хулгайлах хуйвалдаанд хэрхэн оролцогч болсон тухай",
+    "summary": "Нийтлэлийн URL: https://www.bloomberg.com/news/features/2026-12-03/anthropic-s-claude-helped-in-an-insider-plot-to-steal-code-from-a-danish-startup Сэтгэгдлийн URL: https://news.ycombinator.com/item?id=50744857 Оноо: 6 # Сэтгэгдэл: 3"
+  },
+  "https://www.discoveryloop.com/blog/our-seed-round/": {
+    "title": "Жефф Диний стартап компани 1.2 тэрбум доллар босголоо",
+    "summary": "Нийтлэлийн URL: https://www.discoveryloop.com/blog/our-seed-round/ Сэтгэгдлийн URL: https://news.ycombinator.com/item?id=50740755 Оноо: 109 # Сэтгэгдэл: 73"
+  },
+  "https://www.politico.com/news/2026/12/01/gary-tan-convo-01187676": {
+    "title": "Сан-Францискогийн стартап компанийн удирдагч (Гари Тан) Трампыг батлан хамгаалах салбарт магтлаа: \"Үнэхээр гайхалтай\"",
+    "summary": "Нийтлэлийн URL: https://www.politico.com/news/2026/12/01/gary-tan-convo-01187676 Сэтгэгдлийн URL: https://news.ycombinator.com/item?id=50735876 Оноо: 4 # Сэтгэгдэл: 3"
+  },
+  "https://pumpup.com": {
+    "title": "HN-ийг харуулах: Pump Up – Стартап компаниа өсгөхөхийн тулд үйл ажиллагааны ажлын урсгалыг бий болгох",
+    "summary": "Сайн уу, HN! Бид бол Pump Up (https://pumpup.com) -ын үүсгэн байгуулагчид Лео, Мандип нар юм. Pump Up нь ялангуяа эхэн үеийн компаниудын операторуудад зориулсан бүрэн агентлагийн ажлын урсгалыг бий болгоход хялбар болгодог. Бид Kivo (YC S13) зэрэг компаниудын үүсгэн байгуулагчид болохын хувьд арван дөрвөн жилийн турш стартап компаниудыг удирдаж ирсэн."
+  },
+  "https://github.com/kimtg/Clojol": {
+    "title": "Clojol: Clojure-ийн өндөр гүйцэтгэлтэй, хурдан эхлүүлэх хэрэгжилт (албан бус)",
+    "summary": "Нийтлэлийн URL: https://github.com/kimtg/Clojol Сэтгэгдлийн URL: https://news.ycombinator.com/item?id=50725741 Оноо: 1 # Сэтгэгдэл: 3"
+  },
+  "https://www.entrepreneur.com/leadership/how-to-build-a-leadership-brand-people-trust-the-5/504471": {
+    "title": "Таны манлайллын брэнд нь эдгээр 5 өдөр тутмын зан үйлд суурилсан байдаг",
+    "summary": "Манлайлагчийн хувьд таны нэр хүнд том үйл явдлаас биш, таны давтаж хийдэг жижиг үйлдэлээс үүсдэг. Үүнийг зорилготойгоор хэрхэн бүрдүүлж, үргэлжлэх итгэлийг хэрхэн олж авахыг эндээс үзнэ үү."
+  },
+  "https://www.entrepreneur.com/building-a-business/my-princeton-roommate-and-i-started-a-college-admissions-business-parents-pay-25k-a-year": {
+    "title": "Би Принстоны дотуур байрны хамгийн ойрын хөршөөтэйгөө хамтран коллежид элсүүлэх үйлчилгээний бизнес эхлүүлсэн. Эцэг эхчүүд хатуу шудрага байдал, 98% -ийн элсэлтийн хувь хэмжээний төлөө жилд 25 мянга гаруй доллар төлдөг.",
+    "summary": "Жейк Уильямс болон хамтран үүсгэн байгуулагч Секажипо Тапла нар 2021 онд Ivy Brothers-ийг нэмэлт ажил болгон эхлүүлсэн."
+  },
+  "https://www.entrepreneur.com/building-a-business/selling-a-business/looking-for-the-right-buyer-for-your-business-they-may-already-be-on-your-payroll": {
+    "title": "Танай бизнест тохирох худалдан авагчийг хайж байна уу? Тэд аль хэдийн танай цалингийн жагсаалтад байж магадгүй.",
+    "summary": "Ажилчдад худалдах нь гаднаас ирсэн хүн таны маш болгоомжтойгоор бүтээсэн өвийг доройтуулах, бүр устгах өөрчлөлт хийнэ гэсэн санаа зовнилыг арилгах боломжтой."
+  },
+  "https://www.entrepreneur.com/building-a-business/stop-paying-the-ad-tax-5-ways-to-cut-customer-acquisition-cost-to-zero": {
+    "title": "Зар сурталчилгааны татвараас чөлөөлөгдөх — Хэрэглэгч татах зардлыг тэг болгох 5 арга",
+    "summary": "Зар сурталчилгааны өртөг өсөөд байхад залхаж байна уу? Ухаалаг брэндүүд хэрхэн Zero-CAC арга барилаар хэрэглэгч татах зардлаа бууруулж байгааг, та ч гэсэн үүнийг хэрхэн хийж болохыг үзээрэй."
+  },
+  "https://www.entrepreneur.com/building-a-business/marketing/how-to-build-a-messaging-framework-that-shows-buyers-why-they-should-choose-your-product": {
+    "title": "Худалдан авагчдад танай бүтээгдэхүүнийг яагаад сонгох ёстойг харуулсан мессежийн хүрээг хэрхэн бий болгох вэ",
+    "summary": "Үйлчлүүлэгчдийн тулгамдсан асуудлууд, бизнесийн нөлөөлөл, бүтээгдэхүүний ашиг тусыг холбож, хүртээмжтэй, өсөлтийг дэмжсэн мессеж үүсгэх аргыг олж мэдээрэй."
+  },
+  "https://www.entrepreneur.com/business-news/ai-agents-made-code-cheap-heres-how-software-companies-can-still-win": {
+    "title": "Хиймэл оюун ухааны агентууд кодыг хямд болгосон. Програм хангамжийн компаниуд хэрхэн ялан дийлэх боломжтойг эндээс харж болно.",
+    "summary": "SaaSpocalypse бол бодит зүйл, гэхдээ энэ нь бүх хэрэгсэлд адилхан нөлөөлөхгүй. Аль програм хангамж бэлтгэлээ базааж байгаа, аль нь зүгээр л залбирч байгааг хэрхэн ялгахыг эндээс үзнэ үү."
+  },
+  "https://www.entrepreneur.com/building-a-business/your-best-customers-may-be-your-biggest-growth-problem-heres-how-to-find-out": {
+    "title": "Таны хамгийн сайн үйлчлүүлэгчид таны өсөлтийн хамгийн том асуудал байж магадгүй юм. Үүнийг хэрхэн мэдэх талаар энд байна.",
+    "summary": "Таны хамгийн том үйлчлүүлэгч таны хамгийн ашигтай үйлчлүүлэгч байж болох ч энэ нь тэднийг таны хамгийн үнэ цэнэтэй үйлчлүүлэгч болгодоггүй. Сайн үйлчлүүлэгч хэзээ аюултай хараат байдал болж хувирч байгааг таних арга энд байна."
+  },
+  "https://www.entrepreneur.com/building-a-business/he-dreamed-of-opening-a-restaurant-in-the-u-s-it-led-to-a-60-m-a-year-teleferic-barcelona": {
+    "title": "Тэрээр АНУ-д ресторан нээхээр мөрөөдөж байсан. Дараа нь азтай тохиолдол, стратегийн үзэл баримтлал нь жилд 60 сая долларын орлоготой бизнес болгосон юм.",
+    "summary": "Telefèric Barcelona-гийн түүх 1992 онд Испанид эхэлсэн."
+  },
+  "https://www.entrepreneur.com/leadership/the-hardest-part-of-promoting-someone-starts-after-you-do-it-heres-what-they-need-from-you": {
+    "title": "Хэн нэгнийг дэвшүүлэхэд хамгийн хэцүү хэсэг нь та үүнийг хийсний дараа эхэлдэг. Тэд танаас юу хэрэгтэй байгааг эндээс үзнэ үү.",
+    "summary": "Албан тушаал нь хэн нэгэн боломж олсон гэдгийг баталгаажуулдаг боловч эхний хэдэн сар л тэр хүн ажлаа хийж чадах эсэхийг харуулдаг."
+  },
+  "https://www.entrepreneur.com/building-a-business/what-hollywoods-rights-fights-can-teach-founders-about-building-enterprise-value": {
+    "title": "Холливудын эрхийн төлөөх тэмцлээс үүсгэн байгуулагчид бизнесийн үнэ цэнийг бий болгох талаар юу сурч авах вэ",
+    "summary": "Өндөр үнэлгээ нь тогтвортой аж ахуйн нэгжийн үнэ цэнэтэй адил зүйл биш юм. Hello Sunshine-ийн шинэчлэл нь үүсгэн байгуулагчдад шуугианы цаана байгаа хөрөнгийг эзэмших, гарын үсэг зурахаас өмнө хөрөнгийг шалгах талаар сургамж өгч байна."
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-04/brasilia-em-off-video": {
+    "title": "Бразилиа эм Офф",
+    "summary": "Марта Бек Лулагийн Трабуког сонгох тооцооллын талаар ярьж байна. Рафаэла Дуартегийн редакц. (Эх сурвалж: Bloomberg)"
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-04/traders-eye-jobs-data-as-test-for-rate-volatility-and-fed-path": {
+    "title": "Ажлын байрны мэдээллийг худалдаачид хүүний хэлбэлзэл, Холбооны Нөөцийн Сангийн чиглэлийн шалгуур болгон харж байна",
+    "summary": "Урьдчилан таамагласнаас бага хэмжээний ажил эрхлэлтийн тайлан нь бондын зах зээл дээрх ханшийн хэлбэлзлийг шинээр өдөөж болзошгүй бөгөөд энэ нь арилжаачдыг 2027 онд Холбооны Нөөцийн Сангаас хүлээж буй хүлээлтийг дахин үнэлэхэд хүргэнэ."
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-04/how-23-5-stock-market-trading-could-reshape-financial-markets": {
+    "title": "23/5 Хөрөнгийн зах зээлийн арилжаа санхүүгийн зах зээлийг хэрхэн өөрчлөх вэ",
+    "summary": "Олон жилийн турш АНУ-ын хувьцааны арилжааны дийлэнх хувь нь өдрийн цагаар том биржүүдэд явагддаг байв. Нью-Йоркийн хөрөнгийн бирж, Nasdaq Inc. зэрэг хүчирхэг байгууллагууд арилжааны цагийн дараах хуралдаанууд зохион байгуулдаг байсан ч үйл ажиллагаа нь ерөнхийдөө бага байсан."
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-04/bridgewater-china-mulls-new-tools-as-macro-funds-post-losses": {
+    "title": "Макро сангууд алдагдал хүлээж байгаа тул Бриджуотер Хятад шинэ хэрэгслүүдийг боловсруулж байна",
+    "summary": "Бриджуотер Ассошиэйтс компанийн Хятад дахь салбар нь 2026 оны тогтворгүй байдлын төгсгөлд тус улс дахь бусад макро хедж сангуудтай нэгдэж, жилийн алдагдалтай болсноос хойш өгөөжийг нэмэгдүүлэх шинэ арилжааны хэрэгслүүдийг боловсруулж байна."
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-04/brand-s-trial-reveals-lack-of-progress-since-metoo-video": {
+    "title": "Мишал Хусайн шоу: Брэндийн шүүх хурал MeToo хөдөлгөөний дараах дэвшил дутуу байгааг илрүүллээ",
+    "summary": "“Энэ бол хуучны муу үе шиг байсан.” Их Британийн тэргүүлэх хуульч Хелена Кеннеди Рассел Брэндийн шүүх хурал Харви Вайнштейний илчлэлт болон MeToo хөдөлгөөнөөс хойш хэр бага өөрчлөгдсөнийг харуулж байна гэж хэлэв. (Эх сурвалж: Bloomberg)"
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-04/european-stocks-fall-as-openai-slowdown-hits-tech-sentiment": {
+    "title": "OpenAI-ийн удаашрал технологийн салбарын сэтгэл санаанд нөлөөлснөөр Европын хөрөнгийн үнэ тогтвортой байна",
+    "summary": "OpenAI компани орлогын зорилтоо биелүүлэхэд хоцорч байгаа тухай мэдээлэл гарсаны дараа Европын хөрөнгийн зах зээл тогтвортой байсан бөгөөд энэ нь хиймэл оюун ухааны салбарын тогтвортой байдлын талаарх санаа зовнилыг дахин сэргээсэн юм."
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-04/groups-in-biggest-eu-party-seek-to-delay-vote-on-carbon-reform": {
+    "title": "ЕХ-ны хамгийн том намын бүлгүүд нүүрстөрөгчийн шинэчлэлийн санал хураалтыг хойшлуулахыг хүсэж байна",
+    "summary": "Европын парламентын хамгийн том улс төрийн бүлгийг төлөөлж буй Франц, Итали, Польш, Испанийн хууль тогтоогчид нүүрстөрөгчийн зах зээлийн маргаантай шинэчлэлийн санал хураалтыг хойшлуулахыг хүсч байна. Учир нь энэ нь Европын Холбооны өрсөлдөх чадварт хохирол учруулж, аж ахуйн нэгжүүдийн эрчим хүчний зардлыг нэмэгдүүлж, ..."
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-03/stock-market-today-dow-s-p-live-updates": {
+    "title": "OpenAI-ийн тайлангаас болж хувьцааны үнэ унаж, ашиг орлого олох вий гэсэн айдас сэргэж байна: Зах зээлийн тойм",
+    "summary": "OpenAI компани орлогын зорилтод хүрэхгүй байгаа тухай мэдээллээс болж хиймэл оюун ухааны худалдаа шинэ цохилтод өртсөн тул хувьцааны ханш унасан бөгөөд крипто валютын худалдаа үргэлжлэн буурсан нь эрсдэлээс зайлсхийх сэтгэл санааг улам бүр нэмэгдүүлсэн байна."
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-04/insight-with-haslinda-amin-12-4-2026-video": {
+    "title": "Инфляци өсөхийн хэрээр Энэтхэгийн Төв банк хүүг гэнэтийн их хэмжээгээр нэмэгдүүллээ",
+    "summary": "\"Хаслинда Аминтай хамт ойлголт\" нь үзэгчдэд чухал мэдээний талаар бүрэн дүр зургийг өгөх зорилгоор гүнзгий, өндөр түвшний ярилцлага, дүн шинжилгээг багтаасан өдөр тутмын мэдээний хөтөлбөр юм. Энэхүү нэвтрүүлэгт бизнес, санхүү, улс төр, соёлын салбарын нэр хүндтэй удирдагчид оролцдог. (Эх сурвалж…"
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-04/warburg-backed-super-app-momo-is-said-to-consider-vietnam-ipo": {
+    "title": "Варбургын дэмжлэгтэй Супер-Апп MoMo Вьетнамд IPO гаргах талаар бодож байгаа гэжээ",
+    "summary": "Вьетнамын финтек компани бөгөөд супер апп MoMo нь дотоодын анхны олон нийтийн санал болгохыг авч үзэж байгаа бөгөөд хувьцаа борлуулах боломжит асуудлаар ажиллах талаар банкуудтай холбоо барьсан гэж энэ асуудлыг мэдэх хүмүүс мэдээлж байна."
+  },
+  "https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac?syn-25a6b1a6=1": {
+    "title": "Крипто салбарын удирдлагууд шифрлэлтийн аюулын дунд биткойныг \"оршин тогтнох\" эрсдэлтэй гэж үзэж байна",
+    "summary": "Дэлхийн хамгийн том токен нь ганц ч хүн эсвэл бүлэг шийдвэр гаргах эрх мэдэлтэй байдаггүй учраас өвөрмөцөөр эмзэг гэж үздэг."
+  },
+  "https://www.ft.com/content/e679c206-424e-4ccb-a84d-33278344b0ab?syn-25a6b1a6=1": {
+    "title": "Хиймэл оюун ухаанаар удирдуулсан халдлагууд эдийн засагт \"ноцтой\" аюул учруулж байна гэж ЭЗБХБ-аас анхааруулж байна",
+    "summary": "Парист төвтэй урьдчилсан таамаглагч хиймэл оюун ухаан нь дэлхийн эдийн засгийн өсөлтийг хөхиүлэн дэмжиж байхад ч гэсэн \"бодит ертөнцөд хохирол учруулж\" болзошгүй гэж мэдэгджээ."
   }
 }
