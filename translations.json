@@ -19914,5 +19914,321 @@
   "https://www.ft.com/content/e679c206-424e-4ccb-a84d-33278344b0ab?syn-25a6b1a6=1": {
     "title": "Хиймэл оюун ухаанаар удирдуулсан халдлагууд эдийн засагт \"ноцтой\" аюул учруулж байна гэж ЭЗБХБ-аас анхааруулж байна",
     "summary": "Парист төвтэй урьдчилсан таамаглагч хиймэл оюун ухаан нь дэлхийн эдийн засгийн өсөлтийг хөхиүлэн дэмжиж байхад ч гэсэн \"бодит ертөнцөд хохирол учруулж\" болзошгүй гэж мэдэгджээ."
+  },
+  "https://echo.ls/dots-cwc/": {
+    "title": "Миний OpenAI Dot надаас асуухгүйгээр нээлт хийлээ",
+    "summary": "Сэтгэгдлүүд"
+  },
+  "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf": {
+    "title": "OpenAI: Дөрвөн хэмжээст Пуанкарегийн таамаглалыг үгүйсгэв [pdf]",
+    "summary": "Сэтгэгдлүүд"
+  },
+  "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026": {
+    "title": "OpenAI математикийн өгүүлэл: гайхалтай дөрвөн бөмбөрцөг, жигд Пуанкарегийн таамаглал худал",
+    "summary": "Сэтгэгдлүүд"
+  },
+  "https://an.dywa.ng/ecc.html": {
+    "title": "Хиймэл оюун ухаан нь NSA-гийн 2015 оноос хойш мэддэг байсан криптографийн халдлагыг дахин нээсэн үү?",
+    "summary": "Сэтгэгдлүүд"
+  },
+  "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys": {
+    "title": "P‑256, ED25519, Curve25519 ашиглан SSH болон PGP түлхүүрүүдийг хэрхэн олох, шинэчлэх вэ",
+    "summary": "Сэтгэгдлүүд"
+  },
+  "https://tinybrowser.ericc.ch/": {
+    "title": "Tinybrowser: Хөтөч дотор шууд ажилладаг хөтөч",
+    "summary": "Сэтгэгдлүүд"
+  },
+  "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/": {
+    "title": "OpenAI-ийн матриц үржүүлэх өгүүлэл нь компьютерийн шинжлэх ухааны илүү хүнд асуудлыг шийдсэн",
+    "summary": "Сэтгэгдлүүд"
+  },
+  "https://spectrum.ieee.org/anthropic-ipo-security": {
+    "title": "Клод одоо ч гэсэн хуучин шоронгоос зугтах арга замуудад автдаг",
+    "summary": "Сэтгэгдлүүд"
+  },
+  "https://cleanyour.tv": {
+    "title": "CleanYourTV: Android TV болон Google TV-ээс зар сурталчилгаа болон хэрэггүй програмуудыг устгана уу",
+    "summary": "Сэтгэгдлүүд"
+  },
+  "https://blesswrong.com": {
+    "title": "Та нар аль гурвалсан буруу үзэлд автсан бэ?",
+    "summary": "Сэтгэгдлүүд"
+  },
+  "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/": {
+    "title": "SEC-ийн шинэ мэдүүлэгт Nvidia өөрийн удирдлагуудыг буруутгаж байгаа бөгөөд Хуангийн шалгалт үргэлжилсээр байна",
+    "summary": "Улирлын тайлангаа яагаад хоцроож байгаагаа тайлбарлахдаа тус компани \"дээд удирдлагын хандлага\"-тай холбоотой асуудал байгааг онцолсон байна."
+  },
+  "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/": {
+    "title": "OpenAI-ийн жилийн орлого 50 тэрбум долларт ойртсон гэсэн мэдээлэл байна",
+    "summary": "Орлого нь энэ улиралд хөдөлгөөнгүй байсан гэж мэдээлсэн боловч тус компани нь хоёр шинэ Frontier загвараараа төлбөр тооцооны асуудалтай байсан бөгөөд сурталчилгааны орлого нь сайжирч магадгүй гэж мэдэгдсэн байна."
+  },
+  "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/": {
+    "title": "Yo нь интернэт хөгжилтэй байсан цагийг бидэнд сануулахын тулд эргэн ирлээ",
+    "summary": "2014 онд нэг үгээр мессеж илгээдэг байсан вирус шиг тархсан Yo апп нь эцэсээс эцэс хүртэлх шифрлэлт, виджет болон бусад шинэчлэлтүүдээр орчин үеийн шинэчлэлтийг хийж байна."
+  },
+  "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/": {
+    "title": "Хүн бүр чипэнд өлсөж байгаа тул TSMC Аризонагийн үйлдвэртээ 100 тэрбум доллар нэмж орууллаа",
+    "summary": "Та чип хүсэж байна уу? TSMC компани Аризона дахь шинэ чип үйлдвэртээ дахин 100 тэрбум доллар хөрөнгө оруулах гэж байна."
+  },
+  "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/": {
+    "title": "OpenAI нь бие даасан үнэлгээчдийнхээ тоог хязгаарлаж байна гэж Apollo Research-ийн удирдагч хэлэв",
+    "summary": "OpenAI-ийн лабораторид бие даасан үнэлгээчид ажиллах туршилтын төсөл нь аль хэдийн гомдол гаргаж эхэлсэн байна."
+  },
+  "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/": {
+    "title": "Tiger Global-ын доголдолтын дараа Энэтхэг улс дэлхийн стартап хөрөнгө оруулагчдад илүү тодорхой татварын гарын авлага өгч байна",
+    "summary": "Хэдэн сарын турш салбарын лобби хийсний үр дүнд гадаадын хөрөнгө оруулагчид Энэтхэгт татварын гэрээний хөнгөлөлтийг хэрхэн шаардах талаар тодорхой боллоо."
+  },
+  "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/": {
+    "title": "Женсен Хуангийн мэдүүлэг Nvidia-гийн асуудлыг хамаагүй том болгосон",
+    "summary": "Женсен Хуан чип хууль бусаар оруулж ирэх тухай мэдээллийг зогсоохын тулд Капитол Хилл рүү явсан бөгөөд энэ нь эсрэг үр дүнд хүргэсэн."
+  },
+  "https://techcrunch.com/2026/12/04/no-amazon-didnt-lay-off-goodreads-entire-engineering-team-just-some-of-them/": {
+    "title": "Үгүй ээ, Amazon Goodreads-ийн бүх инженерүүдийг ажлаас халаагүй (зөвхөн заримыг нь л халаасан)",
+    "summary": "Алдартай ном хянах аппликэйшн дэх ажил халалт нь Amazon эцэст нь Goodreads-ийг орхих болно гэсэн удаан хугацааны айдасыг дахин сэргээжээ."
+  },
+  "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/": {
+    "title": "Өгөгдлийн төвүүд болон стартапууд шинэ зөвшөөрлийн хуулийн төсөлтэй холбоотойгоор том өөрчлөлтүүдтэй тулгарч байна",
+    "summary": "Саяхан батлагдсан Хоёр намын Америкийн хүртээмжтэй байдал, ажлын байрны тухай хууль (BAAJA) нь өгөгдлийн төвүүд болон стартапуудын зөвшөөрлийн орчныг эрс өөрчлөхөөр амлаж байна."
+  },
+  "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/": {
+    "title": "Хиймэл оюун ухааны хөгжлийг саатуулж буй хамгийн том саад бол тооцоололд төлбөр төлөх явдал юм",
+    "summary": "Гадаад төрхөөрөө энгийн санагдах саад нь хиймэл оюун ухааны агентуудыг хяналтгүй тархахаас нь хориглож байж магадгүй юм: тэдний амьдрахын тулд шаардлагатай тооцоолох хүчийг олж, төлөх."
+  },
+  "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license": {
+    "title": "Чемберлейн таны өгөгдөлд байнгын лиценз олгож, үүнийг хиймэл оюун ухааныг сургахад ашиглаж болно",
+    "summary": "АНУ-д LiftMaster, MyQ, Chamberlain брэндүүдээрээ дамжуулан гарын авлагын хаалганы ихэнх нээгчийг үйлдвэрлэдэг Chamberlain Group компани таны гэрт нэвтэрч, харсан зүйлсээрээ хүссэн бүхнээ хийх эрхийг өөртөө олгож байгаа бололтой. 2027 оны 1-р сарын 6-нд би..."
+  },
+  "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm": {
+    "title": "TSMC Аризона мужид чип үйлдвэрлэх тав дахь үйлдвэрээ барьж эхэллээ",
+    "summary": "Тайванийн Хагас Дамжуулагч Үйлдвэрлэлийн Компани (TSMC) баасан гарагт Аризона мужид чип үйлдвэрлэх тав дахь үйлдвэрээ барьж эхэлсэн тухай CNBC болон Associated Press мэдээллээ. Ерөнхийлөгч Дональд Трамп Apple-ийн ерөнхий захирал асан Тим Кук, AMD-ийн ерөнхий захирал Лиза Су, Broadcom-ийн ерөнхий захирал Хок Та зэрэг томоохон технологийн удирдагчидтай нэгдлээ..."
+  },
+  "https://www.theverge.com/tldr/1050779/dare-for-adults": {
+    "title": "Эм нь хүн бүрт тохиромжтой биш",
+    "summary": "Та мэдэж байгаа байх, би үүнийг өөр хэн нэгэн бичнэ гэж найдаж байсан. Гэхдээ хангалттай хугацаа өнгөрч, сэтгүүл зүйн салбар хангалттай хумигдсан тул би үлдсэн цөөхөн хэдэн муухай үдэшлэгчин охидын нэг байж магадгүй гэсэн бодол надад төрлөө. Тиймээс, зүгээр, би хэлчихье: Зарим хүмүүс мансууруулах бодис хэрэглэх ёсгүй.…"
+  },
+  "https://www.theverge.com/science/1050754/nasa-viper-moon-rover-stolen-wheel-facebook": {
+    "title": "NASA-гийн хуучин гэрээлэгч хулгайлсан роверын дугуйгаа Фэйсбүүкээр худалдахыг оролдсоноо хүлээн зөвшөөрөв",
+    "summary": "АНУ-ын Техас мужийн Өмнөд дүүргийн прокурорын газрын мэдээлснээр, НАСА-гийн хуучин гэрээлэгч Кристофер Гарсиа 40,000 гаруй долларын үнэтэй роверын дугуйг хулгайлсан хэргээр лхагва гарагт засгийн газрын өмч хулгайлсан гэдгээ хүлээн зөвшөөрчээ. Гарсиагийн хулгайлсан дугуй нь НАСА-гийн Volatiles Invest..."
+  },
+  "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth": {
+    "title": "Трамп Женсен Хуангийн талаар байр сууриа өөрчилж байна уу — эсвэл үгүй юу?",
+    "summary": "Ерөнхийлөгч Дональд Трамп хүнд байдалд орсон Nvidia-гийн Гүйцэтгэх захирал Женсен Хуангийн талд зогсож байна - одоогоор. Баасан гарагийн өглөө Хуан Сенатын Банкны Хорооны өмнө хоёр өдрийн турш асуулт хариултын шалгалтанд орсны дараа Трамп сэтгүүлчдэд хэлэхдээ, сонсголоос \"ямар ч гэмт хэрэг байхгүй\" гэсэн бодолтой гарсан гэжээ. Ж..."
+  },
+  "https://www.theverge.com/gadgets/1050460/apple-airpods-5-earbuds-cyber-week-2026-deal-sale": {
+    "title": "Apple-ийн хамгийн сүүлийн үеийн анхан шатны AirPods өнөөдөр ердөө 99 доллараар худалдаалагдаж байна",
+    "summary": "Хар Баасан гаргийн худалдаа дуусч, үүнтэй хамт AirPods Pro 3-ын гайхалтай хямдрал ч дууслаа. Гэсэн хэдий ч та урт худалдааны баярын үеэр утасгүй чихэвч худалдаж авах боломжоо алдсан бол стандарт AirPods 5 нь одоо Amazon, Best Buy, Target-д 99 доллараар худалдаалагдаж байна..."
+  },
+  "https://www.theverge.com/tech/1050352/sonos-ios-mobile-app-iphone-home-screen-widgets": {
+    "title": "Sonos нь iOS аппликэйшн дээрээ iPhone-ийн үндсэн дэлгэцийн виджетүүдийг нэмлээ",
+    "summary": "8-р сард iOS-ийн шууд үйл ажиллагааг дэмжих болсноос хойш энэ долоо хоногийн эхээр Sonos iPhone аппликейшнийг шинэчилж, аппликейшнийг бүрэн нээх шаардлагагүйгээр тоглуулах удирдлага, дуртай зүйлс рүү хурдан нэвтрэх боломжийг олгодог гурван үндсэн дэлгэцийн виджет нэмсэн. Сүүлд тоглуулсан виджет эхэлнэ..."
+  },
+  "https://www.theverge.com/entertainment/1050313/ray-gunn-review-netflix": {
+    "title": "\"The Incredibles\" киноны найруулагч Netflix-ийн зориулж шинжлэх ухааны уран зөгнөлт кино хийжээ",
+    "summary": "Брэд Бердийн анимейшн бүтээлд үзүүлсэн нөлөөг цөөхөн найруулагч л үзүүлж чадсан байдаг. Түүний найруулагчийн хувиар хийсэн анхны гурван төсөл нь \"Төмөр аварга\", \"Гайхамшигт гэр бүл\", \"Рататуй\" байсан бөгөөд эдгээр нь бүгд энэ салбарт мөнхөд үлдэх ул мөр үлдээсэн бөгөөд цаг хугацаа өнгөрөх тусам үнэлэмж нь улам л өссөн мэт санагддаг. Энэ..."
+  },
+  "https://www.theverge.com/podcast/1050329/jensen-huangs-testimony-does-not-compute": {
+    "title": "Женсен Хуангийн мэдүүлэг тохирохгүй байна",
+    "summary": "Nvidia-гийн Гүйцэтгэх захирал Женсен Хуан энэ долоо хоногийн ихэнх хугацааг Вашингтон ДС-д өнгөрүүлж, Конгрессын гишүүдийн асуултанд хариуллаа. Үүний ихэнх нь хууль тогтоогчдыг тайвшруулаагүй мэт санагдсан урт хувийн хуралдаан байсан бөгөөд үлдсэн хэсэг нь Пүрэв гарагт болсон олон нийтийн сонсгол байсан бөгөөд энэ нь бүх зүйлийг улам хүндрүүлсэн байж магадгүй юм..."
+  },
+  "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBobFkxVEdEWF9WWW56eXNzRTZXSzRlUVc2cVVjR0tKZXY4c1o1U0ZyWUZCRTZOLWNUbGlhTUkwN01ESUZVWmVPdV8wYlRiVXh5WUx1dkdjc0ZSUGRW?oc=5": {
+    "title": "Антропик-д хэн нэгэн сонсож байна уу? - IEEE Spectrum",
+    "summary": "Антропик-д хэн нэгэн сонсож байна уу?  IEEE Spectrum"
+  },
+  "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRTZNRmVoU0ZJWlE3R1NoeXdjUE5EU1J1TTEzRzhVcmpSNDRxSnNYTmNMZm82LWNvU0NvdnpzQW1LLUFERm9iWXBjbXV2TVA5SS1weTJsRks5QTVFNC1Nek5NSGJOQXg3dGFCRlBoZE42bk1rZGQ0dm5oa1NoY1BuV2xIeGFFMXdsaEs5UkdCNlk0NWtIMGZWY2tzVjI?oc=5": {
+    "title": "Антропикийн хамтран үүсгэн байгуулагч энэ жилийн Клод загваруудын ихэнхийг хамаагүй бага тооцоололтоор сургасан гэж хэлэв - Business Insider",
+    "summary": "Антропикийн үүсгэн байгуулагч энэ жилийн Клод загваруудын ихэнхийг хамаагүй бага тооцоололтой  сургасан гэж хэлж байна Бизнес Инсайдер"
+  },
+  "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5LMGRTd0hTMFhiVGZ6bXZQaV9qdlhwTTF6WnNZbndLRWlpY3VZMkZ5MGVNM0JnbDBhVlFkZU1hUDZUZmJYRmNWemtiS0JldnFuWWhaM0E0U0NfQQ?oc=5": {
+    "title": "Хонитокен агуулсан хиймэл оюун ухааны агентууд - Anthropic",
+    "summary": "AI агентуудыг хонитокенуудаар хязгаарлах  Anthropic"
+  },
+  "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcDViMG5LSDZnMndMYzkxX3BWS2t6QXlwVldRWDVzZkdtbDI2TmZCZFZMdWc1dUFDQjFPb0pUUnNHaEI5MEdMeWJoRlJWbnVxV1dRaGhxeE1iY1FISm5YWmdsN3RiUzY1TjBxZmVhQWJrdGZBQklvNGYxNEdNV2dRWWVNbldETkJwaWVQcXRaaFpMM1M5RVR5X0xXTGxkSGxLSUp6cE9mNG1xWHlvZTNGb0NSSEhsUHN0WU5Cd01oMERlRlhO?oc=5": {
+    "title": "AWS нь Claude-ийг орон нутагт авчирч, үүлэн технологийг ашиглах боломжгүй үйлчлүүлэгчдийн төлөө Microsoft болон Google-тэй өрсөлдөж байна - GeekWire",
+    "summary": "AWS нь үүлэн технологийг ашиглах боломжгүй хэрэглэгчдийн төлөө Microsoft болон Google-тэй өрсөлдөн Claude-ийг орон нутагт нэвтрүүлж байна  GeekWire"
+  },
+  "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQM2pPX2pkcjVfaXNSX0duLXVLU2pDZ2VQR1FJbmlxSEZSYjNfdjlOc255bUNPQjhnZlhPOC1qaVdNM2MzZTJTLXBhMFE1cjJPYjZvbFFvQnlseTloMlhZMnowYWZZNk84Ym1JR21RMWtUX2VjYVNXZ19jNkhQb1JvWm9OdVNhU1o4SnIyMmVkTlNxR2JFUXJXekJweXRlQkpNTUFIMU9HTjBreFFFTU9zcnZFWVdGNDg2X3hTWnN2Y21yUlczMDBmX0l5U2t2NV9OM3VidUJxb2xOR3ZYclJz?oc=5": {
+    "title": "Антропик компани Клоуд хэрэглэгчийн бөмбөгийн талаарх хошигнолыг Холбооны Мөрдөх Товчоонд мэдээлснээр Өмнөд Солонгосын цагдаагийн байгууллага болон тактикийн нэгж түүний орон сууцанд ирсэн - The Decoder",
+    "summary": "Антропик компани Клод хэрэглэгчийн бөмбөгийн талаарх хошигнолыг Холбооны Мөрдөх Товчоонд мэдээлснээр Өмнөд Солонгосын цагдаа нар болон тактикийн нэгж түүний орон сууцанд иржээ  The Decoder"
+  },
+  "https://news.google.com/rss/articles/CBMitAFBVV95cUxOamV2ckNvTE1kNURERm5VUEg2ZUpDNzZzclVxeVd5Rlh5Nl82SnRNbGExVWpZVzdnTTJXVmxHSHZpazBNNnlzZ01nUF9ERGRyczFHWWotYV9MWU9JaFd1cGpVYlU5REdDQ3R6RTlQeTdHczFpMF9BVXQ3ektUVk5vbTk1ZzFNRHVuamdNb0liYno0WG1OVXJQa29rX3B5Rkt1YkZjbUpBVnJpX21takhKY2UzN07SAboBQVVfeXFMUDFrNWxNMEl3dmVMdHpUZk9FLUV2SDZMSVBEX0x3dFVMdFhuc1lIcnhpZDk1VGhtSElnbDlkcDU0emJQYWhNbEVKLUNlcjhqeXlWSGlsY2JWZkVfakNRbW9UeUZkekVrZGlhMkxNa3hUQmt6c1hfZjhGN1RaNDdEc3d1V0lMc3VtTklxbEVEQWRNTFRhQVBiQ09QYnFlTmQ3b1A1eTZ0eEpweVZDZDVtN1BfUmctXzZkUzRB?oc=5": {
+    "title": "Anthropic-ийн судалгаагаар түүний хэрэглэгчид хиймэл оюун ухаан ашигладаггүй хүмүүстэй адил аз жаргалтай байдаг гэж мэдэгджээ - Al Jazeera",
+    "summary": "Anthropic-ийн хэлснээр судалгаагаар түүний хэрэглэгчид хиймэл оюун ухаан ашигладаггүй хүмүүстэй адил аз жаргалтай байдаг гэжээ  Al Jazeera"
+  },
+  "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcFhfM1N6bzJ6NXpaM0pUMElzck50S3hhUk1Dd1dhM29qWnJoTW44MHcxdDd4WkpXNjd4NnZBbF9LaTZ4SkxoUzM5S1Z5UXBIbnZpV3hScV9jYml0dVU0eDZoVmFEaHhRMlcxUkw2NG5rTzhUeGJLZ0xyTGtiTHotbmc3QmItWUlpbGNTelpaMA?oc=5": {
+    "title": "Anthropic компани Claude-ийн вэб дэх шинэ төрхийг нэвтрүүлж байна - TestingCatalog AI Мэдээ",
+    "summary": "Anthropic компани Claude-ийн вэб хувилбарт шинэ төрх олгож байна  TestingCatalog AI Мэдээ"
+  },
+  "https://www.bloomberg.com/news/audio/2026-12-05/report-huang-s-answers-on-megaspeed-vague-nvidia-delays-10-q-mx9sspml": {
+    "title": "Тайлан: Хуангийн Мегаспеедтэй холбоотой хариултууд тодорхой бус, Nvidia 10-Q-ийг хойшлууллаа",
+    "summary": "Эх сурвалж: Bloomberg, 6:10"
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-05/huang-says-his-lawyers-told-him-to-preserve-documents": {
+    "title": "Хуан өөрийнхөө хуульч нар түүнд баримт бичгүүдийг хадгалахыг зөвлөсөн гэж хэлэв",
+    "summary": "Nvidia Corp.-ийн Гүйцэтгэх захирал Женсен Хуан хууль тогтоогчдод өмгөөлөгчид нь түүнд баримт бичиг, мессежүүдийг хадгалахыг зөвлөсөн боловч АНУ-ын хууль хяналтын байгууллагаас иймэрхүү хүсэлт ирсэн эсэх талаарх асуултаас зайлсхийсэн гэжээ."
+  },
+  "https://www.bloomberg.com/news/audio/2026-12-05/report-huang-s-answers-on-megaspeed-vague-nvidia-delays-10-q": {
+    "title": "Тайлан: Мегаспидийн талаар Хуангийн өгсөн хариултууд тодорхой бус, Nvidia 10-Q-ийг хойшлууллаа",
+    "summary": "Эх сурвалж: Bloomberg, 6:39"
+  },
+  "https://www.bloomberg.com/news/newsletters/2026-12-05/singapore-s-ai-hub-ambitions-could-bring-benefits-beyond-tech-jobs": {
+    "title": "Сингапурын хиймэл оюун ухааны төвийн хүсэл эрмэлгэл нь технологийн ажлын байрнаас гадна ашиг тусыг авчрах боломжтой",
+    "summary": "Дэлхийн нэр хүндтэй компаниудын тоо өсөн нэмэгдэж байгаа нь эдийн засгийн боломжийн зөвхөн нэг хэсэг юм."
+  },
+  "https://www.bloomberg.com/news/audio/2026-12-05/bloomberg-hot-pursuit-stephan-winkelmann-podcast": {
+    "title": "Bloomberg Hot Pursuit!: Стефан Винкельманн (Подкаст)",
+    "summary": "Эх сурвалж: Bloomberg, 0:00"
+  },
+  "https://www.bloomberg.com/news/audio/2026-12-05/report-china-used-ai-to-hack-agencies-nvidia-delays-10-q-filing": {
+    "title": "Тайлан: Хятад улс агентлагуудыг хакердахын тулд хиймэл оюун ухааныг ашигласан, Nvidia 10-Q тайлангаа гаргахыг хойшлууллаа",
+    "summary": "Эх сурвалж: Bloomberg, 6:09"
+  },
+  "https://www.bloomberg.com/news/audio/2026-12-04/bloomberg-businessweek-daily-openai-s-revenue-push-podcast": {
+    "title": "Bloomberg Businessweek Daily: OpenAI-ийн орлогын өсөлт (Подкаст)",
+    "summary": "Эх сурвалж: Bloomberg, 0:00"
+  },
+  "https://www.bloomberg.com/news/audio/2026-12-04/bloomberg-money-december-4th-2026-podcast": {
+    "title": "Bloomberg Money: 2026 оны 12-р сарын 4 (Подкаст)",
+    "summary": "Эх сурвалж: Bloomberg, 0:00"
+  },
+  "https://www.bloomberg.com/news/audio/2026-12-04/report-china-used-ai-to-hack-us-agencies-nvidia-delays-10-q-mx9lwt8d": {
+    "title": "Тайлан: Хятад улс АНУ-ын агентлагуудыг хакердахын тулд хиймэл оюун ухааныг ашигласан, Nvidia 10-Q-г хойшлууллаа",
+    "summary": "Эх сурвалж: Bloomberg, 5:38"
+  },
+  "https://www.bloomberg.com/news/audio/2026-12-04/stock-movers-nvidia-anthropic-salesforce-podcast": {
+    "title": "Хувьцааны хөдөлгөөн: Nvidia, Anthropic, Salesforce (Подкаст)",
+    "summary": "Эх сурвалж: Bloomberg, 4:47"
+  },
+  "https://www.entrepreneur.com/business-news/what-chairing-the-space-force-association-taught-me-about-ai-governance-that-most-boardrooms-miss": {
+    "title": "Сансрын хүчний холбооны даргаар ажиллах нь хиймэл оюун ухааны засаглалын талаар ихэнх удирдах зөвлөлүүдийн анзаардаггүй зүйлийг надад заасан юм.",
+    "summary": "Удирдах зөвлөлүүд тодорхой эзэмшигчдийг томилох, хороодын ачааллыг бууруулах, хяналтыг системдээ нэвтрүүлэх замаар хяналтаа алдахгүйгээр хиймэл оюун ухааныг нэвтрүүлэх үйл явцыг хурдасгах боломжтой."
+  },
+  "https://www.entrepreneur.com/building-a-business/i-didnt-set-out-to-build-a-fintech-company-i-was-just-trying-to-fix-my-own-business": {
+    "title": "Би Финтек компани байгуулах зорилгоор эхлээгүй. Би зүгээр л өөрийн бизнесийг засах гэж оролдсон юм.",
+    "summary": "Финтекийн олон санаа нь танилцуулгын слайдаас хол эхэлдэг. Энгийн бизнес ижил үйл ажиллагааны асуудлаас болж цаг алдаж байхад эхэлдэг."
+  },
+  "https://www.entrepreneur.com/entrepreneurs/exhaustion-shouldnt-define-success-for-women-entrepreneurs-heres-how-to-build-a-business-that-doesnt-require-it": {
+    "title": "Ядарсан байдал нь эмэгтэй бизнес эрхлэгчдийн амжилтыг тодорхойлох ёсгүй. Ядаргаа шаарддаггүй бизнес байгуулах арга энд байна.",
+    "summary": "Бид завгүй байхыг амжилтын шинж тэмдэг гэж хэвийн болгосон. Гэхдээ хэрэв таны бизнес таныг үргэлж ядарсан байхыг шаарддаг бол амжилт гэж үнэндээ юу болохыг дахин тодорхойлох цаг болсон байж магадгүй юм."
+  },
+  "https://www.entrepreneur.com/entrepreneurs/not-every-business-problem-needs-another-hire-heres-what-to-consider-first": {
+    "title": "Бүх бизнесийн асуудалд шинэ хүн ажилд авах шаардлагагүй. Эхлээд анхаарах зүйлс энд байна.",
+    "summary": "Дараагийн ажилтнаа ажилд авахаасаа өмнө ажлыг зурагла. Хиймэл оюун ухаан гүйцэтгэлийг хямд болгосон. Одоо давуу тал нь шүүлт юм."
+  },
+  "https://www.entrepreneur.com/building-a-business/i-let-an-ai-voice-recorder-listen-to-my-conversations-for-3-months-the-results-surprised-me": {
+    "title": "Би хиймэл оюун ухааны дуу хураагчаар 3 сарын турш яриагаа сонсууллаа. Үр дүн нь намайг гайхшруулсан.",
+    "summary": "Би үүнийг уулзалт, ярилцлагад авч явж, онцлогууд нь хэрэгцээнд нийцэж байгаа эсэхийг шалгасан."
+  },
+  "https://www.entrepreneur.com/business-news/tight-cash-flow-uncover-the-profit-hiding-in-your-inventory": {
+    "title": "Мөнгөн гүйлгээ муу байна уу? Таны бараа материалын нөөцөд нуугдаж буй ашгийг илрүүл.",
+    "summary": "Бараа материалын жинхэнэ өртгийг ойлгохгүй байх, бараа материалын хяналтад цоорхой гарах нь жинхэнэ ашгийг нууж, эргэлтийн хөрөнгийг хязгаарлах болно."
+  },
+  "https://www.entrepreneur.com/building-a-business/ive-spent-20-years-pitching-the-media-here-are-5-things-founders-still-get-wrong-about-pr": {
+    "title": "Би 20 жил хэвлэл мэдээллийн хэрэгсэлд танилцуулга хийсэн. Энд үүсгэн байгуулагчид Олон нийттэй харилцах харилцааны талаар одоо ч буруу ойлгодог 5 зүйл байна.",
+    "summary": "Хэвлэл мэдээллийн хэрэгсэл өөрчлөгдсөн ч үүнд оролцохтой холбоотой зарим буруу ойлголт өөрчлөгдөөгүй байна."
+  },
+  "https://www.entrepreneur.com/business-news/jo-koy-sells-out-arenas-and-still-hands-out-flyers-on-the-street-nobody-knows-you": {
+    "title": "Жо Кой цэнгэлдэх хүрээлэнгүүдийг дүүргэж, гэсэн ч гудамжинд зар сурталчилгаа тараасаар байна: \"Хэн ч чамайг танихгүй байна!\"",
+    "summary": "Инээдмийн жүжигчин хэлэхдээ, амжилтад хүрэх гол түлхүүр бол хэзээ ч өөрийгөө амжилтад хүрсэн гэж бодохгүй байх явдал юм: \"Өөрийнхөө эгог толгойд нь бууд!\""
+  },
+  "https://www.entrepreneur.com/business-news/this-startup-raised-93-5-million-for-headphones-that-read-your-lips": {
+    "title": "Энэхүү стартап нь таны уруулыг уншдаг чихэвч үйлдвэрлэхэд 93.5 сая доллар босгосон байна.",
+    "summary": "Бугуйн суваг ба хоолойны хөшүүр нь Tacit-ийн үүсгэн байгуулагчийг төхөөрөмжүүдтэйгээ ярих илүү чимээгүй аргыг хайхад хүргэсэн."
+  },
+  "https://www.entrepreneur.com/business-news/skydance-could-cut-up-to-8000-jobs-after-its-111-billion-warner-bros-deal": {
+    "title": "Skydance компани 111 тэрбум долларын үнэтэй Warner Bros.-ийн гэрээний дараа 8,000 хүртэл ажлын байрыг цомхотгож магадгүй байна. Хэн ажлаас халагдах вэ?",
+    "summary": "Дэвид Эллисоны шинэ медиа эзэнт гүрэн 87 тэрбум долларын өртэй бөгөөд хиймэл оюун ухаан нь түүний өрийг төлөх төлөвлөгөөний нэг хэсэг юм."
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-05/china-highway-tunnel-fire-kills-22-in-fujian-province-cctv-says": {
+    "title": "Хятадын Фужиян мужийн хурдны замын туннелийн гал түймрээр 22 хүн амиа алдлаа гэж CCTV мэдээллээ",
+    "summary": "Төрийн телевиз \"Хятадын Төв Телевиз\"-ийн мэдээлснээр, Хятадын зүүн өмнөд хэсгийн хурдны замын туннелийн дотор ачааны машин гал авалцсаны улмаас дор хаяж 22 хүн амиа алджээ."
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-to-delay-sec-report-in-wake-of-jensen-huang-scandal": {
+    "title": "Nvidia SEC-ийн тайланг хойшлуулж, Хуангийн дуулианд шинэ хэмжээс нэмлээ",
+    "summary": "Nvidia Corp. компани дотоод хяналтынхаа \"материаллаг сул талууд\"-ын талаарх болгоомжлолоос болж удаан хүлээгдсэн улирлын тайлангаа хойшлуулснаар хүнд байдалд орсон Гүйцэтгэх захирал Женсен Хуангийн эргэн тойрон дахь хямрал улам өргөжсөн байна."
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-05/wall-street-week-jensen-s-second-term-housing-paradox-video": {
+    "title": "Уолл Стрийтийн долоо хоног | Женсений хоёр дахь хугацаа, Денверийн орон сууцны парадокс, Баффеттийн үргэлжилсэн сургамжууд",
+    "summary": "Энэ долоо хоногт IBM-ийн ерөнхий захирал асан Сэм Палмисано болон IPO зөвлөх Лиз Байер нар Женсен Хуангийн дуулиан Nvidia-д, олон нийтэд нээлттэй болоход бэлтгэж буй дараагийн үеийн технологийн компаниудад, мөн ерөнхийдөө корпорацийн засаглалд ямар нөлөө үзүүлэх талаар ярилцлаа. Мөн ...-д хувьцаа эзэмшдэг 1 их наяд долларын хэмжээтэй үндэсний хөрөнгө оруулалтын сан..."
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-slides-below-50-000-on-ai-driven-encryption-fears": {
+    "title": "Хиймэл оюун ухаанаар ажилладаг шифрлэлтийн айдасны улмаас Биткойн 42,000 доллараас доош унав",
+    "summary": "Биткойн бараг гурван жилийн хугацаанд анх удаа 42,000 доллараас доош унаж, Уолл Стрийт крипто валютын зах зээлийг шинэ үеийн хөрөнгө оруулагчдад нээж өгснөөс хойш олсон ашгийг устгасан борлуулалтыг улам бүр нэмэгдүүллээ."
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-05/bofa-ceo-moynihan-on-dealmaking-with-warren-buffett-video": {
+    "title": "Баффетт: Том банкууд, тавилгын дэлгүүрүүд болон бусад бүх зүйлд тэрбум доллар оруулсан хөрөнгө оруулагч",
+    "summary": "Уоррен Баффет 2011 онд Брайан Мойнихантай утсаар ярьсан үед Америкийн Банкны Гүйцэтгэх захирал түүнтэй хэзээ ч уулзаж байгаагүй. Маргааш өглөө гэхэд Баффет 5 тэрбум доллар хөрөнгө оруулсан бөгөөд компанийн чиг хандлага нэг шөнийн дотор өөрчлөгдсөн байна. Мойнихан энэ итгэлийн санал ямар утгатай байсан, Баффет ямар хүн байсан талаар бодож байна..."
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-04/masters-in-business-with-vlad-tenev-video": {
+    "title": "\"Стонкс\"-оос 24/7 цагийн худалдаа хүртэл: Влад Теневтэй хамт Бизнесийн магистр",
+    "summary": "Барри Робинхудын ТУЗ-ийн дарга, Гүйцэтгэх захирал Влад Теневтэй ярилцлаа. Тэд Robinhood-ийн анхны нээлтийн талаар, GameStop-ийн богино хугацааны шахалттай үе дэх тус компанийн үүрэг, тэдний сурсан зүйлийн талаар ярилцлаа. Тэд мөн Robinhood-ийн 24/7 цагийн хувьцааны арилжаа руу шилжих, Владын уламжлалт бус ... үүсгэсэн талаар ярилцсан."
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-04/hungary-s-outlook-raised-at-fitch-completing-ratings-hat-trick": {
+    "title": "Fitch-ийн зүгээс Унгарын төлөвийг дээшлүүлж, үнэлгээний гурвалсан амжилтыг бүрдүүллээ",
+    "summary": "Ерөнхий сайд Петер Мажарын төсвийн алдагдлыг бууруулах, эцэст нь еврог нэвтрүүлэх төлөвлөгөө нь Зүүн Европын Холбооны улсын ирээдүйн төлөвийг сайжруулсан тул Унгарын төрийн өрийн төлөвийг Fitch Ratings-ээс сөрөгөөс тогтвортой болгож өсгөсөн байна."
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-04/futures-slip-on-openai-revenue-worries-looming-us-jobs-report": {
+    "title": "Хиймэл оюун ухааны худалдааны хямрал нэмэгдэж, Nvidia-ийн хувьцааны үнэ унахад АНУ-ын хувьцааны үнэ унав",
+    "summary": "Баасан гарагт АНУ-ын хөрөнгийн зах зээл унаж, хиймэл оюун ухааны хөгжлийн ирээдүйн талаарх тодорхойгүй байдлаас болж технологийн томоохон компаниудын хувьцааны үнэ буурч, Nvidia Corp. компанийн хувьцааны үнэ гол индекст нөлөөлсөн байна."
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-04/bloomberg-money-12-4-2026-video": {
+    "title": "Баффеттын өв сан, Хэрэглэгчийн домог, Шөнийн худалдаа",
+    "summary": "Bloomberg Money нь манай дэлхийн мэдээний редакцын мэдээллээр дэмжигдэн таны санхүүгийн амьдралын зүрхний цохилтыг мэдэрдэг. Өнөөдрийн зочид: PensionBee-ийн Гүйцэтгэх захирал Роми Савова, Mastercard Эдийн засгийн хүрээлэнгийн Ерөнхий эдийн засагч Мишель Мейер. (Эх сурвалж: Bloomberg)"
+  },
+  "https://www.ft.com/content/5b6c122b-1b13-4d06-8f4e-b43705b68803?syn-25a6b1a6=1": {
+    "title": "Nvidia компани санхүүгийн тайлангийн хяналтад \"материаллаг сул талууд\" илрүүллээ",
+    "summary": "Чип үйлдвэрлэгч аварга компани нь гүйцэтгэх захирал Женсен Хуангийн талаархи удирдах зөвлөлийн шалгалт өргөжихийн хэрээр улирлын тайлангаа \"гаргах боломжгүй\" гэж мэдэгдэв."
+  },
+  "https://www.ft.com/content/a29e107f-268c-42ce-a8bb-24c6dea1d0cf?syn-25a6b1a6=1": {
+    "title": "Nvidia-гийн тайлан гаргах хугацаа хойшилсноор чип үйлдвэрлэгч компанийн талаар шинэ асуултууд гарч ирлээ",
+    "summary": "Буруу \"дээд удирдлагын хандлага\" нь санхүүгийн тайлангийн чанарт эргэлзээ төрүүлдэг"
+  },
+  "https://www.ft.com/content/58765f40-01dc-4a5e-9534-5abab8f43306?syn-25a6b1a6=1": {
+    "title": "Трамп Хуангийн мэдүүлэгт \"ямар ч гэмт хэргийн шинж байхгүй\" гэж хэлэв",
+    "summary": "АНУ-ын Ерөнхийлөгч Конгресст болсон хүнд хэцүү сонсголын дараа Nvidia-гийн гүйцэтгэх захирлыг хамгааллаа"
+  },
+  "https://www.ft.com/content/85e78bb6-9e5e-4acf-a0c2-1290c81d1c46?syn-25a6b1a6=1": {
+    "title": "Женсен Хуангийн даруу байдал",
+    "summary": "Вашингтонд өнгөрүүлсэн гурван өдөр Nvidia-гийн захирлыг хууль тогтоогчид болон салбарын хамт олноосоо итгэл үнэмшлээ алдахгүйн төлөө тэмцэхэд хүргэв."
+  },
+  "https://www.ft.com/content/acd8997a-cc96-4da9-9b96-0d0ad3396837?syn-25a6b1a6=1": {
+    "title": "Дамиен Бертранд, Louis Vuitton-д ажиллаж буй тансаг зэрэглэлийн ахмад ажилтан",
+    "summary": "Ам сайтай франц эр LVMH-ийн хамгийн үнэт брэндийг сэргээх үүрэг хүлээн авсан байна."
+  },
+  "https://www.ft.com/content/66ecbc70-6295-472d-bab1-9568e0a0d6ba?syn-25a6b1a6=1": {
+    "title": "Уоррен Баффеттын утга учир",
+    "summary": "Америкийн домогт хүн бизнес, нийгэмд үлдэх сургамж үлдээв"
+  },
+  "https://www.ft.com/content/c03044cf-133c-4e95-a887-a314462cd148?syn-25a6b1a6=1": {
+    "title": "АНУ-ын нисгэгчийг F-16 сөнөөгч онгоц Ираны ойролцоо унасны дараа аварсан байна",
+    "summary": "Дональд Трамп Хормузын хоолойн ойролцоо болсон осол гарсан гэдгийг баталсан ч онгоцыг унагасан эсэхийг хэлээгүй байна."
+  },
+  "https://www.ft.com/content/a44619d4-8c3f-4443-8c36-592be4814df3?syn-25a6b1a6=1": {
+    "title": "Anthropic болон OpenAI системүүд Хятадын төрийн хакеруудад өртөмтгий",
+    "summary": "Шалгалтаар лабораториуд загварын жин болон бусад эмзэг судалгааг хулгайлах зорилготой нарийн төвөгтэй кибер халдлагаас хамгаалах хангалттай хамгаалалтгүй болохыг тогтоожээ."
+  },
+  "https://www.ft.com/content/6fd7b7de-ee44-46da-959e-6ba98f758aa0?syn-25a6b1a6=1": {
+    "title": "Жон Болтон нууц баримт бичгийг буруу харьцсаны улмаас зургаан сарын хорих ял сонссон байна",
+    "summary": "АХБ-ны шүүх Трампын хуучин албан тушаалтанд таван жилийн хорих ял оноохыг АНУ-ын тойргийн шүүгчээс хүссэн байна."
+  },
+  "https://www.marketwatch.com/story/jensen-huang-said-i-do-not-recall-more-than-100-times-in-house-testimony-and-other-new-takeaways-3fbb2560?mod=mw_rss_topstories": {
+    "title": "Яагаад Nvidia-гийн Гүйцэтгэх захирал Алиса Хуантай харилцаагаа тасалсан гэж хэлсэн бэ — болон Төлөөлөгчдийн Танхимд өгсөн мэдүүлгээс авсан бусад дүгнэлтүүд",
+    "summary": "Nvidia гол баримт бичгийг хойшлуулснаа хүлээн зөвшөөрснөөс хэдхэн хормын дараа хаалттай сонсголын дэлгэрэнгүй бичлэгийг нийтэлсэн."
+  },
+  "https://www.marketwatch.com/story/you-will-soon-be-able-to-trade-stocks-almost-all-day-long-what-to-know-about-the-new-23-5-trading-ed3cc239?mod=mw_rss_topstories": {
+    "title": "Та удахгүй бараг өдрийн турш хувьцаагаар арилжаа хийх боломжтой болно. Шинэ 23/5-ын арилжааны талаар юу мэдэх хэрэгтэй вэ.",
+    "summary": "Nasdaq, NYSE Arca нь арилжааг 23 цаг болгон өргөжүүлэх шөнийн сессийг нэмэх болно."
+  },
+  "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories": {
+    "title": "Надад 700,000 долларын хөрөнгө оруулалтын данс байна. Миний зөвлөх надаас харилцан сангийн хувьцаагаа худалдаж, татварын алдагдлыг цуглуулахыг хүсэж байна. Энэ нь зөв үү?",
+    "summary": "“Энэ стратеги сонсогдож байгаа шигээ үргэлж амжилттай байдаггүй гэж би уншсан.”"
+  },
+  "https://www.marketwatch.com/story/the-s-p-500-is-shaking-up-its-ranks-adding-these-stocks-from-the-energy-and-healthcare-sectors-70dc83f4?mod=mw_rss_topstories": {
+    "title": "S&P 500 нь эрчим хүч, эрүүл мэндийн салбарын эдгээр хувьцааг нэмж, жагсаалтаа өөрчилж байна.",
+    "summary": "Cheniere Energy болон Roivant Sciences компаниуд 12-р сарын 21-нд S&P 500-д нэгдэх болно."
+  },
+  "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories": {
+    "title": "\"Энэ бол 8 жилийн зовлон байсан\": Миний эгч эцэг эхийн минь 1.8 сая долларын өвийг хоосолсон. Тэр үүнийг маш амархан хийсэн.",
+    "summary": "“Тэрээр тэдний бүх өмч хөрөнгөд хяналтгүй нэвтрэх эрхтэй байсан ч юу ч аваагүй гэдгээ мэдэгдсэн.”"
   }
 }
