@@ -21146,5 +21146,261 @@
   "https://www.ft.com/content/b86fb1a2-f147-4a71-8da1-8376b93f8bc5?syn-25a6b1a6=1": {
     "title": "Долларын ханш өсөлт ашигтай кэрри-трейдэд нөлөөлж байна",
     "summary": "АНУ-ын хүүний ханшийн өсөлтийн хүлээлт нэмэгдсэн нь долларын сонирхлыг нэмэгдүүлж, хөгжиж буй зах зээл болон түүхий эдийн валютад нөлөөлсөн."
+  },
+  "https://github.com/tiann/iDroid": {
+    "title": "iOS 27-г Android дээр апп хэлбэрээр ажиллуулна уу",
+    "summary": "Сэтгэгдлүүд"
+  },
+  "https://soghoian.net/blog/internet-needs-new-locks/": {
+    "title": "Интернэтэд шинэ түгжээ хэрэгтэй байна. NSA-д тэдгээрийг сонгохыг бүү зөвшөөр",
+    "summary": "Сэтгэгдлүүд"
+  },
+  "https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/": {
+    "title": "Vevo үйл ажиллагаагаа зогсоож байгаа ч хөгжмийн клипүүд үлдэх болно",
+    "summary": "Сэтгэгдлүүд"
+  },
+  "https://blog.bosscher.ch/posts/linux_memory_hierarchy/": {
+    "title": "RAMpocalypse-ийг даван туулах: Linux дээрх swap, zram болон zswap",
+    "summary": "Сэтгэгдлүүд"
+  },
+  "https://hatamoto.dev/post/funding-hatamoto-300k-no-vc": {
+    "title": "Би өөрийн нээлттэй эхийн CMS-дээ 300 мянган долларын санхүүжилт хийж байна",
+    "summary": "Сэтгэгдлүүд"
+  },
+  "https://github.com/facebookresearch/universal-brain": {
+    "title": "Метагийн Универсал тархины загвар: таван тархины төхөөрөмжид зориулсан нэг кодлогч, 113 мянган цаг",
+    "summary": "Сэтгэгдлүүд"
+  },
+  "https://www.fortiguard.com/psirt/FG-IR-26-290": {
+    "title": "Fortinet нь FortiManager-ийн баталгаажуулалтын тойрч гарахыг бодит орчинд ашиглаж байгааг баталлаа (CVSS 9.6)",
+    "summary": "Сэтгэгдлүүд"
+  },
+  "https://olo-desktop.com/": {
+    "title": "Olo – BeOS-ийн сүнсээр бүтсэн Linux-ийн бүрэн ширээний компьютер",
+    "summary": "Сэтгэгдлүүд"
+  },
+  "https://toaster.locust.lol": {
+    "title": "Тостер – Ямар ч зүйлийг шууд Strudel код болгон хувиргана",
+    "summary": "Сэтгэгдлүүд"
+  },
+  "https://causisresearch.com/notes/odes-in-constant-memory/": {
+    "title": "O(1) санах ойтой CPU дээрх дуу чимээтэй цагийн цуваанаас дифференциал тэгшитгэлийг сурах",
+    "summary": "Сэтгэгдлүүд"
+  },
+  "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/": {
+    "title": "Карл Пей-ийн хэлснээр, хиймэл оюун ухаантай зүүгээр хэрэглэх төхөөрөмжүүдийн салбарт өрсөлдөгчөөс илүү зүйл болох төлөвлөгөө байхгүй гэжээ.",
+    "summary": "Пэй-гийн хэлснээр Nothing компани нь одоохондоо үйл явцдаа хиймэл оюун ухааныг ашигладаггүй бөгөөд тэрээр үүнийг илүү хурдан хэрэгжүүлэхийг хүсч байна."
+  },
+  "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/": {
+    "title": "Nvidia саяхан өөрийн бизнесийн асуудлуудын талаар олон шинэ анхааруулга гаргалаа",
+    "summary": "Nvidia-гийн албан ёсны 10-Q тайлан нь экспортын дүрэм журмаас эхлээд Хятад дахь борлуулалт, неоклаудын асуудал хүртэлх бизнесийн асуудлуудын талаарх анхааруулга, хүлээн зөвшөөрлөөр дүүрэн байв."
+  },
+  "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/": {
+    "title": "X-ийн хуучин бүтээгдэхүүний дарга Foil нэртэй итгэлцлийн дэд бүтцийн стартап компани байгууллаа",
+    "summary": "Шинэ стартап компаниуд нь агентууд дижитал амьдралын урсгалд улам бүр нэгдэж байгаа тул компаниудад сайн бот болон муу ботын хоорондох ялгааг ойлгоход туслахыг зорьж байна."
+  },
+  "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/": {
+    "title": "Хиймэл оюун ухааны тусламжтайгаар эм бүтээх стартап Valkai нь Sequoia, Index, a16z-ээс хөрөнгө оруулалт авсны дараа 1.5 тэрбум доллараар үнэлэгдлээ",
+    "summary": "29 настай Вигнеш Ражендраны удирддаг стартап компани болох Valkai нь Лхагва гарагт 2 жилийн ойтойгоо золгож буй тус компанийн үнэлгээг 1.5 тэрбум доллараар тооцож, B цувралын санхүүжилтийн шатыг зарласан байна."
+  },
+  "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/": {
+    "title": "Nvidia компанийн Гүйцэтгэх захирал Жэнсэн Хуангийн цалинг 1 доллар болгож бууруулжээ",
+    "summary": "Лхагва гарагийн арилжааны хаалтын хонх дугарсны дараа гаргасан 8-K мэдэгдэлдээ тус компани Гүйцэтгэх захирал Жэнсэн Хуангийн цалинг санхүүгийн жилийн төгсгөл хүртэл 1 доллар болгон бууруулна гэж мэдэгдсэн байна."
+  },
+  "https://techcrunch.com/2026/12/09/oura-faces-u-s-patent-setback-in-smart-ring-battle-with-ultrahuman/": {
+    "title": "Oura нь Ultrahuman-тай ухаалаг бөгжний маргаанд АНУ-ын патентын асуудлаар доголдолтой тулгарч байна",
+    "summary": "АНУ-ын Патентын газрын үндсэн шийдвэр Оурагийн эсрэг гарсан ч энэ нь Ultrahuman-ийн Ring Air-ийн АНУ руу импортлох хоригийг автоматаар хүчингүй болгохгүй. Шаардлагатай бол давж заалдах гомдол гаргана гэж Oura мэдэгджээ."
+  },
+  "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/": {
+    "title": "World Mechanics нь роботуудыг удирддаг хиймэл оюун ухааныг судлах зорилгоор 30 сая доллараар үйл ажиллагаагаа эхлүүлж байна",
+    "summary": "Шинэ лаборатори нь үүсгүүрийн хиймэл оюун ухаан физик ертөнцийг хэрхэн ойлгодог болохыг ойлгохын тулд мэдрэлийн сүлжээний гүн рүү нэвтрэх болно гэж мэдэгджээ."
+  },
+  "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/": {
+    "title": "Сенатор Хоули өгөгдлийн төвийн мораторийн хуулийн төслийг танилцуулж байна. Энэ бол Бүгд найрамдах намынхны санаачилсан анхны хуулийн төсөл юм.",
+    "summary": "Дунд хугацааны сонгуулиар мэдээллийн төвүүд сонгогчдын дунд хэр их таагүй хандлагатай байгааг харуулсны дараа Бүгд найрамдах намын хууль тогтоогчид илүү их сонгогчдын дарамттай тулгарч магадгүй юм."
+  },
+  "https://techcrunch.com/2026/12/09/you-might-be-able-to-get-an-iphone-duo-for-the-holidays-after-all/": {
+    "title": "Та эцэст нь баярын өдрүүдэд iPhone Duo авах боломжтой байж магадгүй юм.",
+    "summary": "Apple-ийн борлуулалтын сургалтын видео болон бие даасан бараа материалын хяналтын мэдээллээс харахад эвхэгддэг iPhone-ыг олох нь улам бүр хялбар болж байгааг харуулж байна."
+  },
+  "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/": {
+    "title": "Хиймэл оюун ухааны Жевонсын парадокс нь хүчээ алдаж магадгүй юм",
+    "summary": "Citadel Securities болон аж ахуйн нэгжийн зарлагын платформ Ramp-ын хийсэн шинэ судалгаагаар хиймэл оюун ухааны дэд бүтцийн зардлын өсөлтийг зөвтгөсөн хиймэл оюун ухааны Жевонсын парадокс нь сул талуудтай болох нь илэрч эхэлж байна."
+  },
+  "https://www.theverge.com/news/1052753/nvidia-reflex-2-release-date-the-finals": {
+    "title": "Nvidia эцэст нь бүх GeForce RTX GPU-уудын хоцрогдлыг багасгахын тулд Reflex 2-ыг гаргалаа",
+    "summary": "Nvidia нь хоцрогдлыг бууруулах шинэ технологи болох Reflex 2-ыг анх зарласнаас хойш бараг хоёр жилийн дараа эцэст нь гаргаж байна. Олон тоглогчтой болон ганц тоглогчтой тоглоомуудын хоцрогдлыг бууруулдаг анхны Reflex технологийг аль хэдийн 200 гаруй тоглоом дэмжиж байгаа ч Reflex 2 нь зөвхөн T...-д нэвтрэх гэж байна."
+  },
+  "https://www.theverge.com/tech/1053106/baseus-security-v2-pro-dash-cam-4k-parking-sentry-solar-powered": {
+    "title": "Baseus-ийн нарны эрчим хүчээр ажилладаг жолооны камер нь таны зогсоол дээрх машиныг дотор болон гадна талыг нь хоёр долоо хоногийн турш хянана",
+    "summary": "Өнгөрсөн жил Baseus компани автомашинаа удаан хугацаагаар зогсоол дээр хараа хяналтгүй орхисон үед түүний гадна талд болсон үйл явдлыг бичих зориулалттай автомашины камер гаргасан. Өнөөдөр компаниас танилцуулсан шинэ Baseus Security V2 Pro Dash Cam 4K нь цэнэглэдэг... ашиглан ижил төстэй функцийг санал болгож байна."
+  },
+  "https://www.theverge.com/games/1053497/untitled-goose-game-house-house-xbox-store-pulled-boycott": {
+    "title": "House House нь Untitled Goose Game-ийг Xbox-оос татсан гэдгээ баталлаа",
+    "summary": "Untitled Goose Game-ийг бүтээсэн House House компани Палестины удирдлага дорх BDS (Байкот, Хөрөнгө оруулалтаас татгалзах, Хориг арга хэмжээ) хөдөлгөөнтэй нийцэж, тус тоглоомыг Xbox Store-оос хассан гэдгээ The Verge-д баталлаа. BDS хөдөлгөөн нь Microsoft-ыг тус компанийн ...-ийн улмаас 2025 онд \"тэргүүлэх\" зорилт болгон тодорхойлсон."
+  },
+  "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations": {
+    "title": "OpenAI-ийн мэдээлснээр ChatGPT нь бусдад \"хүчирхийллийн эрсдэл\" учруулж болзошгүй яриа өрнөх үед шинэ арга хэмжээ авдаг болжээ.",
+    "summary": "OpenAI нь \"хүчирхийллийн талаарх тогтвортой, санаа зовоосон сонирхлыг илэрхийлсэн\" яриа өрнөх үед оролцох зорилгоор ChatGPT-д шинэ хамгаалалтын арга хэмжээг дэлгэрэнгүй тайлбарласан бөгөөд үүнд чатад автоматаар сэрэмжлүүлэг өгөх, яриаг дуусгах, хэрэглэгчдийн дансны нэвтрэх эрхийг түр хугацаагаар зогсоох зэрэг арга хэмжээ багтана. Туршилтын үеэр хамгаалалттай дансууд..."
+  },
+  "https://www.theverge.com/entertainment/1052942/dune-part-three-review": {
+    "title": "\"Элсэн манхан\": Гуравдугаар хэсэг нь гурвалсан киноны цувралыг гайхалтайгаар өндөрлүүлнэ",
+    "summary": "Денис Вилнёв өөрийн өмнөх \"Дюн\" кино бүрээрээ Фрэнк Хербертийн амтлагчаар хөдөлгөгдсөн ордоны заль мэхээр дүүрэн гайхамшигт ертөнцийг бараг л байгалийн гайхамшгаас давсан үзэсгэлэн гоо, өгүүлэмжийн тодорхой байдлаар дүрсэлж чадсан юм. \"Элсэн манхан: Нэгдүгээр хэсэг\" болон \"Хоёрдугаар хэсэг\" нь Пол Атрейдесийн ертөнцийг хамгийн шилдэг нь мэт мэдрэмж төрүүлсэн..."
+  },
+  "https://www.theverge.com/report/1053267/trump-grift-huang-market-manipulation-nvidia": {
+    "title": "Трампын Nvidia-ийн хувьцаа ямар их сэжигтэй вэ?",
+    "summary": "11-р сарын сүүлчээр Женсен Хуан Nvidia-гийн Гүйцэтгэх захирлаар дахин томилогдсоны дараа хөрөнгийн зах зээл шууд өсч, мөн Ерөнхийлөгч Дональд Трампын хөрөнгө оруулалтын багц ч мөн адил өссөн байх магадлалтай. Хуангийн албан тушаалаас буусны дараа үүссэн хэлбэлзлээс болж Трамп 104 сая долларын алдагдал хүлээсэн гэсэн мэдээлэл бий. Тэрээр..."
+  },
+  "https://www.theverge.com/gadgets/1053233/holiday-christmas-shipping-deadlines-2026-usps-ups-fedex": {
+    "title": "Баярын бэлгээ цаг тухайд нь илгээх хүргэлтийн хугацааг эндээс үзнэ үү",
+    "summary": "Үнэнийг хэлэхэд жил бүр л ийм зүйл болдог. Ажил, сургууль, ерөнхийдөө амьдрал завгүй болж, гэнэт цаг хугацаатай уралдаж, бэлгээ орон нутгийн шуудангийн газар, FedEx дэлгүүр эсвэл UPS-ийн салбар руу яаран хүргэдэг. Бид бүгд л ийм байдалд орж байсан бөгөөд бид танд туслахыг хүсч байна..."
+  },
+  "https://www.theverge.com/streaming/1053263/youtube-dynamic-different-thumbnails": {
+    "title": "YouTube одоо өөр өөр хүмүүст өөр өөр жижиг зургийг харуулж байна",
+    "summary": "Одоо таны харж буй YouTube-ийн хуваарь зураг нь платформ өөр хүнд харуулж буйгаас ялгаатай байж магадгүй юм. Учир нь одоо динамик хуваарь зураг нэвтэрч байна. Үүсгэгчид нэг видеонд гурван хүртэлх худалдааны зургийг байршуулж болох бөгөөд \"YouTube нь өөр өөр хүмүүст хамгийн их таалагдах хувилбарыг харуулах болно..."
+  },
+  "https://www.theverge.com/gadgets/1053041/anker-charger-140w-4-port-pd-3-1-with-usb-c-cable-deal-sale": {
+    "title": "Anker-ийн 140W цэнэглэгч нь нэг дор дөрвөн төхөөрөмжийг цэнэглэх боломжтой бөгөөд үнэ нь 60 доллар болж буурсан байна.",
+    "summary": "Хэрэв та баярын өдрүүдээр аялж, бага зэрэг ачаатай явахыг хүсвэл Anker-ийн 140 Вт-ын дөрвөн порттой цэнэглэгч нь таныг олон цахилгаан адаптер зөөхөөс аварч чадна. Одоо та үүнийг Amazon болон Anker-ээс шууд (WS24GCIUE2 кодоор) хоёр өнгийн аль нэгээр нь 59.99 доллараар худалдаж авах боломжтой (..."
+  },
+  "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oRGlzRndJdGdzZDI4d3l3eC1YZGJ1YlpybHhzU3NDaTBSakIzelJ2TU94djlSMGxIa1lGS1RoT3paVXhLODNRdXk5Umc2Qmw5b3NsTy1OWGk3TTA?oc=5": {
+    "title": "Антропик компани Клод хиймэл оюун ухааныг аюулгүй байдлын системийг хагалах зорилгоор ашиглахаас сэргийлэхийг оролдож байна - BBC",
+    "summary": "Антропик нь Клод AI-г аюулгүй байдлын системийг хагалах зорилгоор ашиглахаас сэргийлэхийг оролдож байна  BBC"
+  },
+  "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQd1p4MDMydFNTcGt2WEZaWFA2OW9FbklWbEVHLVhWR0RBMEdVTTNFYktqZXZfbXF2QnA5MFJidUloYi1WQnR3dXVvSkdUaXdFYlJfZVhGRzNINm1RbWR5QXQ2MWRnUjFZLWZzZHZkcHZwWm5hWV9lbEE4dDdFWS0zdlRFclRwTVo3eG85dXdsWTdUUFljdWUtT0NRUjNuMENyTFAxanNhQVM1SW8?oc=5": {
+    "title": "Антропик Клоуд-д шифрлэлтийг тайлах шинэ аргуудыг ашиглахыг хориглосон - Reuters",
+    "summary": "Anthropic нь шифрлэлтийг тайлах шинэ аргуудыг ашиглахыг Клоуд-д хориглосон  Reuters"
+  },
+  "https://news.google.com/rss/articles/CBMib0FVX3lxTE9UTHN4dlctdGYtYUtXWWU1WlMyUml3Mkl3QWtaY2dhdXhsTlVmTVJpdFJWdDZ3blRNbGpMZ1hWVUs2S3pxSlR0YVBpVW13VGpUZlpvRnhFMmo1R0czelpQMU84QWViN2pMX3lxT3dDOA?oc=5": {
+    "title": "Урьдчилсан сургалтын өгөгдөл нь буруу зохицуулалтад чухал үүрэг гүйцэтгэж болно - Anthropic Alignment Science Blog",
+    "summary": "Урьдчилсан сургалтын өгөгдөл нь буруу зохицуулалтад чухал үүрэг гүйцэтгэж болно  Anthropic Alignment Science Blog"
+  },
+  "https://news.google.com/rss/articles/CBMia0FVX3lxTE9tLURkYkpDaWNZRkNleklmaU1yNTJrdHNwam1pUER6LVdBU3FyUnNoZDBaY2ZkQnB6M0RpZEZBVUhYdGl4VnhiZHVNSGJXdUNnempLRmVFeUEwVm9LSDZzNzctMjNfZDNPNGhj0gFwQVVfeXFMUHNIRUNmZkM4U1FrZFM0Tzd1QWJGT0pHTEwxblRaenpQMlhkSkh3bGY3OG0zWFBlNlhpYWh6TmhVM1pCcGkzTkN1RThsX3NSaXFRcUJfYzZ3cWoyaEt5YlpNTGVDaVVuclZBWldfall1WQ?oc=5": {
+    "title": "Rivian компани Anthropic Claude AI-ийн шинэ интеграцчлал болон Tesla-тай төстэй жолоодлогын технологийг дэлгэрэнгүй танилцууллаа - CNBC",
+    "summary": "Rivian нь шинэ Anthropic Claude AI интеграцчилал болон Tesla-тай төстэй жолоодлогын технологийг дэлгэрэнгүй танилцууллаа  CNBC"
+  },
+  "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWUtpYzY5LUJOT3cyTU1nR1BiQXM0OVd4VkdNN0ZtV2hmTDliME5jYnFTODMzTjdoNjU4cG8wcjEtR0thbnl6dGF6aFNiWHB2SS05cVk3SVQ0Qy1HTW1WbjBPcE5HeEFwUDNUM0ZkOU9HeVFLUlRvU29tTFdRZlAyTWVGR0QxMlU0VFJaSTVySmd4UGZ5LWJjVk9SMjFseS1ra3RvU1ZZXy1Qd3l6ZUFQNnpDRHM?oc=5": {
+    "title": "Клоудын шинэ хайгуулын хуудас нь таны хамтран ажиллагсдын бүтээсэн эд зүйлсийг олоход тусална - TechCrunch",
+    "summary": "Клодын шинэ хайгуул хуудас нь таны хамтран ажиллагсдын бүтээсэн эд зүйлсийг олоход тань туслах болно  TechCrunch"
+  },
+  "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdTVEa3I0R0FlcVhMcmxrcjFHcXlYaEtTMmVxb2swaXlxMUpaNXJnQTZDdk5SeTloSEt6aENMUWFwNGEwNllBc3oxWWx5cG45ODl0eW9KOTlLMDdfS3VvYTZRR0RYb0tSb3ZXRWlKaUhac3pXYlRmeGlHLWxYdlRwbzRFZDZOSTVfOWdNRWVQU2pJVW5fazJZbUlOUGotZnFuRWtRZkRNQ3djLWxsY01jWUdrYWN2Zy0tcGRkNjlxMA?oc=5": {
+    "title": "2027 онд таны анкет дээр оруулах Anthropic-ийн 3 Claude AI гэрчилгээ - Forbes",
+    "summary": "2027 онд таны анкет дээр оруулах Anthropic-ийн 3 Claude AI гэрчилгээ  Forbes"
+  },
+  "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1yMnhKajVyRmpNUGN2azlqaW4zeFI3SlNCbWtoVXIwZE5ZQS01SkZaYXBOckZzVGtiTXc0a3ZNT0lJS0VVRHVQWDFXalA0UG9IOUJUZFVHcmpXSjc0c05HVmVOakw?oc=5": {
+    "title": "Антропик нь Клод Кодын системийн промптын 80 гаруй хувийг код бичих тестийн үр дүнд мэдэгдэхүйц бууралтгүйгээр хассан - The New Stack",
+    "summary": "Антропик нь код бичих тестийн үр дүнд мэдэгдэхүйц бууралтгүйгээр Клод Кодын системийн промптын 80 гаруй хувийг хассан  The New Stack"
+  },
+  "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbWpDNEhzb1JKc1AwQlNZZ1dUcWZ5X2hlbi1QRnhSMzBrb1JhQl9aNm80alNDSmE4V2phdXQzbnN4WUZ2SzhETlZ2WTdDZVl6YXlWbXlxbVg5aHFfNm9VdWY0Tml1eUZabVNoZk1aZWI1b2xjLTFSNEVnSnNWcDl4TjRIbTZDV1pCaHI3NHRQd0pFLVVENlFIM0ZaOGNvcV93TkNfcGU0Zw?oc=5": {
+    "title": "Одон орон судлаач Anthropic-ийн Клод ашиглан шинэ одой гарагийг нээлээ - Scientific American",
+    "summary": "Одон орон судлаач Anthropic-ийн Claude  Scientific American-ыг ашиглан шинэ одой гарагийг нээлээ"
+  },
+  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPY2l5QVBfSnlYSE9qdWpJVGhscllCMTN6UUxvU2lRTzhJeTQ0Y1JqbGxNSU1kZFFsNzNBaDYxNEZEZTEzQVRrNGphVDNRWGlTS29ZeE9MUG9JOGV6dEdqN003d2tjVmRtRFFhTDhja2FidFpGYThGT3B0dlZ1eGY5UzNldGxOU3B0?oc=5": {
+    "title": "Антропик компани шифрлэлтийн системийг тайлахын тулд Клод чатботыг ашиглахыг хориглосон - The Guardian",
+    "summary": "Anthropic нь шифрлэлтийн системийг хагалахын тулд Claude чатботыг ашиглахыг хориглосон  The Guardian"
+  },
+  "https://news.google.com/rss/articles/CBMic0FVX3lxTE9JTm1mLThUYllNaGNFTkNCcWRlV3Y5cm1EVVVXTHdHc0Jld1R3aHV3d1l5SWY4V1FFZ0VkSldZTEI0WkVWSnJ1VFFkdGRGMHRsdXBVUGFWZWxKUDlVbDZLcE81SU43WUd6STl4clNtUksxeWc?oc=5": {
+    "title": "CFTC нь нээлттэй өрсөлдөөнгүйгээр Anthropic үйлчилгээг худалдаж авах хүсэлтэй байгаагаа зарлалаа - FedScoop",
+    "summary": "CFTC нь Anthropic үйлчилгээг нээлттэй өрсөлдөөнгүйгээр худалдаж авах хүсэлтэй байгаагаа зарлалаа  FedScoop"
+  },
+  "https://www.bloomberg.com/news/audio/2026-12-10/nvidia-s-delayed-filing-warsh-defends-fed-hike-more": {
+    "title": "Nvidia-гийн хоцрогдсон тайлан, Варш Холбооны Нөөцийн Сангийн хүүгийн өсөлтийг хамгаалж байна, бусад",
+    "summary": "Эх сурвалж: Bloomberg, 0:00"
+  },
+  "https://www.bloomberg.com/news/audio/2026-12-10/the-battery-market-is-growing-up-and-getting-pricier-podcast": {
+    "title": "Зайны зах зээл өсч, үнэ нь нэмэгдэж байна (Подкаст)",
+    "summary": "Зайны үнэ ерөнхийдөө нэг чиглэлд буюу буурч байсан. Дараа нь 2026 он ирж, арван таван жилийн хугацаанд ердөө хоёр дахь удаагаа үнэ нь өсчээ. BNEF-ийн хамгийн сүүлийн үеийн судалгаагаар өнгөрсөн жил багцын дундаж үнэ 5%-иар өссөн байна. Салбар хөгжихийн хэрээр нийлүүлэлт, эрэлт, бүс нутгийн зардлууд нь..."
+  },
+  "https://www.bloomberg.com/news/newsletters/2026-12-10/nvidia-turmoil-rolls-on-with-material-fine-warning": {
+    "title": "Nvidia-гийн хямрал \"Материал\"-ын торгуулийн сэрэмжлүүлэгтэйгээр үргэлжилсээр байна",
+    "summary": "Хоцрогдсон мэдээллээ аваарай."
+  },
+  "https://www.bloomberg.com/news/audio/2026-12-10/stock-movers-aker-m6-ubisoft-podcast": {
+    "title": "Хувьцааны хөдөлгөөн: Aker, M6, Ubisoft (Подкаст)",
+    "summary": "Эх сурвалж: Bloomberg, 4:07"
+  },
+  "https://www.bloomberg.com/news/audio/2026-12-10/nvidia-flags-possible-fines-nato-cyber-chief-warning-more": {
+    "title": "Nvidia-гийн боломжит торгуулийн анхааруулга, НАТО-гийн кибер аюулгүй байдлын даргаас гаргасан анхааруулга, бусад",
+    "summary": "Эх сурвалж: Bloomberg, 0:00"
+  },
+  "https://www.bloomberg.com/news/audio/2026-12-10/nvidia-warns-of-substantial-fines-cyber-warnings-multiply-more": {
+    "title": "Nvidia нь их хэмжээний торгууль ногдуулах талаар анхааруулж, кибер аюулгүй байдлын анхааруулга нэмэгдэж, бусад мэдээлэл",
+    "summary": "Эх сурвалж: Bloomberg, 0:00"
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-10/louis-vuitton-bets-on-hong-kong-megastore-to-revive-china-sales": {
+    "title": "Луи Вюиттон Хятад дахь борлуулалтаа сэргээхийн тулд Хонконгод шинэ мега дэлгүүр нээхээр шийдлээ",
+    "summary": "Louis Vuitton брэнд Хятадын худалдан авагчдын эрэлтийг сэргээх зорилгоор Хонконгийн тансаг зэрэглэлийн худалдааны төвд 40,000 квадрат фут талбайтай мега дэлгүүр нээж байгаа бөгөөд энэ нь дэлхий дээрх хамгийн том салбар дэлгүүр нь юм."
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-09/stellantis-may-turn-to-china-s-huawei-jac-to-revive-ailing-maserati": {
+    "title": "Stellantis компани Maserati брэндийг сэргээхийн тулд Хятадын Huawei, JAC компаниудтай хамтран ажиллаж магадгүй байна",
+    "summary": "Хятадын түншүүдтэй хамтран ажиллах нь тансаг зэрэглэлийн автомашин үйлдвэрлэгчийн цэвэр итали хэв маягийг алдагдуулах эрсдэлтэй."
+  },
+  "https://www.bloomberg.com/news/audio/2026-12-10/ag-todd-blanche-made-english-the-us-sole-official-language-disclosure-podcast": {
+    "title": "Ерөнхий прокурор Тод Бланш англи хэлийг АНУ-ын \"цор ганц албан ёсны хэл\" болгосон: Disclosure подкаст",
+    "summary": "Ерөнхийлөгч Трамп 2025 онд \"Англи хэлийг АНУ-ын албан ёсны хэлээр тодорхойлох\" гэсэн захирамж гаргасан үед засгийн газрыг англи хэлийг тэргүүлэх байр суурьтай ирээдүй рүү чиглүүлэх үүрэг АНУ-ын Ерөнхий прокурорт ногдсон юм. Ерөнхий прокурор Тод Бланшийн удирдамж нь ерөнхийлөгчийн зарлигаас илүү өргөн хүрээтэй байсан..."
+  },
+  "https://www.bloomberg.com/news/audio/2026-12-10/stock-movers-softbank-xpeng-nsenifty-podcast": {
+    "title": "Хувьцааны хөдөлгөөн: SoftBank, XPeng, NSENifty (Подкаст)",
+    "summary": "Эх сурвалж: Bloomberg, 4:35"
+  },
+  "https://www.entrepreneur.com/building-a-business/how-your-personal-brand-really-stacks-up-and-how-to-find-out": {
+    "title": "Таны хувийн брэнд үнэндээ хэрхэн бий болдог вэ - Үүнийг хэрхэн мэдэх вэ",
+    "summary": "Хувийн брэндийн аудит нь таны нэр хүнд өнөөдөр хаана байгааг, үүнийг бэхжүүлэхээс өмнө юуг засах шаардлагатайг харуулдаг."
+  },
+  "https://www.entrepreneur.com/business-news/looking-for-an-affordable-gift-for-office-secret-santa-here-are-10-ideas-under-50": {
+    "title": "Ажлын газрын нууц Сантад зориулсан хямд үнэтэй бэлэг хайж байна уу? Энд 50 доллараас доош үнэтэй 10 санаа байна.",
+    "summary": "Хамтран ажиллагчиддаа зориулсан хямд үнэтэй бэлэг хайж байна уу? Эдгээр нь бүгд 50 доллараас доош үнэтэй бөгөөд зарим нь баярын улиралд хөнгөлөлттэй."
+  },
+  "https://www.entrepreneur.com/building-a-business/ive-led-6-turnarounds-as-ceo-heres-why-culture-has-to-come-before-strategy": {
+    "title": "Би Гүйцэтгэх захирлын хувьд 6 удаагийн өөрчлөлтийг удирдсан. Соёл нь стратегиас өмнө байх ёстой шалтгаан нь энд байна.",
+    "summary": "Яагаад соёлыг стратегийн өмнө засах нь хүндрэлтэй байгаа компаниудыг өөрчилдөг вэ, яагаад өндөр стандарт нь таны хамгаалалтын эхний шугам вэ."
+  },
+  "https://www.entrepreneur.com/building-a-business/a-9-figure-candy-maker-just-bet-its-future-on-a-2-chocolate-bar": {
+    "title": "9 оронтой тооны орлоготой чихэр үйлдвэрлэгч компани ирээдүйгээ 2 долларын шоколадны самбарт бооцоллоо",
+    "summary": "Энэ алдартай брэнд жилд 200 сая шоколадны баар худалддаг."
+  },
+  "https://www.entrepreneur.com/business-news/tech/your-business-has-years-of-valuable-content-ai-can-help-you-put-it-back-to-work": {
+    "title": "Танай бизнес олон жилийн үнэ цэнэтэй контенттай. Хиймэл оюун ухаан танд үүнийг дахин ашиглахад тусална.",
+    "summary": "Танай компанийн хуучны нийтлэл, эх сурвалжууд одоо ч үнэ цэнэтэй мэдлэг агуулж байж магадгүй. Шинэчлэхэд үнэ цэнэтэй зүйлийг хэрхэн олохыг эндээс үзнэ үү."
+  },
+  "https://www.entrepreneur.com/side-hustle/3-women-who-started-side-hustles-making-10k-a-month-reveal-the-most-valuable-ai-tools-they-used-in-the-early-days": {
+    "title": "Сард 10 мянга гаруй доллар олдог нэмэлт ажил эхлүүлсэн 3 эмэгтэй эхний өдрүүдэд ашигласан хамгийн үнэ цэнэтэй хиймэл оюун ухааны хэрэгслүүдийг илчилж байна",
+    "summary": "Өөрийн гэсэн ашигтай бизнесээ эхлүүлэхийн тулд тэднээс суралцаарай."
+  },
+  "https://www.entrepreneur.com/building-a-business/two-weeks-into-my-dream-business-i-nearly-cried-over-a-printer-heres-why": {
+    "title": "Мөрөөдлийн бизнесээ эхлээд хоёр долоо хоногийн дараа би принтерээс болж бараг уйлсан - Яагаад гэдгийг эндээс үзнэ үү",
+    "summary": "Бизнес эрхлэх өдөр тутмын ажил таныг ядарсан үед таны бүтээхээр зорьсон ертөнцийг санаарай."
+  },
+  "https://www.entrepreneur.com/business-news/tesla-and-spacex-just-called-off-the-biggest-in-merger-history-heres-what-killed-the-deal": {
+    "title": "Тесла ба СпейсЭкс нэгдэх түүхэн дэх хамгийн том нэгдлийг цуцаллаа — Энэ бол хэлэлцээрийг зогсоосон зүйл юм",
+    "summary": "Теслагийн үнийн шошго, мөн зохицуулагчдын хананы талаарх маргаан нь Маскын нэгдэл бүх нэгдлийг зогсоох талаарх яриа хэлэлцээг зогсоосон."
+  },
+  "https://www.entrepreneur.com/business-news/why-small-businesses-are-hiring-ai-not-elves-this-holiday-season": {
+    "title": "Яагаад жижиг бизнесүүд энэ баярын улиралд эльфүүдийг биш, хиймэл оюун ухааныг ажиллуулж байгаа вэ?",
+    "summary": "Илүү чанга хязгаарлалт, илүү их ажлын ачаалалтай тулгарч буй жижиг бизнесийн эзэд энэ баярын улиралд хиймэл оюун ухааныг ашиглан маркетингаа хурдасгаж, бараа материалын нөөцийг урьдчилан тооцоолж, төлбөр тооцооны үйл явцыг хурдасгаж байна."
+  },
+  "https://www.entrepreneur.com/buying-a-franchise/taco-bell-fans-voted-for-its-next-u-s-menu-item-it-comes-from-india": {
+    "title": "Тако Беллын фэнүүд АНУ-ын дараагийн цэсний зүйлдээ санал өгсөн. Энэ нь Энэтхэгээс ирсэн.",
+    "summary": "Энэтхэгийн тослог тахианы Чалупа 12-р сарын 10-нд АНУ-ын цэсэнд орж, Taco Bell Энэтхэг нь хариуд нь Дабл Декер Тако-г авч байна."
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-09/stock-market-today-dow-s-p-live-updates": {
+    "title": "Nscale-ийн хиймэл оюун ухааны санхүүжилтийн асуудлыг онцолсноор хувьцааны ханш унав: Зах зээлийн тойм",
+    "summary": "АНУ-ын хувьцааны фьючерс унаж, өндөр эрсдэлтэй мэдээллийн төвийн төсөл түр зогссоны дараа хиймэл оюун ухааны санхүүжилтэд үүссэн хүндрэлүүд улам бүр нэмэгдэж, технологийн салбарын хувьцаанууд уналтад орсон байна."
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-10/warsh-calms-markets-after-hawkish-dots-3-minutes-mliv-video": {
+    "title": "Варш хатуу байр суурийн дараа зах зээлийг тайвшрууллаа: Зах зээлийн шинжилгээ",
+    "summary": "Анна Эдвардс, Гай Жонсон, Пол Добсон нар өнөөдрийн гол сэдвүүдийг \"Bloomberg: The Opening Trade\" нэвтрүүлгээр шинжээчид болон хөрөнгө оруулагчдад танилцуулж байна. (Эх сурвалж: Bloomberg)"
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-09/pictet-wealth-bullish-on-japan-bonds-for-first-time-in-a-decade": {
+    "title": "Пиктет Вэлт 10 жилийн дараа анх удаа Японы бондыг дэмжлээ",
+    "summary": "Pictet Wealth Management нь Японы засгийн газрын үнэт цаасыг дор хаяж арван жилийн хугацаанд анх удаа хэт их жинтэй болгож, хүүний ханшийн өсөлт болон эрх баригчдын иенийг хамгаалах шийдвэр нь өгөөжийг нэмэгдүүлнэ гэж бодож байна."
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-10/police-say-rotterdam-hydrogen-fire-may-have-been-deliberate": {
+    "title": "Цагдаагийн мэдээлснээр Роттердамын устөрөгчийн гал түймэр санаатай байж магадгүй гэжээ",
+    "summary": "Нидерландын цагдаагийнхан хэд хоногийн өмнө Роттердамын боомтод устөрөгчийн хоолойд гарсан гал түймрийг санаатайгаар гаргасан эсэхийг шалгаж байна."
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-10/cvc-loosens-some-bank-transfer-restrictions-on-stark-group-deal": {
+    "title": "CVC нь Старк Группийн хэлэлцээрт банкны шилжүүлгийн зарим хязгаарлалтыг сулрууллаа",
+    "summary": "CVC Capital Partners нь өөрийн портфолио компани болох Stark Group-ийн өрийн хугацааг сунгах хүчин чармайлтынхаа хүрээнд банкуудад эргэлтийн зээлийн шугамынхаа эрсдэлийг удирдах илүү өргөн боломжийг олгож байна."
   }
 }
