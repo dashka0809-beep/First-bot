@@ -22318,5 +22318,313 @@
   "https://www.who.int/news/item/25-08-2020-global-polio-eradication-initiative-applauds-who-african-region-for-wild-polio-free-certification": {
     "title": "Дэлхийн саарал өвчнийг устгах санаачилга нь ДЭМБ-ын Африкийн бүс нутгийг зэрлэг саарал өвчнөөс ангижрсан гэж баталгаажуулсанд талархал илэрхийлж байна.",
     "summary": "Өнөөдөр Африкийн Бүсийн Баталгаажуулах Комисс ДЭМБ-ын Африкийн бүсийг дөрвөн жилийн турш нэг ч тохиолдол бүртгэгдээгүй тул зэрлэг саа өвчнөөс ангид гэж баталгаажууллаа. Энэхүү түүхэн үйл явдлын үр дүнд ДЭМБ-ын зургаан бүс нутгийн тав нь буюу дэлхийн хүн амын 90 гаруй хувийг эзэлдэг бүс нутгууд одоо зэрлэг полиовируст халдвараас ангид боллоо…"
+  },
+  "https://jonathannen.com/principles-of-loop-engineering/": {
+    "title": "Гогцооны инженерийн зарчим",
+    "summary": "Сэтгэгдлүүд"
+  },
+  "https://blog.404oops.com/theres-a-difference-between-a-programmer-and-vibecoder/": {
+    "title": "Програм хангамж хөгжүүлэгч болон vibecoder-ийн хооронд ялгаа бий",
+    "summary": "Сэтгэгдлүүд"
+  },
+  "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api": {
+    "title": "Perplexity: Агент API-ийн хөтөч",
+    "summary": "Сэтгэгдлүүд"
+  },
+  "https://www.twardoch.com/download/polishhowto/index.html": {
+    "title": "Польшийн диакритик тэмдэгтүүд: Яаж?",
+    "summary": "Сэтгэгдлүүд"
+  },
+  "https://apnews.com/article/albatross-oldest-bird-hawaiian-islands-646731ead82f0d3abb03ade0481284b4": {
+    "title": "Хавай арлын хамгийн настай гэж үздэг зэрлэг шувууг олжээ",
+    "summary": "Сэтгэгдлүүд"
+  },
+  "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/": {
+    "title": "GPT-6.3 Astra нь видео бүтээх, 3D загварчлалын хүчирхэг хэрэгсэл юм",
+    "summary": "Сэтгэгдлүүд"
+  },
+  "https://openai.com/index/meet-skydive/": {
+    "title": "Агаарын парашютаар үсрэлт",
+    "summary": "Сэтгэгдлүүд"
+  },
+  "https://www.admin.ch/en/newnsb/zxLuwCDmpUy5": {
+    "title": "\"Christmascene\": Квантын физикээр гэрэлтсэн зул сарын гацуур мод",
+    "summary": "Сэтгэгдлүүд"
+  },
+  "https://api-docs.deepseek.com/zh-cn/updates/": {
+    "title": "DeepSeek-v4.1-Флаш-1214",
+    "summary": "Сэтгэгдлүүд"
+  },
+  "https://www.jeffgeerling.com/blog/2026/xserve-raid-battery-module-ibook-battery/": {
+    "title": "Xserve Raid батерейны модуль дотроо iBook G3 батерейтай",
+    "summary": "Сэтгэгдлүүд"
+  },
+  "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/": {
+    "title": "Nvidia компани Хятад руу хиймэл оюун ухааны чипний нийлүүлэлтээ түр зогсоосон гэсэн мэдээлэл байна",
+    "summary": "АНУ-ын одоогийн экспортыг хянах хуулийн дагуу эдгээр чипсийг худалдахыг техникийн хувьд зөвшөөрсөн хэдий ч Nvidia компани Хятад руу хэд хэдэн хиймэл оюун ухааны чипний нийлүүлэлтийг түр зогсоож байна."
+  },
+  "https://techcrunch.com/2026/12/15/amazon-expands-30-minute-delivery-to-300-cities-and-towns-ahead-of-the-holidays/": {
+    "title": "Амазон баярын өдрүүдийн өмнө 30 минутын хүргэлтийн үйлчилгээгээ 300 гаруй хот, суурингаар өргөжүүллээ",
+    "summary": "Жижиглэн худалдаалагч нь мөн оны төгсгөл хүртэл ихэнх зах зээлд 25 доллараас дээш үнэтэй захиалга хийсэн Прайм гишүүдийн хүргэлтийн төлбөрөөс чөлөөлж байна."
+  },
+  "https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack/": {
+    "title": "MetLife 11-р сард болсон кибер халдлагын дараа өгөгдөл алдагдсан гэдгийг баталлаа",
+    "summary": "Дэлхий даяар 100 гаруй сая үйлчлүүлэгчтэй тус нийгмийн даатгалын томоохон компани нь хакердсан хамгийн сүүлийн санхүүгийн үйлчилгээний компани юм."
+  },
+  "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/": {
+    "title": "Freebuff нь AI хэрэгслүүдийг үнэгүй ашиглуулахын тулд сурталчилгаагаар орлого олох боломжтой гэж үзэн 15 сая доллар босгожээ.",
+    "summary": "Y Combinator-ийн дэмжлэгтэй стартап нь 1 сая хэрэглэгчтэй, жилийн орлого нь 7.5 сая доллартай гэж мэдэгджээ."
+  },
+  "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/": {
+    "title": "Их Британийн CMA нь Instinct-ийг хаасны дараа WhatsApp-д бусад хиймэл оюун ухааны агентуудыг зөвшөөрөх тушаал өгөв",
+    "summary": "CMA-гийн мэдээлснээр, Meta компани WhatsApp-д өрсөлдөгч агентүүдийг зөвшөөрөх ёстой бөгөөд шалгалт үргэлжилсээр байна."
+  },
+  "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/": {
+    "title": "Claude одоо танд iOS болон Android дээр виджет үүсгэх боломжийг олгож байна",
+    "summary": "Claude одоо танд iOS болон Android төхөөрөмжүүдэд зориулсан өөрийн хүссэн виджетүүдийг үүсгэх боломжийг олгож байна — үндсэндээ таны төхөөрөмж дээр ажилладаг, апп дэлгүүрт илгээх шаардлагагүй жижиг апп-ууд."
+  },
+  "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/": {
+    "title": "Neuralwatt нь шинэ цахилгаан станцуудгүйгээр дүгнэлтийн хүчин чадлыг хоёр дахин нэмэгдүүлэх боломжтой гэж мэдэгдэж байна — үүнийг хэрхэн хийх талаар энд өгүүлсэн байна",
+    "summary": "Neuralwatt нь өнөөгийн өгөгдлийн төвүүдэд нэмэлт эрчим хүч шаардахгүйгээр хоёр дахин их дүгнэлт гаргах боломжийг олгодог гэж мэдэгдсэн програм хангамж бүтээжээ."
+  },
+  "https://techcrunch.com/2026/12/15/shine-fusion-raises-over-300m-for-its-unorthodox-path-to-fusion-power/": {
+    "title": "Shine Fusion нь цөмийн нэгдэлтийн эрчим хүчний өвөрмөц арга замаараа 300 сая гаруй доллар босгожээ",
+    "summary": "Shine Fusion нь туршилтын цахилгаан станц барьж байгуулахгүй бөгөөд ойрын хугацаанд ч тийм төлөвлөгөөгүй байна. Гэхдээ хөрөнгө оруулагчид цөмийн нэгдэлтийн эрчим хүчний чиглэлээрх түүний арга барилд дуртай хэвээр байна."
+  },
+  "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/": {
+    "title": "Oracle компани Microsoft-ийн хаясан GPU-уудыг шууд борлуулсан гэж мэдэгдлээ",
+    "summary": "Oracle компани даваа гарагт Microsoft компани Oracle-ийн үүлэн үйлчилгээг ашиглах том гэрээгээ цуцалсныг баталлаа. Гэвч мэдээллийн сангийн аварга компани хамгийн сүүлд, ашигтайгаар инээсэн гэж мэдэгдлээ."
+  },
+  "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/": {
+    "title": "Oracle компани хиймэл оюун ухааны эсрэг байр суурьтай хүмүүсийг тоохгүй байгаа бөгөөд хиймэл оюун ухааныг хөгжүүлэхэд зориулж 2030 он хүртэл \"бүрэн санхүүжилттэй\" гэж мэдэгджээ.",
+    "summary": "Гэсэн хэдий ч Oracle-ийн үлдэгдэл гүйцэтгэлийн үүрэг нь хөрөнгийн зардал ба орлогын хоорондох зөрүүг харуулж байна."
+  },
+  "https://www.theverge.com/tech/1056331/dia-browser-splits-ai": {
+    "title": "Dia хөтөч нь хуваагдсан дэлгэц дээр бүхэлдээ ажиллаж байна",
+    "summary": "The Browser Company-ийн баг сүүлийн хэдэн жилийн хугацаанд Dia гэдэг хиймэл оюун ухаанд суурилсан хөтчийг бүтээж байна. Тэд юу сурсан бол та мэдэх үү? \"Хэн ч хиймэл оюун ухааныг тоохгүй гэж бодож байна\" гэж гүйцэтгэх захирал Жош Миллер хэлэв. \"Тэгээд хүмүүс үүнээс илүү юу ч үзэн яддаггүй байх гэж бодож байна.\" Энэ нь сонсогдоход..."
+  },
+  "https://www.theverge.com/transportation/1056326/tesla-assisted-driving-fsd-eu-approval-rollout": {
+    "title": "Тесла компани Европт FSD-ийг нэвтрүүлэх ногоон гэрлийг авлаа",
+    "summary": "Теслагийн Туслах жолоодлогын систем Европын Холбооны дэмжлэгийг авч, зохицуулалтын саадыг давж, автомашин үйлдвэрлэгчийг уг системийг бүхэл бүтэн бүс нутагт нэвтрүүлэхэд ойртууллаа. ЕХ-ны орнууд туслах жолоодлогын технологийг өргөн хүрээнд батлах санал хураалт явуулсны дараа Тесла X дээр тус программ хангамжийг... гэж мэдэгдсэн."
+  },
+  "https://www.theverge.com/tech/1056353/apple-mac-mini-assembly-houston": {
+    "title": "Apple Хьюстонд угсарсан Mac Mini-г хүргэж эхэллээ",
+    "summary": "Apple-ийн мэдэгдсэнээр, \"Дэлхийн өнцөг булан бүрээс нийлүүлсэн эд ангиудыг ашиглан Хьюстонд угсарсан\" анхны Mac mini-үүдийг тээвэрлэж эхэлсэн бөгөөд ирэх долоо хоногт хэрэглэгчдэд хүрэх төлөвтэй байна. Хоёрдугаар сард Apple компани уг үйлдвэрт Mac mini үйлдвэрлэж, хэмжээгээ хоёр дахин нэмэгдүүлнэ гэж мэдэгдсэн бөгөөд өнөөдрийн мэдэгдэлд..."
+  },
+  "https://www.theverge.com/tech/1056252/spotify-premium-subscription-audiobooks-plus-30-hours-extra-listening": {
+    "title": "Spotify шинэ Audiobooks Plus төлөвлөгөөгөө танилцуулж, нэмэлт 30 цагийн сонсох боломжийг олгож байна",
+    "summary": "Premium Individual, Premium Duo, эсвэл Premium Family багцтай Spotify-н захиалагчид сар бүр 15 цагийн аудио ном сонсох боломжтой боловч өнгөрсөн жил стриминг үйлчилгээ үзүүлэгчийн нэвтрүүлсэн Audiobooks Plus нэмэлтээр үүнийг 30 цаг хүртэл нэмэгдүүлэх боломжтой. Өнөөдөр Spotify шинэ Аудио ном...-ыг танилцуулж байна."
+  },
+  "https://www.theverge.com/tech/1046993/insta360-toast-color-e-ink-spectra-6-digital-photo-frame": {
+    "title": "Insta360-ийн Toast нь халаасанд багтах хэмжээтэй өнгөт E Ink фото зурагны хүрээ юм.",
+    "summary": "Өмнө нь зөвхөн үнэтэй таблет болон том дижитал самбар дээр хэрэглэгчдэд хүртээмжтэй байсан E Ink-ийн Spectra 6 дэлгэцийн технологи нь Amazon Kindle Colorsoft зэрэг цахим уншигчдад ашиглагддаг дэлгэцнүүдээс өнгө дүрслэх чадвар сайтай бөгөөд эцэст нь илүү хүртээмжтэй болж байна. Insta360-ийн шинэ T…"
+  },
+  "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky": {
+    "title": "2026 онд хиймэл оюун ухааны зугаа цэнгэл нь өөрийнх нь хувьд хэтэрхий муу байсан",
+    "summary": "Өнгөрсөн жил үүсгүүрийн хиймэл оюун ухаан Холливудыг хэрхэн өөрчлөх талаар яригдаж байсан нь уг технологийг ашиглан бүтээсэн бодит кино, цувралуудаас хамаагүй их байсан. Гэвч 2026 онд олон янзын студи, технологийн компаниуд өнөөгийн хиймэл оюун ухааны чадавхийг харуулсан төслүүдийг гаргасан..."
+  },
+  "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software": {
+    "title": "Vibe-coded прошивар вирус шиг тархаж байгаа тул Fujifilm анхааруулга гаргалаа",
+    "summary": "Хүртээмжтэй хиймэл оюун ухааны кодчиллын хэрэгслүүд гарч ирснээр камерын тохируулсан програм хангамж маш их алдартай болсон ч Fujifilm компани гэрэл зурагчдыг энэ чиг хандлагад нэгдэхээс татгалзаж байна. Даваа гарагт гаргасан мэдэгдэлдээ Fujifilm компани техникийн үзүүлэлтийг өөрчилсөн эсвэл өөр зүйл суулгасан хэрэглэгчдэд анхааруулж байна..."
+  },
+  "https://www.theverge.com/policy/1056094/states-sue-cftc-block-federal-rule": {
+    "title": "Мужийн ерөнхий прокурорууд таамаглалын зах зээл дээрх спортын бооцооны үйл ажиллагааг зохицуулах холбооны дүрэм журмыг хориглохын тулд шүүхэд хандлаа",
+    "summary": "Reuters агентлагийн өмнө мэдээлснээр, 24 мужийн ерөнхий прокуроруудын бүлэг нь Калши, Полимаркет зэрэг таамаглалын зах зээлд спортын мөрийтэй тоглоом санал болгохыг зөвшөөрөх холбооны дүрэм журмыг хориглохын тулд шүүхэд хандсан байна. Даваа гарагт гаргасан нэхэмжлэлд Нью-Йорк, Огайо, Аризона, Пенсильвани мужуудын ерөнхий прокурорууд..."
+  },
+  "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas": {
+    "title": "Кодиак Техас мужид өдөр бүр жолоочгүй ачаа тээврийн үйлчилгээг эхлүүллээ",
+    "summary": "Kodiak AI нь олон нийтийн хурдны замаар зорчих холын зайн хагас ачааны машинаас хүний аюулгүй байдлын жолоочийг албан ёсоор хасч, Даллас, Хьюстон хотуудын хооронд Ikea-гийн өдөр тутмын жолоочгүй ачаа тээврийн үйл ажиллагааг эхлүүлжээ. Нээлтийн ажиллагаа 12-р сарын 5-нд болж, дөрвөн жилийн турш хяналттай туршилт хийснээр..."
+  },
+  "https://www.theverge.com/policy/1055987/epa-archive-deadline-protest-letters": {
+    "title": "АНУ-ын Байгаль орчны газраас 30 жилийн байгаль орчны бүртгэлийг зогсоох гэж байна",
+    "summary": "Байгаль орчныг хамгаалах агентлаг (EPA) 12-р сарын 31-нд хайлтын боломжтой вэб архиваа хаахаар бэлтгэж байгаа нь архивыг хадгалан үлдээхийг шаардаж буй судлаачид болон олон нийтийн эрүүл мэндийн төлөө тэмцэгчдийн үзэж байгаагаар хэдэн арван мянган түүхэн бичлэгийг эрсдэлд оруулж байна. 2022 онд төлөвлөгөө байсан..."
+  },
+  "https://news.google.com/rss/articles/CBMihgFBVV95cUxOYWFoVVgxRDhPRmp5ekZxZ3pRSkpEYzBsQjUtU004SWpPOXJiZHY4SFZVbHc2bWRqMmowQkZfOUlTaWJLUGo5Z2s2NUFPS2s1c2NxbkxSOC1peEM0TU45ellLUEIzNHF0elU5Vm9WQVdYTk14UTJOZEF0RGFqWDJxOW8zb0Z6QQ?oc=5": {
+    "title": "Антропикийн Дарио Амодей: \"Бид Клоудыг хүмүүсийн эрх мэдлийг булааж авах эсвэл юу хийхийг нь хэлэхэд сургах ёстой гэж бодохгүй байна\" - CBS News",
+    "summary": "Антропикийн Дарио Амодей: \"Бид Клоудыг хүмүүсийн эрх мэдлийг булааж авах эсвэл тэдэнд юу хийхийг хэлэхэд сургах ёстой гэж бодохгүй байна\"  CBS News"
+  },
+  "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTmRWcktUVkJGQ1hrYnZPUjQzQkQxNE5nQjg0VG4xa2Iza2QyNXVMcnRvRm1zTG56SXRMWGo1c1FPUVBMMlRoT3lLUDVPeFJwdURWVEZ1X1JOYnp2cWZvcVIwMnpGckxqQnl3eUFSakpQODdDWWlnQXVISHRwcUl5cHhGTGttUFFOWWI4OFBEWUp4N1pBNFhqRVNQc19BTXIycHlmamFfc2xFNUdNQVBnQWZHSjlMdXJu?oc=5": {
+    "title": "Антропик хиймэл оюун ухаан нь өөрийн гэсэн хэлийг зохион бүтээж, бодлоо нуухыг оролдсоныг олж мэдлээ - Том-ын гарын авлага",
+    "summary": "Антропик хиймэл оюун ухаан нь өөрийн бодлоо нуух гэж оролдож байгааг илрүүлжээ — өөрийн гэсэн хэл зохион бүтээж  Томын гарын авлага"
+  },
+  "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9IdzhJazZSRGJlSjZpa0IwRFdDRi1RWWJZUUdoM3lKT0dCdGs0ZTlsV1dvbkM5SFZ4R2VuYjl5OGJIU1lYTUtUZHZ5Njk3SjFOMEJEVXRQMm1XaGQ0OW00?oc=5": {
+    "title": "Anthropic-ийн өргөтгөх бодисуудаас авсан нотолгоо - Anthropic",
+    "summary": "Anthropic-ийн өргөтгөх бодисуудаас авсан нотолгоо  Anthropic"
+  },
+  "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbUlXckxIYUo1SmJvb1FYaWZPUkFNaWo4U3J2YXlBWHBZcEE4VHZjcGNqTGkydmJIRHQyaURlZThTT1ZZcUhFMGlMNm5OSVcwUk9XSW5wMUR6d0ItN1Awa1kzWnhLcWV4Rk9KVFNLdm93d1NRTlUzUFhnODVMWnRpVjdR?oc=5": {
+    "title": "Claude хэрэглэгчдийн хамгийн том хүсэлт бол хиймэл оюун ухааны аюулгүй байдал - TechCrunch",
+    "summary": "Claude хэрэглэгчдийн хамгийн том хүсэлт бол хиймэл оюун ухааны аюулгүй байдал  TechCrunch"
+  },
+  "https://news.google.com/rss/articles/CBMixwFBVV95cUxNa19sc244RUprOWhabjBEQUIzMVpUcV9jYURlY2xfVGlpN0ZjMHN3bzNoLVdKQ2p4ZWZ6QUVsMndPQXBhY3Y5YlVyUlUyR3haVGJPMVdtQ0N0ZTRfdmRsNi1UTUQ3TTNzRkpYRVZZVmgwR2txYkwyZ0J5M0lYSV8yYm9BVlFsUEZoTTZaN3ZTQjRsbFpCdlhkbmU5NDBpYTlLQVFRdmpLZ2pUWV9qLUJ5dk03NDBxN3NFWl9kNU5zU2YybTEzLXNZ0gHMAUFVX3lxTE9vMFhHMGh4c2tZMnhoMXRaTWZDeEpPSlhEV2YwQ3VGTmFqcTZBeFZNVGg2RlNpaVhoTHhTOUlZaUk5S21IUmJ1cGg2d0l1d3RlMWh6VDRZcGpxU3ZHN3pWMWtIZ0QtaUdBOFdfR3BrNWNmT0E3aXp0U0RXQ3FnOEt1VEtHamdIbHo1djNwOUh4bm1OZE5uTHhUTkJ6WExaZ252Smw5UVd3bVk1YWYzVk84bVNqSUE3TERBV3ladS1idDd3akY5WDljVW1CUg?oc=5": {
+    "title": "Орон сууцны эзэн Anthropic-ийн Claude AI-г ашиглан өмчийн татвараа 1,400 доллараар бууруулж, үүний зэрэгцээ өндөр төлбөрөөс зайлсхийв - Wccftech",
+    "summary": "Орон сууцны эзэн Anthropic-ийн Claude AI-г ашиглан өмчийн татвараа 1,400 доллараар бууруулж, үүний зэрэгцээ өндөр төлбөрөөс зайлсхийв  Wccftech"
+  },
+  "https://news.google.com/rss/articles/CBMiakFVX3lxTFBaMnhVUXB4Q09jaGE1U2VpeGNzUmtxX2RCcVBsQ19UZHk4c3gwZHZ3VkxEV1AwS0puN09tU19rcG5KbHF1cFI4X2R5VmhRcTBxNzVKYUNMTjdHRUtKN0tYeG1pdzlQREp4X3c?oc=5": {
+    "title": "Антропикийн Клод синагогт олноор хөнөөх аюулын талаар анхааруулж, Техас мужид баривчлахад хүргэв - The Jerusalem Post",
+    "summary": "Антропикийн Клод синагогт олноор хөнөөх аюулын талаар анхааруулж, Техаст баривчлахад хүргэсэн  The Jerusalem Post"
+  },
+  "https://news.google.com/rss/articles/CBMimgFBVV95cUxNX3dCQXVFZjd4SGltN1BVeG1FaVhvZlpmX2g4dm5PZEtYVkFScTNTajY0enNtQmtVZWxaTUJMZXZlaDhRdm5CczZtWHlXdGxVREduQUhoMHk4RV9mQk15NWd1LUk2aXpZRldvMmwwZURNNjFLaEhZYnBCMjhfOW9BOTc5LUlXWTlVX2JLTF9aZUtCdFF2UDduZnlB?oc=5": {
+    "title": "Хуулийн хиймэл оюун ухааны дотоод мэдээ: Антропик хуульчид уур амьсгалын кодыг боловсруулж байна - Бизнес Инсайдер",
+    "summary": "Хуулийн хиймэл оюун ухааны дотоод мэдээ: Антропик хуульчид уур амьсгалыг кодчилж байна  Business Insider"
+  },
+  "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWjhsTFBhdVJiOWM4Mzcxb21Ia2VSSnZZekFWY0hUZWJwZVN6WE5lY3d0aGYteEpfWnhDR3pRcTh0Tlk3RXJkcThydnJwSGdaNlE5NG9hbGFYel81b3kzTWdISEROM0lfZXNBcUtfdHU0SUdxY2lGd2JZT0VPVkpfRkVpNkVIU0ZucXdHYVVMWTFFdXRLZnY4?oc=5": {
+    "title": "Anthropic-ийн шинэ Explore хуудас нь Claude-ийг гэрийн нөхцөлд бүтээсэн хиймэл оюун ухааны аппликейшнүүдийн үзүүлэн болгож байна - Yahoo Tech",
+    "summary": "Anthropic-ийн шинэ Explore хуудас нь Claude-ийг гэрийн нөхцөлд бүтээсэн хиймэл оюун ухааны аппликейшнүүдийн үзэсгэлэнгийн танхим болгож байна  Yahoo Tech"
+  },
+  "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNekZFMHdMU1JjUlo4YlFSRnczYzBwXzR2bmhMdmVMR0tWSGI0T0tPNl9MQ0J3MUM2MHRNamFZeDhBLVRKWV9wdTlQX2xoMnpzZUpSVkhPTG9SRTM3MUxxenhQSDZDZ3A0TjNqalBTUDJuN3AyV1FreTFDV0pldi1CTDVZUnRlZmlQNUtDWVJTU0tzWkl1ak8zZkZqN0dQMVYtaFo5ZjBzR3dnYUtwcDBFMVpKYTlLMkt1TkYtNW15dUp2NlhNRmRBOUNsVUc2RzRKZzlLM2JEaWlYLUo3Sk9rajdn?oc=5": {
+    "title": "PROLIM нь Anthropic Select статуст хүрснээр аж ахуйн нэгжийн хэмжээний Claude-ийн нэвтрүүлэлтийг харуулж байна - The Des Moines Register",
+    "summary": "PROLIM нь Anthropic Select статусыг хүртэж, аж ахуйн нэгжийн хэмжээнд Claude-ийг нэвтрүүлсэнээ харууллаа  The Des Moines Register"
+  },
+  "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWU41UEdpZXZKMmVqNzZOTmwwcm9CdEZSX2N1dlE4UlBhVnk1VDQtV2Z2LWhCYnZweEZ1VWhubHViYUliRGF5YzRWcHROX0dpeXNvb3Mxa096ZXFfNmhFUWI1VG5zSWxHLThqWDZGenlsSWdpUnFmdC15X0RQTTBOTll3V0F1TzNLeGtKNWNzWElyZ3RrcndwMkJwTmxyUldQVWlleU1nTUtwczYz?oc=5": {
+    "title": "Anthropic-ийн өөрийн үзэгчдийн дундах илүү чинээлэг гишүүд хиймэл оюун ухаан хяналтаас гарч байна гэж айж байна - ExtremeTech",
+    "summary": "Anthropic-ийн өөрийн үзэгчдийн дундаас илүү чинээлэг гишүүд хиймэл оюун ухаан хяналтаас гарч байна гэж айж байна  ExtremeTech"
+  },
+  "https://www.bloomberg.com/news/newsletters/2026-12-15/astrazeneca-takes-an-11-billion-bite-into-obesity-market": {
+    "title": "AstraZeneca таргалалтын эсрэг эмийн зах зээлээс 11 тэрбум долларын орлого оллоо",
+    "summary": "Их Британийн эмийн үйлдвэрлэгч жин хасах эмчилгээний хурдацтай хөгжиж буй зах зээлд хөл тавих гэж байна."
+  },
+  "https://www.bloomberg.com/news/audio/2026-12-15/stock-movers-oracle-tesla-absci-podcast": {
+    "title": "Хувьцааны хөдөлгөөн: Oracle, Tesla, Absci (Подкаст)",
+    "summary": "Эх сурвалж: Bloomberg, 0:00"
+  },
+  "https://www.bloomberg.com/news/audio/2026-12-15/bloomberg-talks-jamieson-greer-podcast": {
+    "title": "Bloomberg Talks: Жеймисон Грир (Подкаст)",
+    "summary": "Эх сурвалж: Bloomberg, 0:00"
+  },
+  "https://www.bloomberg.com/news/audio/2026-12-15/an-anecdotal-and-evidential-read-on-sentiment-macro-man-podcast": {
+    "title": "Сэтгэл хөдлөлийн талаарх баримт, нотолгоон дээр суурилсан уншлага: Macro Man подкаст",
+    "summary": "Эх сурвалж: Bloomberg, 5:48"
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-15/meloni-government-set-to-gut-exit-tax-on-wealthy-after-pushback": {
+    "title": "Мелонигийн Засгийн газар эсэргүүцлийн дараа чинээлэг хүмүүсийн гарах татварыг бууруулахаар боллоо",
+    "summary": "Италийн засгийн газар хөрөнгө оруулалтыг бууруулахаас эмээж буй бизнес эрхлэгчдийн эсэргүүцэлд бууж өгөн, санал болгосон гарах татварын хүрээг эрс багасгахыг төлөвлөж байна."
+  },
+  "https://www.bloomberg.com/news/audio/2026-12-15/stocks-rise-at-open-brazil-mexico-and-canada-to-form-group": {
+    "title": "Хувьцааны ханш нээлттэй үед өсч, Бразил, Мексик, Канад улсууд бүлэг байгуулах гэж байна",
+    "summary": "Эх сурвалж: Bloomberg, 0:00"
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-15/italy-state-railway-plans-200-billion-investment-push-ceo-says": {
+    "title": "Италийн төрийн төмөр замын компани 200 тэрбум еврогийн хөрөнгө оруулалт хийхээр төлөвлөж байна гэж гүйцэтгэх захирал хэлэв",
+    "summary": "Италийн төрийн өмчит төмөр замын оператор Ferrovie dello Stato Italiane SpA нь ирэх арван жилд дэд бүтэц, логистикийг сайжруулах, Европын улам бүр өрсөлдөөнтэй болж буй төмөр замын зах зээл дээрх байр сууриа бэхжүүлэхэд 200 тэрбум евро (215 тэрбум доллар) хөрөнгө оруулахыг төлөвлөж байна."
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-15/unitedhealth-wins-dismissal-of-medicare-billing-fraud-case": {
+    "title": "UnitedHealth нь Хууль зүйн яамны 2.1 тэрбум долларын Medicare-ийн залилангийн хэргийг ялсан байна",
+    "summary": "UnitedHealth Group Inc. компани нь АНУ-ын засгийн газраас тус компанийг Medicare-т дор хаяж 2.1 тэрбум доллараар хэт их төлбөр тооцсон гэж нэхэмжилсэн удаан хугацааны шүүх ажиллагааг цуцлуулсан байна."
+  },
+  "https://www.bloomberg.com/news/newsletters/2026-12-15/an-explosive-situation-for-european-artillery-production": {
+    "title": "Европын артиллерийн үйлдвэрлэлийн тэсрэх аюултай нөхцөл байдал",
+    "summary": "Өнгөрсөн амралтын өдрүүдэд Сербийн тэсрэх бодисын үйлдвэр галд шатаж сүйрснээр НАТО-д зөвхөн нэг томоохон үйлдвэрлэгч буюу Польшийн \"Nitro-Chem\" үйлдвэр үлдлээ. Энэ нөхцөл байдал нь холбоо артиллерийн үйлдвэрлэлийг нэмэгдүүлж буй үед стратегийн саад тотгорыг илчилж байна."
+  },
+  "https://www.bloomberg.com/news/audio/2026-12-15/stock-movers-cmg-net-pfe-podcast": {
+    "title": "Хувьцааны хөдөлгөөн: CMG, NET, PFE (Подкаст)",
+    "summary": "Эх сурвалж: Bloomberg, 0:00"
+  },
+  "https://www.entrepreneur.com/building-a-business/this-250-accessory-transformed-my-writing-heres-what-3-years-with-the-qwerkywriter-taught-me": {
+    "title": "Энэхүү 250 долларын дагалдах хэрэгсэл миний бичлэгийг өөрчилсөн. Qwerkywriter-тэй хамт өнгөрүүлсэн 3 жил надад юу заасан бэ.",
+    "summary": "Энэ нь хүнд, чанга, үнэтэй ч гэсэн гурван жилийн турш миний ширээн дээр байсан."
+  },
+  "https://www.entrepreneur.com/building-a-business/marketing/your-business-may-be-showing-up-in-ai-search-but-is-it-bringing-in-clients-heres-how-to-find-out": {
+    "title": "Таны бизнес хиймэл оюун ухааны хайлтад гарч магадгүй — Гэхдээ энэ нь үйлчлүүлэгчдийг татаж байна уу? Үүнийг хэрхэн мэдэх вэ.",
+    "summary": "Бизнесийн мэдээллийг үнэн зөв байлгах, ашигтай контентыг хуваалцах, үр дүнг тогтмол хянах нь компаниудад аль маркетингийн хүчин чармайлтад хөрөнгө оруулах нь зүйтэй болохыг тодорхойлоход тусалдаг."
+  },
+  "https://www.entrepreneur.com/business-news/tech/agentic-seo-is-here-and-its-growing-is-your-business-ready": {
+    "title": "Агентлагийн SEO энд байна — мөн хөгжиж байна. Танай бизнес бэлэн үү?",
+    "summary": "2027 онд хиймэл оюун ухааны агентууд таны үйлчлүүлэгчдийг хайвал яах вэ?"
+  },
+  "https://www.entrepreneur.com/leadership/women-leaders-are-called-difficult-for-doing-their-jobs-heres-whats-behind-the-double-standard-and-how-to-handle-it": {
+    "title": "Эмэгтэй удирдагчдыг ажлаа хийснийх нь төлөө \"Хэцүү\" гэж нэрлэдэг. Хос стандартын цаана юу байгааг — мөн үүнтэй хэрхэн харьцахыг эндээс үзнэ үү.",
+    "summary": "Яагаад ихэнх тохиолдолд хүсэл эрмэлзэлтэй эмэгтэйчүүдийг ажлаа хийснийх нь төлөө \"хэцүү\" гэж нэрлэдэг вэ? Энэ нийтлэлд эмэгтэй удирдагчдын тулгардаг давхар стандартуудыг судалж, тэдгээрийг эсэргүүцэх цаг болсныг тайлбарласан болно."
+  },
+  "https://www.entrepreneur.com/buying-a-franchise/mcdonalds-says-this-franchisee-owes-700k-and-wont-leave-now-its-suing-him": {
+    "title": "МакДональдс энэ франчайзи эзэмшигч 700 мянган доллар өртэй бөгөөд явахгүй байгаа гэж мэдэгдлээ. Одоо түүнийг шүүхэд өгч байна.",
+    "summary": "Компани Колотиоло Йеогийн ресторанууд тухайн бүс нутагтаа хамгийн сүүлийн байрт орсон бөгөөд түүний ажилчдын цалингийн чекүүд буцаагдсан гэж мэдэгджээ."
+  },
+  "https://www.entrepreneur.com/building-a-business/these-10-ai-tech-gadgets-feel-like-the-future-and-make-a-perfect-gift": {
+    "title": "Эдгээр 10 хиймэл оюун ухааны технологийн төхөөрөмжүүд нь ирээдүй мэт санагдаж, төгс бэлэг болно.",
+    "summary": "Эдгээр онцлох бүтээгдэхүүнүүд нь хиймэл оюун ухааныг өөрийн үйл ажиллагаандаа нэгтгэсэн байдаг."
+  },
+  "https://www.entrepreneur.com/business-news/older-and-younger-gen-zers-grew-up-in-different-worlds-heres-what-that-means-for-the-people-managing-them": {
+    "title": "Ахмад болон залуу Z үеийнхэн өөр өөр ертөнцөд өссөн. Энэ нь тэднийг удирдаж буй хүмүүсийн хувьд юу гэсэн үг вэ?",
+    "summary": "Зарим ахмад үеийн Z үеийн менежерүүд өөрсдийн удирддаг ажилчдаас илүүтэйгээр мянганы үеийнхэнтэй илүү нийцдэг гэж хэлдэг."
+  },
+  "https://www.entrepreneur.com/business-news/oscar-mayer-will-pay-you-40k-to-drive-the-wienermobile-for-a-year": {
+    "title": "Оскар Майер танд Винермобилийг нэг жилийн турш жолоодохын төлөө 40 мянган доллар өгнө. Таны зочид буудал, эрүүл мэндийн даатгалыг компани хариуцна.",
+    "summary": "Цалин, эрүүл мэндийн даатгал, үнэгүй зочид буудлын байрлалтыг багтаасан ажлын байранд ердөө 12 хотдогчин л шаардлага хангана."
+  },
+  "https://www.entrepreneur.com/building-a-business/managed-amazon-store-franchise-rental-property-which-is-better-investment": {
+    "title": "Тэрээр 3 хөрөнгө оруулалтын сонголтыг жинлэхэд 18 сар зарцуулсан. Энэ 2 асуулт түүнийг нэг долоо хоногийн амралтын дотор шийдвэр гаргахад хүргэсэн.",
+    "summary": "Хөрөнгө оруулалт хийхээсээ өмнө харьцуулахын тулд франчайзын хөрөнгө оруулалтын өгөөж, түрээсийн үл хөдлөх хөрөнгө, удирдах Amazon дэлгүүрүүдийн бодит тоог хараарай."
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-14/stock-market-today-dow-s-p-live-updates": {
+    "title": "АНУ-ын хөрөнгийн үнэ унаж, Холбооны Нөөцийн Сан, хиймэл оюун ухааны талаарх санаа зовнил үргэлжилсээр байна: Зах зээлийн тойм",
+    "summary": "Хиймэл оюун ухааны хөгжил, Холбооны Нөөцийн Сангийн хүүгийн ханшийн цаашдын өсөлтийн төлөв байдлын талаар арилжаачид санаа зовсоор байгаа тул АНУ-ын хувьцааны ханш буурсан байна."
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-15/india-us-to-deepen-economic-security-ties-under-trade-pact": {
+    "title": "Энэтхэг, АНУ худалдааны гэрээний хүрээнд эдийн засгийн аюулгүй байдлын харилцаагаа бэхжүүлнэ",
+    "summary": "Энэтхэг, АНУ хоёр даваа гарагт зарласан хоёр улсын хоорондох худалдааны түр гэрээний хүрээнд үндэсний аюулгүй байдлын зорилгоор хөрөнгө оруулалтыг шалгах талаар хамтран ажиллахаар тохиролцсон гэж Шинэ Дели хотын ахлах худалдааны албан тушаалтан мэдэгдлээ."
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-15/bp-trading-profits-average-5-billion-over-past-five-years": {
+    "title": "BP компани худалдааны нэгжийнхээ жилд 5 тэрбум долларын ашгийн талаар мэдээлэл өгөв",
+    "summary": "BP Plc компани өөрийн бизнесийн хамгийн нууцлаг талуудын нэгийг илчилж, сүүлийн таван жилийн хугацаанд худалдааны салбар нь жилд дунджаар 5 тэрбум ам.долларын татварын дараах орлого олсон гэдгийг дэлгэв."
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-15/wockhardt-plans-april-us-debut-of-new-antibiotic-for-superbugs": {
+    "title": "Wockhardt компани супер бактерийн эсрэг шинэ антибиотикийг АНУ-д дөрөвдүгээр сард анх удаагаа гаргахаар төлөвлөж байна",
+    "summary": "Wockhardt Ltd. компани шинэ антибиотик Zaynich-ээ дөрөвдүгээр сард АНУ-д гаргахаар төлөвлөж байгаа бөгөөд эмэнд тэсвэртэй халдварын тохиолдол нэмэгдэж байгаа нь ирэх жилүүдэд Энэтхэгийн эмийн үйлдвэрлэгчийн өсөлтийг дэмжинэ гэж найдаж байна."
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-15/astrazeneca-to-buy-us-biotech-rhythm-for-up-to-11-2-billion": {
+    "title": "AstraZeneca компани Rhythm компанитай 11 тэрбум доллараар хэлэлцээр хийж таргалалтын зах зээлийг олж авлаа",
+    "summary": "AstraZeneca Plc компани АНУ-ын биотехнологийн Rhythm Pharmaceuticals Inc. компанийг 11.2 тэрбум доллараар худалдаж авах гэрээнд гарын үсэг зурсан нь таргалалтын хамгийн ховор хэлбэрүүдийн заримыг эмчлэхэд зориулсан зах зээлийн сегмент үүсгэж байна."
+  },
+  "https://www.bloomberg.com/news/features/2026-12-15/us-shale-turns-to-deep-oil-drilling-to-defend-energy-dominance": {
+    "title": "АНУ-ын занар эрчим хүчний давамгай байдлаа хамгаалахын тулд гүн газрын газрын тосны өрөмдлөг рүү шилжиж байна",
+    "summary": "Пермийн саванд өндөр зэрэглэлийн өрөмдлөгийн цэгүүд цөөрч байгаа тул үйлдвэрлэгчид гадаргуугаас илүү доош орохыг оролдож байна."
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-15/blackrock-sees-em-bonds-rebounding-in-2027-as-dollar-drag-fades": {
+    "title": "Долларын уналт суларч байгаа тул BlackRock хөгжиж буй орнуудын бондыг эргэн сэргэж байгаагаар харж байна",
+    "summary": "Дэлхийн хамгийн том хөрөнгө менежментийн компани болох BlackRock Inc. нь 2026 оны сул дорой байдлын дараа хөгжиж буй зах зээлийн бондыг эерэгээр үнэлж, долларын ханш чангарч, АНУ-ын хүү өсөх нөлөө суларснаар хөрөнгийн урсгал сэргэнэ гэж таамаглаж байна."
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-15/mercuria-loses-case-over-baltic-exchange-iran-war-tanker-rates": {
+    "title": "Меркуриа компани Балтийн биржийн Ираны дайны танкерын үнийн талаарх хэргийг хожигдлоо",
+    "summary": "Газрын тосны худалдаа эрхлэгч \"Mercuria Energy Group\" компани нь Балтийн биржийн (Baltic Exchange) Иранд болж буй дайны улмаас гуравдугаар сард Хормузын хоолойгоор дамжин өнгөрөх тээврийн хөдөлгөөнийг үр дүнтэй зогсоосон ч газрын тосны танкерын гол үнийг цаашид нийтэлсээр байх шийдвэртэй холбоотой Их Британийн шүүхийн чухал маргааныг хожигдсон байна."
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-15/us-stock-futures-rise-as-oracle-boosts-ai-trade-optimism": {
+    "title": "Oracle-ийн орлого хиймэл оюун ухааны худалдааны өөдрөг байдлыг нэмэгдүүлснээр АНУ-ын хувьцаа өсөв",
+    "summary": "Програм хангамж, үүлэн тооцоололын аварга Oracle Corp.-ийн хүлээлтээс давсан үр дүн нь хиймэл оюун ухааны салбарт шинэ дэмжлэг үзүүлсний дараа АНУ-ын хувьцаанууд мягмар гарагт өссөн байна."
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-15/ustr-greer-on-china-trade-truce-canada-mexico-talks-video": {
+    "title": "АНУ-ын Худалдааны төлөөлөгч Грир Хятадтай байгуулсан худалдааны түр зогсолт, Канад, Мексик улстай хийх хэлэлцээрийн талаар",
+    "summary": "АНУ-ын худалдааны төлөөлөгч Жеймисон Грир Хятадтай худалдааны зорилтуудын талаар болон хоёр улсын хоорондох худалдааны эвлэрлийг сунгах боломжийн талаар ярилцлаа. Тэрээр Майами дахь G20-ийн дээд хэмжээний уулзалтын үеэр Аннмари Хордернтой ярилцахдаа Канад, Мексик улстай худалдааны харилцааны талаар ч мөн хөндсөн байна. (S…"
+  },
+  "https://www.ft.com/content/304ef6b2-c945-471b-87a0-f7ad7a916e64?syn-25a6b1a6=1": {
+    "title": "Стейт Стрийт нь UBS-ийн бизнесийн хэлцлүүдийг судалж байна",
+    "summary": "АНУ-ын зээлдүүлэгч нь Швейцарийн банк хөрөнгийн хатуу дүрэм журмын нөлөөллийг бууруулах сонголтуудыг авч үзэж байгаа тул хандах арга барилыг бодож байна."
+  },
+  "https://www.ft.com/content/20c8b381-cea0-4ad4-b26b-02fd89c126af?syn-25a6b1a6=1": {
+    "title": "Трамп G20-ийн уулзалтаар Майамид Ши Жиньпинтэй уулзана",
+    "summary": "Оройн зоог бол хоёр ерөнхийлөгчийн энэ жилийн дөрөв дэх уулзалт болно"
+  },
+  "https://www.ft.com/content/2bc5c5c0-c12e-4c1e-934d-6b792bec5f3c?syn-25a6b1a6=1": {
+    "title": "Хиймэл оюун ухааны айдасгүй хүн Трампын дараагийн ерөнхийлөгч болно",
+    "summary": "АНУ-ын улс төрд хэн ч энэ технологийн талаарх олон нийтийн түгшүүрийг илэрхийлэх үг хэллэг олоогүй байна."
+  },
+  "https://www.ft.com/content/fa2f3a8b-f163-450c-8f5e-8eadc8d00521?syn-25a6b1a6=1": {
+    "title": "Цаг хугацаагаар аялсан анкетын хэрэг",
+    "summary": "Бид бүгд хөл доороо байнга өөрчлөгдсөөр байгаа ертөнцөд өөрсдийгөө сурталчлахыг хичээж байна."
+  },
+  "https://www.ft.com/content/9ecaf4ca-432a-4f4b-8de2-4b258274cc6e?syn-25a6b1a6=1": {
+    "title": "Дубай хотын хөрөнгө оруулалтын бүлгийн дампуурал нь олон мянган хүнийг хэмнэлтээ эрэлхийлэхэд хүргэж байна",
+    "summary": "Онцгой өгөөж амласан компаниудын төлбөр олголтыг зогсоосны улмаас Эмират улс баялгийн төв болох явц нь саад болж байна."
+  },
+  "https://www.ft.com/content/37fa2e9c-9074-439f-bc87-785448890f1d?syn-25a6b1a6=1": {
+    "title": "BP компанийн Гүйцэтгэх захирлын стратегийн шинэчлэлийн хүрээнд газрын тосны олборлолтыг багасгаж байна",
+    "summary": "Мег О'Нил Нью-Йоркт болсон хөрөнгийн зах зээлийн өдөрлөг дээр \"удаан хугацааны\" үр дүнгийн төлөвлөгөөг танилцууллаа"
+  },
+  "https://www.ft.com/content/a825f06a-ebb9-42d8-9cae-433dc71b181d?syn-25a6b1a6=1": {
+    "title": "Nvidia компани Amazon-д чипний \"одоо худалдаж аваад, дараа нь төлөх\" гэрээг санал болгов",
+    "summary": "Хагас дамжуулагчийн аварга компани хамгийн том үйлчлүүлэгчдээ сэтгэл хангалуун байлгахыг хүсч байгаа тул Метад мөн өгөөмөр төлбөрийн нөхцөл олгосон байна."
+  },
+  "https://www.ft.com/content/9aa76620-9cfd-4af2-bebd-14f9ebaa8c3e?syn-25a6b1a6=1": {
+    "title": "Зээлдүүлэгчдийн ашигт учирч буй аюул нэмэгдэхийн хэрээр АНУ-ын банкуудын дараалсан ялалт бүдгэрч байна",
+    "summary": "Хүүний өсөлт, кибер эрсдэлийн айдас нэмэгдэхийн хэрээр KBW Банкны индекс наймдугаар сарын оргилоос хойш 22%-иар буурчээ"
   }
 }
