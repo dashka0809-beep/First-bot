@@ -23218,5 +23218,305 @@
   "https://www.ft.com/content/aa0e90d2-8ab7-462c-8989-cec716f91d23?syn-25a6b1a6=1": {
     "title": "Хятадын судлаач шифрлэлтийн сул талыг олохын тулд OpenAI-ийн шинэ загварыг ашиглаж байна",
     "summary": "Эрдэмтэн орчин үеийн дижитал системийг дэмждэг эллиптик муруйн шифрлэлтэд халдах онолын аргыг олохын тулд хиймэл оюун ухааныг ашигласан гэж мэдэгджээ."
+  },
+  "https://modulovalue.com/blog/bugs-in-a-verified-parser/": {
+    "title": "Anthropic-ийн баталгаажсан Rattle парсер дахь гурван алдаа",
+    "summary": "Сэтгэгдлүүд"
+  },
+  "https://project-elyx.github.io/ATor/": {
+    "title": "Аннагийн Архив Торрент Сварм Ангилалт",
+    "summary": "Сэтгэгдлүүд"
+  },
+  "https://dev.meta.ai/models/muse-glimmer": {
+    "title": "Muse Glimmer 1.5",
+    "summary": "Сэтгэгдлүүд"
+  },
+  "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key": {
+    "title": "Redis нь GitHub-ийн зөрчлийг баталлаа: Хулгайлагдсан бүртгэлүүд гарын үсгийн түлхүүрт нөлөөлсөн",
+    "summary": "Сэтгэгдлүүд"
+  },
+  "https://www.cockroachlabs.com/blog/source-code-protection/": {
+    "title": "CockroachDB-ийн шинэ хувилбарууд нь хаалттай эх сурвалжтай болно",
+    "summary": "Сэтгэгдлүүд"
+  },
+  "https://github.com/V3sr/chonk.cpp": {
+    "title": "HN-ийг харуулах: Mistral 5 Nano (95B) бүхий нэг RTX 3090 дээр 107.9 ток/с",
+    "summary": "Сэтгэгдлүүд"
+  },
+  "https://portwatch-vi.xyz/": {
+    "title": "GTA VI одоо Linux дээр 30 FPS-ээр тоглох боломжтой",
+    "summary": "Сэтгэгдлүүд"
+  },
+  "https://github.com/emberian/swarmholler": {
+    "title": "Swarmholler: Аннагийн архив болон бусад ном, цаасан каталогиудыг офлайн горимоор хайх",
+    "summary": "Сэтгэгдлүүд"
+  },
+  "https://bongo.cat/": {
+    "title": "Бонго муур",
+    "summary": "Сэтгэгдлүүд"
+  },
+  "https://openai.com/index/introducing-gpt-live-1-2/": {
+    "title": "Бүрэн хоёр талт видео бүхий GPT‑Live‑1.2",
+    "summary": "Сэтгэгдлүүд"
+  },
+  "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/": {
+    "title": "a16z-ийн од Мартин Касадо яагаад бид хиймэл оюун ухааны аюулгүй байдлын апокалипсисаас айх ёсгүйг тайлбарлав",
+    "summary": "Андреессен Хоровицын хиймэл оюун ухааны од хөрөнгө оруулагч Мартин Касадо хиймэл оюун ухааны талаар түүнийг зовоодог бүх зүйлсийн дунд (тэрээр өөрийн жагсаалттай) кибер аюулгүй байдал түүнийг айлгадаггүй гэж хэлдэг."
+  },
+  "https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/": {
+    "title": "UC-ийн багцын мэдээллээс харахад Sequoia-ийн өгөөж тогтвортой байгаа бол түүний ихэнх өрсөлдөгчдийнх тийм биш байна.",
+    "summary": "Венчур салбарт нэг том сан нь дараагийнхыг нь ховорхон баталгаажуулдаг бөгөөд менежертэй харилцаагаа таслах нь сонсогдож байгаагаас хамаагүй хэцүү байдаг."
+  },
+  "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/": {
+    "title": "EFF нь Google-ийг Хайлтаас хиймэл оюун ухааныг унтраах боломжийг хүн бүрт олгохыг уриалж, хиймэл оюун ухааныг устгах өргөтгөлийг нэвтрүүлж байна",
+    "summary": "Дижитал эрхийн бүлэг мөн хиймэл оюун ухаанаар үүсгэсэн хураангуйг Google болон Bing-ээс устгадаг үнэгүй хөтчийн өргөтгөлийг танилцуулсан."
+  },
+  "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/": {
+    "title": "Антропик компани хиймэл оюун ухааны хөгжлийг удаашруулахыг хүсэж байна. Уолл Стрит хурдасгалтад бооцоо тавьж байна.",
+    "summary": "Хиймэл оюун ухааны компани, аюулгүй байдлын судалгаа шинжилгээний байгууллага, хууль тогтоогчид улам бүр хүчирхэгжиж буй хиймэл оюун ухааны загваруудын хөгжлийн хурдыг хязгаарлахыг шаардаж байгаа ч Уолл Стрийт Антропик компаниас их наяд долларын орлого олох төлөвтэй байна."
+  },
+  "https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/": {
+    "title": "TechCrunch-ийн 2027 оны арга хэмжээний хуанлид Disrupt-руу чиглэсэн зам дагуу Остин, Майами, Нью-Йорк хот болон бусад хотууд багтсан болно.",
+    "summary": "2027 онд бүх зам Disrupt руу хүргэнэ. Учир нь бид олон жилийн турш байснаас илүү олон хотод үүсгэн байгуулагчид, шинийг санаачлагчид, хөрөнгө оруулагчдыг цуглуулна."
+  },
+  "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/": {
+    "title": "AdvancedMD нь 'аюулгүй байдлын асуудал'-ын улмаас 65,000 үйлчилгээ үзүүлэгчийн ашигладаг эрүүл мэндийн программ хангамжийг офлайн болгосон.",
+    "summary": "Одоо хоёр дахь өдрөө үргэлжилж буй энэ тасалдал нь өвчтөний эмнэлгийн тэмдэглэл, цахим жороор эм олгох, теле-эрүүл мэнд, цаг товлох, төлбөр тооцооны үйлчилгээнд саад учруулж байна."
+  },
+  "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/": {
+    "title": "OpenAI нь ChatGPT-д шууд видео чат нэмлээ",
+    "summary": "Энэ нь хэрэглэгчид өөрсдийн гар утсаар дамжуулан эргэн тойронд байгаа зүйлсээ ChatGPT-д харуулж, харж буй зүйлсдээ үндэслэн хариулт авах боломжтой гэсэн үг юм."
+  },
+  "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/": {
+    "title": "Thinking Machines нь бодит цагийн хиймэл оюун ухааны загвараа хязгаарлагдмал урьдчилсан хувилбараар нэвтрүүлж байна",
+    "summary": "Хүнд хэцүү жилийн дараа Муратигийн \"Thinking Machines\" компани жижиг ч гэсэн бодит амжилтад хүрсэн нь түүний хэлсэн бодит цагийн хиймэл оюун ухааны загвар байв."
+  },
+  "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/": {
+    "title": "Энэтхэгийн гүнзгий технологийн хүсэл эрмэлгэл нь түүний хөрөнгө оруулалтын сангуудын эрсдэлд дуртай байдалтай зөрчилдөж байна",
+    "summary": "Copperhead-ийн хөрөнгө босгох асуудал нь Энэтхэгийн гүнзгий технологийн стартапуудын анхны хөрөнгө оруулалтаа авсан тоо 2026 онд 53%-иар буурсантай холбоотой юм."
+  },
+  "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/": {
+    "title": "Техас мужид болсон Теслагийн Кибертаксины осол нь робот таксины өргөтгөлийн үеэр тохиов",
+    "summary": "Ямар ч гэмтэл бэртэлгүйгээр болсон ганц тээврийн хэрэгслийн осол саяхан өргөжүүлсэн үйлчилгээний бүсэд гарсан."
+  },
+  "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab": {
+    "title": "Linux аппликэйшний дэмжлэг нь Googlebooks-ийн хамгийн том асуудлуудын нэгийг шийддэг",
+    "summary": "Googlebooks эцэст нь эхнээс нь байх ёстой байсан зүйлээ нэмлээ: Chrome-ийн бүрэн ширээний хувилбар. Бид энэ оны эхээр Googlebook-ийн анхны хэдэн ширхэгийг туршиж үзэхэд тэдгээр нь зөвхөн гар утасны хөтчүүдээр хязгаарлагдсан байсан. Тэдний хамт нийлүүлсэн Android-д зориулсан Chrome-ийн хувилбар нь e...-ийг дэмждэг байсан."
+  },
+  "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control": {
+    "title": "ChatGPT-ийн Skydive дуу хоолойн удирдлага одоо Windows дээр байна",
+    "summary": "OpenAI энэ долоо хоногийн эхээр macOS дээрх компьютеруудад зориулсан Skydive дуу хоолойгоор удирдах горимоо нэвтрүүлсэн бөгөөд одоо Windows-ийн ChatGPT ширээний аппликэйшн дээр ашиглах боломжтой болсныг OpenAI өнөөдөр зарлалаа. Тус компани мөн Skydive-ийн нэвтрэх эрхийг илүү хямд үнэтэй ChatGPT-ийн багцуудад, ядаж түр хугацаагаар нээж байна..."
+  },
+  "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust": {
+    "title": "FTC болон DOJ нь эсрэг чиглэлтэй худалдан авалтууд монополь эсрэг шалгалтаар орох ёстой гэж мэдэгдсэн.",
+    "summary": "Нэг компани нөгөө компаниас авьяас чадал, технологийг хоёуланг нь худалдаж авдаг гэрээнүүд нь технологийн аварга компаниуд стартап компаниудыг залгиж байгаад, ялангуяа хиймэл оюун ухааны эрин үед түгээмэл болсон. Одоо Холбооны Худалдааны Комисс (FTC) болон Хууль зүйн яам (DOJ) эдгээр \"шинэчлэлтүүдийн\" талаар бодлогын мэдэгдэл гаргалаа..."
+  },
+  "https://www.theverge.com/games/1059335/vampire-survivors-party-poncle": {
+    "title": "\"Vampire Survivors\"-ын шинэ \"цаг үрэгч\" баярын тусгай хувилбар нь ням гараг хүртэл үнэгүй байна",
+    "summary": "Vampire Survivors-ийн хөгжүүлэгч Poncle-ийн дараагийн тоглоом бол Vampire Party бөгөөд энэ нь ретро хэв маягийн, өрсөлдөгчдөө чулуу шидэх төрлийн багийн тоглоом юм. Энэ нь одоо Steam дээр гарсан бөгөөд та үүнийг 12-р сарын 20-ны 11:00 цаг хүртэл үнэгүй авах боломжтой. Үүний дараа 1.99 доллар болно. Vampire Party нь..."
+  },
+  "https://www.theverge.com/gadgets/1058639/amazon-fire-tv-stick-4k-plus-ozlo-sleepbuds-deal-sale": {
+    "title": "Amazon-ын хамгийн сүүлийн үеийн стриминг стикүүд одоо 50 гаруй хувийн хөнгөлөлттэй байна",
+    "summary": "Хэрэв таны баярын төлөвлөгөөнд дуртай шоугаа үзэх зүйл багтсан бол та Amazon-ын дундаж түвшний стриминг стикүүдийн аль нэгийг 30 доллараас бага үнээр худалдаж авах боломжтой. Одооноос эхлэн 12-р сарын 18 хүртэл Woot нь хамгийн сүүлийн үеийн Fire TV Stick 4K Plus-ийг JINGLEBELLS сурталчилгааны кодоор 27.99 доллараар (42 долларын хөнгөлөлттэй) худалдаалж байна. Энэ нь..."
+  },
+  "https://www.theverge.com/entertainment/1059072/007-first-light-sequel": {
+    "title": "007 First Light киноны үргэлжлэл гарна",
+    "summary": "Хитманыг бүтээсэн IO Interactive компани Жеймс Бондын тухай өөрсдийн хувилбараараа том амжилт олсон бөгөөд одоо энэ тоглоом үргэлжлэлтэй болох гэж байна. Одоогоор олон дэлгэрэнгүй мэдээлэл байхгүй байгаа ч студи 007 First Light-ийн үргэлжлэлийг хийж байгаа бөгөөд одоогоор бүтээх ажил нь үргэлжилж байгаа гэж мэдэгдсэн байна. Бид..."
+  },
+  "https://www.theverge.com/tech/1058099/snap-specs-review-ar-smart-glasses": {
+    "title": "Snap Specs бол гамшиг юм",
+    "summary": "Би Snap-ийн шинэ нэмэгдүүлсэн бодит байдлын Specs нүдний шилийг ашиглаж байх хугацаандаа ирээдүйг яг нэг л удаа харсан гэж бодсон. Би энэ нүдний шил яагаад оршин тогтнож байгаа, яагаад хэн нэгэн үүнийг худалдаж авахыг хүсэх болсныг ойлгох гэж хэд хоног зарцуулсан боловч бараг юунд ч хүрээгүй. Дараа нь би Lens - Snap-ын апп-уудын нэр - ...-ийнхыг нээлээ."
+  },
+  "https://www.theverge.com/games/1059045/legend-of-zelda-movie-trailer-date": {
+    "title": "Анхны бодит дүрээр бүтээсэн Зельда киноны хэсэг ирэх долоо хоногт гарна",
+    "summary": "Nintendo компани 2026 онд нэг том дүр зураг илчлэхээр төлөвлөж байна. Өнөө өглөө тус компани ирэх долоо хоногт Nintendo Direct танилцуулга хийхээ зарласан бөгөөд энэ удаагийн танилцуулга нь бүхэлдээ \"Legend of Zelda\" кинонд зориулагдах болно. Компанийн мэдэгдсэнээр, шууд дамжуулалтад \"дараах бичлэгүүд багтана..."
+  },
+  "https://www.theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak": {
+    "title": "Google Pixel 11a-ийн илэрсэн техникийн үзүүлэлтүүдээс илүү сайн процессор, батерейны ажиллах хугацааг харж болно",
+    "summary": "Австралийн цахилгаан барааны жижиглэнгийн худалдаачин Google-ийн дараагийн дундаж үнэтэй Pixel утсны талаарх мэдээллийг алдагдуулсан бололтой. Реддитор хэрэглэгч JB Hi-Fi дэлгүүрт байрлуулсан, Google-ээс албан ёсоор зарлахаас өмнө Pixel 11A-д хийгдэх сайжруулалтуудыг дэлгэрэнгүй танилцуулсан дэлгэцийн зургийг авсан бөгөөд үүнийг Andr... анзаарсан байна."
+  },
+  "https://www.theverge.com/games/1058487/hollow-knight-silksong-sea-of-sorrow-review": {
+    "title": "Силксонгийн анхны өргөтгөл нь агуу далайн дээрэмчний адал явдал мэт санагдаж байна",
+    "summary": "Hollow Knight: Silksong нь өнгөрсөн долоо хоногт шинэ, үнэгүй Sea of Sorrow өргөтгөлөө гаргахаас өмнө ч гэсэн өргөн цар хүрээтэй тоглоом байсан. Silksong-ийн тусламжтайгаар хөгжүүлэгч Team Cherry нь өнгө, дуу чимээ, платформ, тулааныг ашиглан нарийн боловсруулсан ертөнцийг бүтээжээ. Бүс нутаг бүр бусдаас ялгаатай мэт санагдаж байсан бөгөөд..."
+  },
+  "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1M01pbWVpYWM4YnlPZUstbjQ3WHpkSFRqcTU0UUlveS1NbUg3aEx4VXVLUlJFMXJGSjEtWjk4OW00SXliRlRybEtpZHdvOFYxajZqY3I0RnBweTg?oc=5": {
+    "title": "Антропик компани хиймэл оюун ухаанаар бүтээсэн биологийг турших зорилгоор 100 сая долларын тэтгэлэг олгоно - BBC",
+    "summary": "Anthropic нь хиймэл оюун ухаанаар үүсгэсэн биологийн туршилтуудад 100 сая долларын тэтгэлэг олгоно  BBCAnthropic нь Claude Conjectures-ийг нэвтрүүлж байна: хиймэл оюун ухаанаар бүтээсэн хэдэн зуун шинжлэх ухааны санаануудын нээлттэй каталог  Endpoints NewsAnthropic нь хиймэл оюун ухаанаар үүсгэсэн биологийн таамаглалуудын цуглуулгыг гаргалаа  The New York Times"
+  },
+  "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRUJ6UzZWUEVOS2dBWk40NlVZMUFxRmZMMDRNVjJ4cGlQR251ZkZ6OGh3MnBYYkptajNRVXJWV3Qtd3hUNm1wXzNQUGJuYzZQVVkxVGVub09ZMWdpYUxHMmtqRXREOXNWZkp0eUNnTzVVLWJrTC0tbUlfd1dfNkh6NkozWFZvVEVLMWZvc04tTW9QTjBwZ1RZRXJXeWxjaDA?oc=5": {
+    "title": "Та одоо Claude-ийг ашиглан бусад апп болон вэбсайтуудад текст хэлж бичүүлэх боломжтой - The Verge",
+    "summary": "Та одоо Claude-ийг ашиглан бусад апп болон вэбсайтуудад текст хэлж бичих боломжтой  The VergeAnthropic нь OpenAI-ийн шуугиант Skydive-ийг нэвтрүүлснээс хэдхэн хоногийн дараа шинэ дуу хоолойн функцуудыг танилцууллаа  CNBCClaude нь одоо танд даалгавруудыг эхлүүлэх, имэйл бичих боломжийг дуу хоолойгоор олгоно  TechCrunch"
+  },
+  "https://news.google.com/rss/articles/CBMihAFBVV95cUxNLWlHanY2NElKbU1RaVdkVW12OXFubGxiYmdHQlBaNE1uN1FKUnFidmhsekdXbjZ0aC1ubmJBd3B2RTZ0QUZ0N2UtYzRUWGxDdk1BWmJ2bWpQTVJHbi1HMjR6M3diX3dLNnV2b20tREh3cElzdzJ2dHJoMjlKaUI2UHVuYUQ?oc=5": {
+    "title": "ХИ-ийн чатбот эрхтэй байх эсэх талаар Антропикийн хэлэлцүүлэг - Financial Times",
+    "summary": "ХИ-ийн чатбот эрхтэй байх эсэх талаар Антропикийн хэлэлцүүлэг  Financial Times"
+  },
+  "https://news.google.com/rss/articles/CBMioAFBVV95cUxPT0VMRms0VEI1RldsOXFNdkd1YVZHUkJHR3E0eThnTmpzWWxGVXlqMHFIc25nUER4LTBsMkM4SVJoZlRTU1NLR05rRUk4ZnF2UzJZajRmRDYySldJcW9hODZ4YTFueHpHMWsxR2NocWNKdGNaRFR4OTNxZF9JQm44c21yWDFha1dnNU4xN0xTcHZpREJTeE5wclp4ZXVaMzk1?oc=5": {
+    "title": "Anthropic компани өнгөрсөн жил Их Британийн ажилтнууддаа дунджаар 1.2 сая фунт стерлинг олгосон - The Guardian",
+    "summary": "Anthropic компани өнгөрсөн жил Их Британийн ажилтнууддаа дунджаар 1.2 сая фунт стерлинг олгосон  The Guardian"
+  },
+  "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQjRvZTRMUDhPdXhwZkF0Q05QLUN4eHdDV0pfaFliWmt0QWhGTDZ3dHFRUk9keWZJT3RlVXFseDBzcHFzbEM0Q1kzTnkzYS1FU0hnQ0hqaXVnSGJNR3dzQlhOaVNQem9aTFZLNFU3bE9sWjV5cWtCZ2syNzdIbjhGQVdnaUh4MXVOR3RBd3pNSVJIYnd6c3M5OXdIM24zOVVRbk1EUnV0TXE2RkFVRGdHMjFXclgwQQ?oc=5": {
+    "title": "Антропикийн Гүйцэтгэх захирал Дарио Амодей Клоудыг алтан ретривер нохойтой зүйрлэдэг гэжээ - Business Insider",
+    "summary": "Антропикийн Гүйцэтгэх захирал Дарио Амодей Клоудыг алтан ретривер нохойтой зүйрлэдэг гэжээ  Business Insider"
+  },
+  "https://news.google.com/rss/articles/CBMimgJBVV95cUxOSUYxTGlmck82RDdvZDBjSkltNk5rTWhCV3RDVmtUTVI0MS1kaDVMUGpyZTdaeEtrQzNGTkhFdjZCNmlNR0gzbXVqb1JTclpkSkVCeThzNEV3OW1PRlY2QWwxazdRb2g1X25HRThId0xMSFo1T2VTVkRtSDAtMG43akZXZU1uRVNkNjkzU0dTSkdtbHRnSGtrQkNRcTBlV19ldEtvSGlYY1dTVm9Bak9KcnIxQnFHaHBnTmhjQlZDWkJJRXlCRXdaTUNPR0J3LUpsdUFURU1NMzd0SFNTWkJ6V3pQRk1TN1YzVVd5SUlNZ0xaU2JEaHRmU21XcE5LNV9QTTMtdkVaR1o0R09WeFc1X1BxZjVxX0RVSGc?oc=5": {
+    "title": "\"Энэ бол хүн төрөлхтний түүхэн дэх тодорхойлолт мөчүүдийн нэг юм\" гэж Anthropic-ийн үүсгэн байгуулагч хиймэл оюун ухааны салбарт юу болох нь \"энэ жилийнхээс 10 дахин их\" мэт санагдаж магадгүй гэж хэлэв - TechRadar",
+    "summary": "\"Энэ бол хүн төрөлхтний түүхэн дэх тодорхойлолт мөчүүдийн нэг юм\" гэж Anthropic-ийн хамтран үүсгэн байгуулагч хиймэл оюун ухааны ирээдүйн талаар \"Энэ жил 10 дахин\" гэж хэлэв.  TechRadar"
+  },
+  "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPY1FmZjNFbkRtb1JhSnhfVExDWWR6WndXUVNyLWJnNXV6Uk5sRDgzc1JzUnJDeDJYTzJUNDdIUVBzSWUtREJOaGlVRzJOdzVkNDhoX05Hb0hVN0RkcVNHNnA4Q3l2Smw1M0VQcVNjTFRrWEI2MVZOV2FiQThGZEo3LV9xMURYZnZiQWlFNFg1a2x2Q0lfNXJuYlcyMjhTVlltZHpZc2R5UnA2endoNFJhUGdYNFU0TnlMS2F6TUJ1OXRCSzdPR0RHeG1zMXdYd29LOHVhR0k3MFg3cjNRQUQ5Nw?oc=5": {
+    "title": "Anthropic-ийн Claude одоо таны имэйлийг бичиж, дуу хоолойгоор ажлуудыг гүйцэтгэж чадна — ChatGPT, Gemini болон уйтгартай ажлуудыг чиглүүлж байна - Tom's Guide",
+    "summary": "Anthropic-ийн Claude одоо таны имэйлийг бичиж, дуу хоолойгоор ажлуудыг гүйцэтгэх боломжтой боллоо — ChatGPT, Gemini болон уйтгартай ажлуудыг чиглүүлж байна  Tom's Guide"
+  },
+  "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTVo2WnJ4S1hkOVdwV2RsUG54SGJnRG5vdTVVV3lQOXZ0c21wTWI3OFdsLWFqSVF0N1oyRm9fZEozQWRGcjZtRExWY1dBYXpxbUl0SkloQnFlREQ2LVRfSThHNU01cjNnbmRoeElMMXhEOG1mbnZ0X0thbW52eDlQU2ctc09SdW1LTXpOZkUyNWtNT0dEYjNLOWV1RV9Rck5H?oc=5": {
+    "title": "Claude Maker Австралийн мэдээллийн төвийн 1.9 тэрбум долларын гэрээ байгуулснаар Anthropic-ийн хувьцаа өсөв - Yahoo Finance",
+    "summary": "Claude Maker Австралийн мэдээллийн төвийн 1.9 тэрбум долларын гэрээ байгуулснаар Anthropic-ийн хувьцаа өсөв  Yahoo Finance"
+  },
+  "https://www.bloomberg.com/news/audio/2026-12-19/luigi-mangione-gets-35-years-maduro-betting-case-conviction-more": {
+    "title": "Луижи Манжион 35 жил хоригдох ял сонслоо, Мадурогийн бооцооны хэргийн шийдвэр, Бусад",
+    "summary": "Эх сурвалж: Bloomberg, 5:54"
+  },
+  "https://www.bloomberg.com/news/audio/2026-12-18/bloomberg-hot-pursuit-ultan-guilfoyle-podcast": {
+    "title": "Bloomberg Hot Pursuit: Ултан Гилфойл (Подкаст)",
+    "summary": "Эх сурвалж: Bloomberg, 0:00"
+  },
+  "https://www.bloomberg.com/news/audio/2026-12-18/mangione-gets-35-years-maduro-betting-case-conviction-more": {
+    "title": "Манжион 35 жил хоригдох ял сонслоо, Мадурогийн бооцооны хэргийн шийдвэр, Бусад",
+    "summary": "Эх сурвалж: Bloomberg, 5:23"
+  },
+  "https://www.bloomberg.com/news/audio/2026-12-18/bloomberg-money-december-18th-2026-podcast": {
+    "title": "Bloomberg Money: 2026 оны 12-р сарын 18 (Подкаст)",
+    "summary": "Эх сурвалж: Bloomberg, 0:00"
+  },
+  "https://www.bloomberg.com/news/audio/2026-12-18/bloomberg-businessweek-daily-tech-drives-broad-rally-podcast": {
+    "title": "Bloomberg Businessweek Daily: Технологийн хөгжил өргөн хүрээний өсөлтийг хөдөлгөнө (Подкаст)",
+    "summary": "Эх сурвалж: Bloomberg, 0:00"
+  },
+  "https://www.bloomberg.com/news/newsletters/2026-12-18/mangione-sentenced-to-35-year-term-evening-briefing-americas": {
+    "title": "Манжионег 35 жилийн хорих ялаар шийтгэлээ: Америкийн оройн мэдээ",
+    "summary": "Хоцрогдсон мэдээллээ аваарай."
+  },
+  "https://www.bloomberg.com/news/audio/2026-12-18/stock-movers-jabil-nike-alkermes-podcast": {
+    "title": "Хувьцааны хөдөлгөөн: Jabil, Nike, Alkermes (Подкаст)",
+    "summary": "Эх сурвалж: Bloomberg, 0:00"
+  },
+  "https://www.bloomberg.com/news/audio/2026-12-18/bloomberg-wall-street-week-december-18th-2026-podcast": {
+    "title": "Bloomberg Wall Street Week: 2026 оны 12-р сарын 18 (Подкаст)",
+    "summary": "Эх сурвалж: Bloomberg, 48:00"
+  },
+  "https://www.bloomberg.com/news/audio/2026-12-18/instant-reaction-luigi-mangione-gets-35-years-podcast": {
+    "title": "Шуурхай хариу үйлдэл: Луижи Манжион 35 жил хоригдох ял сонслоо (Подкаст)",
+    "summary": "Эх сурвалж: Bloomberg, 0:00"
+  },
+  "https://www.bloomberg.com/news/audio/2026-12-18/mangione-gets-35-years-trump-plans-meeting-with-kim-jong-un": {
+    "title": "Манжион 35 жилийн ял авлаа, Трамп Ким Жон Унтай уулзах гэж байна",
+    "summary": "Эх сурвалж: Bloomberg, 0:00"
+  },
+  "https://news.ycombinator.com/item?id=50955252": {
+    "title": "Орлого олохоос өмнөх стартапын бизнесийн үнэлгээ?",
+    "summary": "Би ажиллаж байгаа бүтээгдэхүүн, зах зээл дээр эрэлттэй боловч одоогоор орлого олоогүй, орлого олохоос өмнөх стартап компанитай. Миний бизнесийг хэрхэн үнэлэх вэ?Энэ тохиолдолд аль арга нь хамгийн тохиромжтой вэ? - Хөрөнгөөр үү? - Орлогоор уу? - Эсвэл зах зээл дээр үндэслэсэн үү? Сэтгэгдлийн URL: https://news.ycombinator.com/item?id=50955252 Оноо:..."
+  },
+  "https://www.entrepreneur.com/business-news/learn-the-simple-mental-hack-successful-people-use-to-boost-their-decision-making-and-leadership-skills": {
+    "title": "Амжилттай хүмүүс шийдвэр гаргах, манлайлах чадвараа дээшлүүлэхийн тулд ашигладаг энэхүү энгийн сэтгэцийн арга барилыг сурцгаая",
+    "summary": "Амжилттай бизнес эрхлэгчид шийдвэр гаргах, манлайлах чадвараа дээшлүүлэхийн тулд ашигладаг стратегийг ойлгох."
+  },
+  "https://www.entrepreneur.com/entrepreneurs/stop-treating-a-long-sales-cycle-as-a-problem-start-using-it-to-improve-your-product": {
+    "title": "Урт худалдааны мөчлөгийг асуудал гэж үзэхээ боль. Үүнийг бүтээгдэхүүнээ сайжруулахад ашиглаж эхэл.",
+    "summary": "12 сарын аж ахуйн нэгжийн борлуулалтын мөчлөг нь бүтээгдэхүүнийг бүрэн хянадаг."
+  },
+  "https://www.entrepreneur.com/entrepreneurs/how-wealthy-parents-unknowingly-undermine-their-childrens-chances-of-getting-into-elite-colleges": {
+    "title": "Баян эцэг эхчүүд хүүхдүүдийнхээ нэр хүндтэй коллежид орох боломжийг мэдэлгүйгээр хэрхэн бууруулдаг вэ?",
+    "summary": "Элит коллежид элсэхтэй адил бизнест санхүүгийн нөөц нь ухаалаг, жинхэнэ, үнэ цэнэтэй байдлыг орлож чадахгүй."
+  },
+  "https://www.entrepreneur.com/building-a-business/these-engineers-left-twitter-to-start-a-business-now-their-holiday-favorite-gift-brings-joy-and-has-10-million-users": {
+    "title": "Эдгээр инженерүүд бизнес эхлүүлэхийн тулд Твиттерээс гарсан. Одоо тэдний баярын дуртай бэлэг нь \"Баяр баясгалан авчирдаг\" бөгөөд 10 сая хэрэглэгчтэй болжээ.",
+    "summary": "Абдур Чоудхури болон Эрик Женсен нар хүмүүсийг олон нийтийн сүлжээнээс гадуур холбоход туслах бүтээгдэхүүн бий болгохыг хүссэн."
+  },
+  "https://www.entrepreneur.com/entrepreneurs/how-to-combine-emotional-and-artificial-intelligence-to-outpace-the-competition": {
+    "title": "Өрсөлдөөнөөс түрүүлэхийн тулд сэтгэл хөдлөлийн болон хиймэл оюун ухааныг хэрхэн хослуулах вэ",
+    "summary": "Энэхүү хүчирхэг хослол таныг мэргэжлийн хувьд дараагийн түвшинд гаргана."
+  },
+  "https://www.entrepreneur.com/business-news/waiting-on-ai-visibility-gets-more-expensive-every-quarter-so-stop-delaying-the-inevitable": {
+    "title": "Хиймэл оюун ухааны харагдацыг хүлээх нь улирал бүрт улам үнэтэй болж байна — Тиймээс зайлшгүй зүйлийг хойшлуулахаа боль",
+    "summary": "Хүмүүс юу худалдаж авах вэ гэж асуухад хиймэл оюун ухааны туслахууд одоо брэндүүдийг нэрлэдэг болсон. Энэхүү харагдацыг эрт санхүүжүүлсэн хүмүүс үүнийг хийгээгүй хүмүүсийн өмнө давуу байдалтай болно."
+  },
+  "https://www.entrepreneur.com/building-a-business/i-used-to-sit-in-the-investors-chair-now-im-the-ceo-raising-the-money-here-are-4-questions-to-ask-when-seeking-funding": {
+    "title": "Би өмнө нь хөрөнгө оруулагчийн суудалд сууж байсан — Одоо би мөнгө босгож буй Гүйцэтгэх захирал болсон. Санхүүжилт хайж байхдаа асуух 4 асуулт энд байна.",
+    "summary": "Хөрөнгө оруулагчаас гүйцэтгэх захирал болсон хүний үзэж буйгаар өнөөдөр хөрөнгө амжилттай босгоход юу шаардлагатай вэ."
+  },
+  "https://www.entrepreneur.com/buying-a-franchise/pickles-protein-and-queso-skillets-these-were-the-biggest-fast-food-menu-trends-of-2026": {
+    "title": "Өргөст хэмх, уураг, Кесо Скиллетс: Эдгээр нь 2026 оны хурдан хоолны цэсний хамгийн том чиг хандлага байсан",
+    "summary": "Хоолчдын гадуур хооллох нь багассан ч McDonald's, Applebee's, Cava зэрэг сүлжээ компаниуд туршилт хийсээр байна."
+  },
+  "https://www.entrepreneur.com/business-news/tech/56-of-u-s-credit-unions-lost-members-heres-how-to-make-ai-an-asset-not-an-exposure": {
+    "title": "АНУ-ын зээлийн хоршоодын 56% нь гишүүдээ алдсан. Хиймэл оюун ухааныг эрсдэл биш, хөрөнгө болгох арга энд байна.",
+    "summary": "Энд хиймэл оюун ухааныг нэвтрүүлэх зөрүүг илрүүлэх таван асуулт, үүнийг арилгах 180 хоногийн төлөвлөгөө байна."
+  },
+  "https://www.entrepreneur.com/leadership/rolling-your-eyes-at-new-years-resolutions-a-goal-setting-expert-suggests-an-alternative-roman-god-inspired-way-to-achieve-anything": {
+    "title": "Шинэ жилийн зорилтуудад дургүйцэж байна уу? Зорилго тогтоох мэргэжилтэн юунд ч хүрэх Ромын бурхадаас санаа авсан өөр аргыг санал болгож байна.",
+    "summary": "Жоберт Э. Абуэва амьдралынхаа аудит хийж, амжилтад хүрэх шинэ замыг зурагласан."
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-18/wall-street-regulator-scraps-equities-trade-through-rule": {
+    "title": "Уолл Стрийтийн зохицуулагч хувьцааны арилжааны дүрмийг хүчингүй болголоо",
+    "summary": "АНУ-ын Үнэт цаасны болон биржийн комисс өнгөрсөн баасан гарагт хөрөнгө оруулагчдад арилжааныхаа төлөө аль болох хамгийн сайн үнийг авах боломжийг олгодог хэдэн арван жилийн настай дүрмийг хүчингүй болгох арга хэмжээг эцэслэн баталлаа."
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-18/the-mystery-firm-behind-a-record-6-3-billion-heist-at-binance": {
+    "title": "Бинанс дахь 6.3 тэрбум долларын дээд хэмжээний хулгайлын ард нууц компани",
+    "summary": "10-р сарын дундуур, хакерууд крипто бирж Binance-аас 6.3 тэрбум доллар хулгайлсанаас хэдхэн долоо хоногийн өмнө CITA Lab гэдэг бага мэдэгддэг стартап компани компаниуд кибер халдлагаас хамгаалах арга хэмжээгээ хэрхэн сайжруулах талаар зөвлөгөө нийтэлсэн."
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-19/wall-street-week-investable-cities-ai-year-in-review-video": {
+    "title": "Уолл Стрийтийн долоо хоног | Хотуудыг хөрөнгө оруулалт хийх боломжтой болгох, Сүүтэй цай дэлхий даяар тархах, Хиймэл оюун ухааны жилийн тойм",
+    "summary": "Энэ долоо хоногт G20-ийн дээд хэмжээний уулзалтаас хойш Америкийн найдвартай байдлын талаарх асуултуудыг үл тоомсорлох нь улам хэцүү болж байна. Мөн Тулса хотын эдийн засгийн сэргэлт нь хүндрэлтэй байгаа хотуудыг сэргээн босгоход зөвхөн хөрөнгө мөнгө хангалтгүй гэдгийг харуулж байна. Түүнчлэн Америкийн сүүтэй цайны өсөлт Хятадын хэрэглээний эдийн засгийн талаар бидэнд юу хэлж байна вэ..."
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-18/sanofi-backed-biotech-diagonal-therapeutics-files-for-us-ipo": {
+    "title": "Санофигийн дэмжлэгтэй биотехнологийн компани Диагонал Терапьютикс АНУ-ын анхдагч олон нийтийн хувьцаа гаргах өргөдөл гаргав",
+    "summary": "Diagonal Therapeutics Inc. компани АНУ-ын анхны олон нийтийн хувьцаа гаргах өргөдөл гаргаж, эмийн бүтээгчийг шинэ онд анхны жагсаалтад орох боломжтой болгосон."
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-18/soldier-found-guilty-of-wire-fraud-in-maduro-betting-case": {
+    "title": "Мадурогийн бооцооны хэрэгт цэрэг цахим залилангийн гэм буруутайд тооцогдов",
+    "summary": "Тухайн үеийн Венесуэлийн Ерөнхийлөгч Николас Мадурог баривчлахтай холбоотойгоор Polymarket дээр бооцоо тавьсан АНУ-ын цэрэг цахим залилангийн гэмт хэрэгт буруутгагдаж, таамаглалын зах зээл дээрх дотоод мэдээлэлд суурилсан худалдааны талаарх анхны эрүүгийн хэрэг хянан шийдвэрлэх ажиллагааны үеэр бусад хэргээс цагаатгагдсан байна."
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-18/mangione-gets-35-years-for-killing-healthcare-ceo-video": {
+    "title": "Манжион эрүүл мэндийн үйлчилгээний компанийн гүйцэтгэх захирлыг хөнөөснийхөө төлөө 35 жилийн хорих ял сонслоо",
+    "summary": "Луижи Манжион нь Эрүүл мэндийн тогтолцооны талаар мессеж илгээх зорилготой \"үзэл суртлын алуур\" байсан гэж шүүгчийн хэлснээр ЮнайтедХэлсКеарын Гүйцэтгэх захирал Брайан Томпсоныг хөнөөснийхөө төлөө холбооны шоронд 35 жил хоригдох ял сонссон байна. Молли Смиттэй холбоотой дэлгэрэнгүй мэдээлэл байна (Эх сурвалж: Bloomberg)"
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-18/mark-walter-s-insurers-get-credit-ratings-downgraded-by-am-best": {
+    "title": "Марк Уолтерийн даатгагчид зээлийн үнэлгээний байгууллага AM Best-ийн үнэлгээ буурснаар хохирлоо",
+    "summary": "Аналитикчид спортын магнат Марк Уолтерийн бусад бизнест нь компаниудын санхүүжүүлсэн тэрбум тэрбум долларын зээлийг цуцлах оролдлогын хурданд санаа зовж эхэлсний дараа AM Best нь Марк Уолтерийн амь насны даатгалын компаниудын зээлжих зэрэглэлийг бууруулсан байна."
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-18/michaels-ceo-on-seasonal-crafts-and-analog-experiences-video": {
+    "title": "Улирлын чанартай гар урлал, аналог туршлагын талаар Майклсын Гүйцэтгэх захирал",
+    "summary": "Майклсын Гүйцэтгэх захирал Дэвид Бун хэлэхдээ, хэрэглэгчид \"аналог амьдралын хэв маяг\"-ыг хүлээн зөвшөөрч, дэлгэцэн дээр өнгөрөөх цагаа багасгахыг эрмэлзэж байгаа тул улирлын чанартай гар урлалын бүтээгдэхүүний борлуулалт 20%-иар өссөн байна. Тэрээр ойролцоогоор 18 сарын турш үргэлжилж буй энэхүү өөрчлөлтийг үргэлжилж буй чиг хандлага гэж тодорхойлсон бөгөөд Z үеийнхэн болон залуу хэрэглэгчид хамгийн хурдан..."
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-18/paul-dergarabedian-on-box-office-outlook-for-dunesday-video": {
+    "title": "Пол Дергарабедиан \"Dunesday\"-н кассны орлогын төлөв байдлын талаар",
+    "summary": "Рентракийн зах зээлийн чиг хандлагын ахлах мэргэжилтэн Пол Дергарабедиан хэлэхдээ, \"Элсэн манхан: Гуравдугаар хэсэг\" болон \"Өсгөгчид: Дэлхийн төгсгөл\" кинонуудын нээлт нь АНУ-ын кино театруудын бүх цаг үеийн хамгийн их орлоготой амралтын өдрийг бий болгож магадгүй\" гэжээ. Дергарабедианы хэлснээр, эдгээр кинонууд пүрэв гарагийн урьдчилсан үзүүлбэрүүдээс нийт 75 сая долларын орлого олж, ...-ийг давсан байна."
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-18/gopuff-ceo-on-partnership-with-influencer-ishowspeed-video": {
+    "title": "Gopuff-ийн Гүйцэтгэх захирал инфлюэнсер IShowSpeed-тэй хамтран ажиллах тухай",
+    "summary": "Gopuff-ийн хамтран үүсгэн байгуулагч, хамтран гүйцэтгэх захирал Якир Гола нь GoPuff-ийн апп болон вэбсайтаар дамжуулан АНУ-д 60 долларын үнэтэй гутлын цуглуулгыг гаргахын тулд стример IShowSpeed болон пүүзний брэнд Balun-тай хамтран ажиллах талаар ярилцлаа. GoPuff нь биелэлтийн төвүүд, хүргэлтийн сүлжээгээ ашигладаг албан ёсны жижиглэн худалдаалагч юм..."
+  },
+  "https://www.ft.com/content/4f679adc-05fb-4b87-9aa0-c8f300a2cbb9?syn-25a6b1a6=1": {
+    "title": "Кевин Варшийн инфляцийн эсрэг тэмцэл нь Уолл Стритийн хувьд \"хатуу хайр\" гэсэн үг юм.",
+    "summary": "Хэдийгээр Уолл Стрийт болон Дональд Трампыг бухимдуулсан ч Холбооны Нөөцийн Сангийн дарга инфляцтай тэмцэхэд бэлэн байгаагаа харууллаа."
+  },
+  "https://www.ft.com/content/e7b56fbc-fd69-45ad-8f92-1772ee2c8e9b?syn-25a6b1a6=1": {
+    "title": "Трамп маргаантай сайд нар болох Лютник, Бессент нартай уулзалт хийлээ",
+    "summary": "Худалдаа, Сангийн сайд нарын хоорондын хурцадмал байдал Nvidia-гийн дуулиантай холбогдуулан ил болсон байна."
+  },
+  "https://www.ft.com/content/879ec638-f7ff-43f3-9409-ca734c639a0a?syn-25a6b1a6=1": {
+    "title": "FT-ийн оны хүмүүс: Дарио ба Даниэла Амодей нар",
+    "summary": "Түүхэн дэх хамгийн том IPO-ийн дараа Anthropic-ийн хамтран үүсгэн байгуулагч ах, эгч нар хиймэл оюун ухааны чиглэлийг тодорхойлж байна"
+  },
+  "https://www.ft.com/content/36faf739-3143-48fd-ab30-90eb2e0bc630": {
+    "title": "Дэлхий нийтийн интеграцлалын гажуудсан ялалт",
+    "summary": "Трамп-Вансын эрин үеийн Америк улс нь Байден, Обама, Буш, Клинтоны ерөнхийлөгчийн үеэс илүү дэлхий нийтэд нээлттэй болсон."
+  },
+  "https://www.ft.com/content/9662c4a1-b4af-405f-b1e5-65d3471a57a7": {
+    "title": "Скотт Бессентийн \"нууц QE\" хэтэрхий хурдацтай болж байна",
+    "summary": "Энэ нь аль хэдийн санхүүжилтийн зах зээлд тодорхой хэмжээний дарамт учруулж байна"
+  },
+  "https://www.ft.com/content/d0759818-9e46-4a9e-9f31-a156aa89bf61?syn-25a6b1a6=1": {
+    "title": "Луижи Манжион ЮнайтедХэлсКеа-гийн даргад халдсан хэргээр 35 жилийн хорих ял сонссон",
+    "summary": "Брайан Томпсоныг хөнөөсөн хэрэг нь АНУ-ын эрүүл мэндийн тогтолцооны эсрэг олон нийтийн уур хилэнг дэгдээх шалтгаан болжээ."
   }
 }
