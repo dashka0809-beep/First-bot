@@ -24158,5 +24158,325 @@
   "https://www.nature.com/articles/d41586-026-04164-y": {
     "title": "Аттенборогийн 100 жил: <i>Байгалийн</i> баярын дуу",
     "summary": "Nature, Онлайн хэвлэгдсэн: 2026 оны 12-р сарын 19; doi:10.1038/d41586-026-04164-y Дэвид Аттенборогийн 100 насны ойг тэмдэглэн өнгөрүүлэхийн тулд энэхүү шинжлэх ухааны дуу нь байгаль судлаачийн нэрээр нэрлэгдсэн олон зүйлийг харуулж байна."
+  },
+  "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1": {
+    "title": "Opus 5.6 нь токенжуулагч бичиж чадахгүй байна",
+    "summary": "Сэтгэгдлүүд"
+  },
+  "https://www.kimi.ai/blog/kimi-k3-2-flash": {
+    "title": "Kimi K3.2 Флаш",
+    "summary": "Сэтгэгдлүүд"
+  },
+  "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6": {
+    "title": "Opus 5.6 ба Sonnet 5.6",
+    "summary": "Сэтгэгдлүүд"
+  },
+  "https://www.jonat.li/writing/share-your-traces": {
+    "title": "Бүртгэлээ цуцлахын оронд мөрийгөө нээлттэй болгоорой",
+    "summary": "Сэтгэгдлүүд"
+  },
+  "https://mutable.cc/blog/deepseek-is-crushing-anthropic/": {
+    "title": "DeepSeek-ийн үнэ нь Anthropic-ийг засгийн газрын зохицуулалтад нөлөөлөхөд хүргэж магадгүй юм",
+    "summary": "Сэтгэгдлүүд"
+  },
+  "https://simonwillison.net/2026/Dec/21/claude-5-6/": {
+    "title": "Claude 5.6 Sonnet болон Opus нь Anthropic танд ажиллах боломжийг олгоно.",
+    "summary": "Сэтгэгдлүүд"
+  },
+  "https://commontraces.org/": {
+    "title": "Нээлттэй эхийн LLM судалгааг хурдасгахын тулд агентын бүртгэлээ байршуулна уу",
+    "summary": "Сэтгэгдлүүд"
+  },
+  "https://github.com/apple/container": {
+    "title": "Алимны сав (2025)",
+    "summary": "Сэтгэгдлүүд"
+  },
+  "https://pi.dev/roam": {
+    "title": "Pi Roam",
+    "summary": "Сэтгэгдлүүд"
+  },
+  "https://antigravity.google/blog/antigravity-mobile/": {
+    "title": "Android болон iOS дээрх Google Antigravity",
+    "summary": "Сэтгэгдлүүд"
+  },
+  "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/": {
+    "title": "Microsoft-ын Гүйцэтгэх захирал хиймэл оюун ухааны лабораториудыг кибер аюулгүй байдлын хямрал үүсгэж, дараа нь үүнээс ашиг олсон гэж шүүмжилжээ",
+    "summary": "Өнгөрсөн ням гарагт хувийн блогтоо бичсэн нийтлэлдээ Сатья Наделла хиймэл оюун ухааны лабораториудыг зөвхөн энэ нөхцөл байдлыг бий болгосон төдийгүй өөрсдийн үүсгэсэн хямралаас ашиг хүртэж байгааг нь шүүмжилсэн байна."
+  },
+  "https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/": {
+    "title": "Syitren-ийн энэхүү ретро загвартай Bluetooth чанга яригч бол миний шинэ дуртай ширээний хэрэгсэл юм.",
+    "summary": "Syitren-ийн N200 Bluetooth чанга яригч нь таны ажлын байранд хөгжилтэй, эрт үеийн интернэт цагийн мэдрэмжийг төрүүлэх болно."
+  },
+  "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/": {
+    "title": "Илүү бага шалгалт, бага хувьцаа — сүүлийн арван жилд VC хэрхэн өөрчлөгдсөн бэ",
+    "summary": "Хөрөнгө оруулагчид 10 жилийн өмнөхөөсөө илүү хурдан хөдөлж, бага судалгаа хийж байгаа бөгөөд одоо тэд стартапуудын маш бага хувийг эзэмшихэд ч сэтгэл хангалуун байдаг. Гэхдээ одоо бол багахан хувь нь ч гэсэн асар их хөрөнгө болох боломжтой."
+  },
+  "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/": {
+    "title": "OpenAI нь кибер аюулгүй байдлын мэргэжилтнүүдэд зориулсан загваруудынхаа хязгаарлалтыг сулруулж байна",
+    "summary": "Аж ахуйн нэгжүүдийн гомдлыг шийдвэрлэхийн тулд OpenAI нь хамгаалагчдад системээ илүү хурдан засварлахад туслах зорилготой шинэ кибер аюулгүй байдлын загварыг гаргасан."
+  },
+  "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/": {
+    "title": "Slate Auto компани хямд өртөгтэй аналог цахилгаан пикап ачааны машины үйлдвэрлэлээ эхлүүллээ",
+    "summary": "Slate Auto нь орчин үеийн автомашинуудад түгээмэл байдаг технологийн гоёмсог чимэглэл, нэмэлт тоноглолуудгүй, энгийн будаггүй саарал өнгийн цахилгаан ачааны машинаар олон автомашин үйлдвэрлэгчдийн анхаарлыг татаж байна."
+  },
+  "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/": {
+    "title": "Google нь хиймэл оюун ухааны хайлт болон траффик буурсан тухай блог нийтлэлийг устгасныг \"редакцын алдаа\" гэж буруутгаж байна",
+    "summary": "Тус компани устгагдсан Google Cloud-ийн нийтлэлийг хэт өргөн хүрээтэй бөгөөд Хайлтын багийн албан ёсны зааврыг тусгаагүй гэж мэдэгджээ."
+  },
+  "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/": {
+    "title": "Anthropic компани сайжруулсан 3D чадвартай шинэ Sonnet болон Opus загваруудыг гаргалаа",
+    "summary": "Үнэ нь хоёр загварын хувьд ижил хэвээр байна."
+  },
+  "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/": {
+    "title": "Хиймэл оюун ухааны өөр нэг ажилтан хязгаарлалтын асуудлаас болж Google-ийг орхиж байна",
+    "summary": "Google DeepMind-ийн тайлбарлах чадварын судалгаач Нил Нанда хиймэл оюун ухааны хурдацтай хөгжлийн талаарх болгоомжлолоос болж ажлаасаа гарч, одоогийн аюулгүй байдлын механизм нь хуучирч магадгүй тул засгийн газраас хил заагийн хиймэл оюун ухааны хөгжлийг удаашруулах арга хэмжээ авахыг уриалсан байна."
+  },
+  "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/": {
+    "title": "OpenAI нь GPT-Ada буют хүчирхэг, одоохондоо гаргаагүй хиймэл оюун ухааны загварт хамтрагч хайж байна",
+    "summary": "OpenAI нь хүчирхэг, олон нийтэд танилцуулагдаагүй GPT-Ada загварыг туршиж үзэхийг хамтран ажиллагсдаас хүсч байна."
+  },
+  "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/": {
+    "title": "Proton нь хувийн нууцлалд чиглэсэн орчуулгын үйлчилгээгээр Google Translate-тэй өрсөлдөнө",
+    "summary": "Хиймэл оюун ухаанаар ажилладаг үйлчилгээ нь хэрэглэгчдийн контентыг хадгалахгүйгээр эсвэл хиймэл оюун ухааны загваруудыг сургахад ашиглахгүйгээр текст, зураг, баримт бичгийг 75 хэлээр орчуулдаг."
+  },
+  "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia": {
+    "title": "Nvidia-гийн дуулиан Конгрессийг чипний экспортыг хязгаарлахад хүргэж байна",
+    "summary": "Nvidia компанид гарсан асар том аюулгүй байдлын дуулианы улмаас Конгресс чипний экспортыг хянах гурван хуулийн төслийг Ерөнхийлөгч Дональд Трампын ширээн дээр тавьсан нь жилийн сүүлчийн долоо хоногт хууль тогтоогчдыг нэгтгэсэн юм. Төлөөлөгчдийн танхим даваа гарагт 331-0-ийн саналаар AI OVERWATCH хууль, M...-ийг багтаасан багцыг илгээхээр санал өгсөн."
+  },
+  "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed": {
+    "title": "Конгресс хууль бус тандалтыг зөвшөөрч байна — гэхдээ өөрчлөлт ойртсоныг тангараглаж байна",
+    "summary": "Урт удаан, сунжирсан тулалдаан, оройн цагаар болсон санал хураалтын дараа Конгресс эцэст нь Гадаадын тагнуулын хяналтын тухай хуулийн 702-р зүйлийг дахин хүчин төгөлдөр болгож чадлаа. Энэ нь холбооны засгийн газарт гадаадын иргэдийн харилцаа холбоог шүүхийн зөвшөөрөлгүйгээр тагнах боломжийг олгодог маргаантай эрх мэдэл юм."
+  },
+  "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1": {
+    "title": "Linux 7.4 нь AMD график картуудын HDMI 2.1 дэмжлэгтэйгээр гарлаа",
+    "summary": "Энэ долоо хоногийн Linux 7.4 цөмний шинэчлэлтээр зарим AMD GPU-ууд HDMI 2.1-ээр илүү өндөр нягтрал, шинэчлэлтийн давтамжийг санал болгох боломжтой болно. Phoronix-ийн мэдээлснээр, AMD-ийн нээлттэй эхийн GPU драйвер нь VRR болон Автомат бага хоцрогдол горим (ALLM)-той болсон тул HDMI 2.1 Fixed Rate Link-ийн дэмжлэг..."
+  },
+  "https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended": {
+    "title": "НАСА-гийн Марс Одиссей тойрог замын сансрын хөлгийн эцсийн зургуудад Кьюриоситигийн судласан хонхор орно",
+    "summary": "Улаан гарагийг 25 жил тойрч, түүний гадаргуу болон агаар мандлын 1.5 сая гаруй зургийг авсны дараа НАСА 12-р сарын 7-нд дууссан нислэгийнхээ дараа Одиссей сансрын хөлгөөс хүлээн авсан сүүлчийн зургуудыг хуваалцлаа. Хар цагаан зургуудад ... зэрэг газар тэмдгүүд харагдаж байна."
+  },
+  "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions": {
+    "title": "Антропик компани хиймэл оюун ухааны судалгаанд маргаантай хязгаарлалт тогтоосон шинэ загваруудыг танилцууллаа",
+    "summary": "Даваа гарагт Anthropic хоёр шинэ загвар болох Claude Opus 5.6 болон Claude Sonnet 5.6-г танилцуулж, тэдгээрийг \"өдөр тутмын програмчлал болон мэргэжлийн ажилд зориулсан илүү ухаалаг загварууд\" гэж тодорхойлсон. Гэхдээ загваруудын хувилбаруудын талаарх хамгийн том мэдээг магадгүй хэдхэн хоногийн өмнө зарласан байх: Антропик өөрийн м...-ийг хааж байна."
+  },
+  "https://www.theverge.com/gadgets/1060237/amazon-kindle-paperwhite-13th-gen-holiday-2026-deal-sale": {
+    "title": "Kindle Paperwhite нь Зул сарын баярын өмнө бүх цаг үеийн хамгийн хямд үнээр худалдаалагдаж байна.",
+    "summary": "Зул сар хүртэл ердөө хэдхэн хоног үлдсэн тул 12-р сарын 25-ны Баасан гараг гэхэд хүрэлцэн ирэх хямдралтай бэлэг олдох нь улам хэцүү болж байна. Азаар, бидний дуртай зарим төхөөрөмжүүд, түүний дотор Amazon-ийн хамгийн сүүлийн үеийн Kindle Paperwhite нь одоо ч хямдралтай байна. Яг одоо энэ гайхалтай цахим уншигч нь бүх зүйлтэйгээ таарч байна..."
+  },
+  "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix": {
+    "title": "Coinbase-ийн үйлчлүүлэгчдийн баталгаажуулах мэдээлэл нь мэдээллийн зөрчилд өртсөн байна",
+    "summary": "Хакерууд нэр, төрсөн өдөр, засгийн газрын үнэмлэхийн дугаар зэрэг гуравдагч этгээдийн үнэмлэх баталгаажуулагч үйлчилгээ үзүүлэгчийн хадгалсан Coinbase үйлчлүүлэгчдийн хувийн мэдээлэлд нэвтэрсэн бөгөөд тус компани илчлэгдсэн мэдээллийг үйлчлүүлэгчдийн нэрээр хуурамчаар ашиглах эсвэл илүү итгэмтгий фишинг мессеж илгээхэд ашиглаж болзошгүй гэж анхааруулж байна."
+  },
+  "https://www.theverge.com/tech/1060167/microsoft-xbox-elite-3-controller-gamepad-leak-customizable-faceplate": {
+    "title": "Xbox Elite 3 тоглоомын удирдлагын талаарх илүү олон мэдээлэл нь тохируулж болох нүүрний хавтанг илчилж байна",
+    "summary": "Microsoft-ын удахгүй гарах Xbox Elite 3 контроллерын шинэ мэдээллүүдээс тоглоомын самбарыг тохируулах хялбар аргыг олж мэдэв. \"Microsoft-ын төлөвлөгөөг хуваалцах эрхгүй баталгаажсан эх сурвалжууд\"-аас Windows Central-д хуваалцсан Elite 3-ын гурван зураг нь удирдлагыг олон төрлийн нүүрэн самбартайгаар харуулж байна. Зураг..."
+  },
+  "https://www.theverge.com/gadgets/1060151/airpods-max-2-apple-pixel-watch-pc-amd-cpu-ram-deal-sale": {
+    "title": "AirPods Max 2-ын үнэ одоо ч хамгийн хямд хэвээр байна",
+    "summary": "Та бусдад зориулж худалдан авалт хийхэд үлдсэн зүйлсээ цуглуулж байгаа эсвэл хугацаа нь дуусахаас өмнө өөртөө зориулж хямдралтай үнээр худалдан авахыг хүсч байгаа эсэхээс үл хамааран баярын худалдан авалтаа дуусгах цаг болжээ. Apple-ийн экосистемд гүнзгий оролцдог хүмүүсийн хувьд AirPods Max 2 нь хөгжим сонирхогчдод зориулсан гайхалтай бэлэг юм..."
+  },
+  "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic": {
+    "title": "Нилай Пател Билл Гейтс, Элон Маск, хиймэл оюун ухааны талаар таны асуултанд хариулна",
+    "summary": "Энэ ярилцлагыг урт, тодорхой байдлаар бага зэрэг засварласан болно. Грег Отт: Сайн уу, том санаа, бусад асуудлын талаар Нилай Пателийн хөтөлдөг Decoder нэвтрүүлэгт тавтай морил. Би бол хөтөлбөрийн хяналтын продюсер Грег Отт бөгөөд мэдээж манай зоригтой ахлах продюсер Ник Статттай хамт байна..."
+  },
+  "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WUl9Gc3RDdDlSWllGc0RwM3RVMFFNS3Frakg0T2lONGROTGRYZi1ZaVlEYnlfTlpuQlBoeUJ3NW8za2VwTzZ3NFRZQVVWNDZFUDJvR3hSU2RxOWNDUGEtUjZKaGFMY1U?oc=5": {
+    "title": "Claude Opus 5.6 болон Claude Sonnet 5.6-г танилцуулж байна - Anthropic",
+    "summary": "Claude Opus 5.6 болон Claude Sonnet 5.6-г танилцуулж байна  AnthropicAnthropic болон OpenAI аюулгүй байдлын талаарх маргаан улам ширүүсэж буй үед шинэ загваруудыг танилцуулж байна  CNBCAnthropic нь хиймэл оюун ухааны агентын буруу ашиглалтыг хязгаарлахын тулд Claude Үндсэн хуулийг шинэчилж байна  Reuters"
+  },
+  "https://news.google.com/rss/articles/CBMiogFBVV95cUxONDE0ZGVwRWRrTHFhMHhNb1Z1cmV3bFZYOUFlSzB5MFlmYnBIaVo4eDFWRGlvMF9GU3lhN3lPXzZqWS11eWp6SVU3dlB0Q09aMUhQNmc5TmtEMEg4SkNLZkFubXloTlJYSTFWakN6MmMzaFZMM1JXUmZTam1TQ3VTQkxYd2xzM3RjNTZrWExNWjZEYU92akZXTF9hM3VhM2g5MGc?oc=5": {
+    "title": "Хиймэл оюун ухаан нь ажил, сургууль дээрх сэтгэлгээг \"муутгаж\" болзошгүй гэж Anthropic анхааруулж байна - Politico",
+    "summary": "Хиймэл оюун ухаан нь ажил, сургууль дээрх сэтгэлгээг \"сулруулж\" болзошгүй гэж Anthropic компани анхааруулж байна  Politico"
+  },
+  "https://news.google.com/rss/articles/CBMixAFBVV95cUxQR2FnY2RsZU41VTAxYXBTSWFWdndVOEZOakZWSkZCVkJIazhKcFMwTHBVbkdfMWdiVDhZQk5pZlh6QVlyc0FaenNfUmExd3R4QThRS3lKc0VwaDB6MG9MZXBXU05qR2Uwb0xWcV83dVA3czl1eDJLZU9rSEFHQTBwUG53Z3o5OFdUVmpLNU81SGNhNlN6TVRQUEI4V210cmJSaHByRzhBMXhvcWxIeGllQldQeUdpQ3poYWVMNXVaSWVlTWJG?oc=5": {
+    "title": "Клод саяхан акулуудын талаарх удаан хугацааны нууцыг шийдсэн байж магадгүй бөгөөд үүнийг санамсаргүйгээр хийсэн - Том-ын гарын авлага",
+    "summary": "Клод саяхан акулуудын талаарх удаан хугацааны нууцыг шийдэж магадгүй юм — тэрээр үүнийг санамсаргүйгээр хийсэн  Томын гарын авлага"
+  },
+  "https://news.google.com/rss/articles/CBMid0FVX3lxTE9yNmtVR24zQXN0V2FicXpfajJja0hKY0hUbTFCbFJMZUk5MmpFX1JYSjRuUGdOQlJUQ2VfMXFHYUo3dV9PbFo0Q3pGUUp4SWxUSEcxb0FKUk5WckM5R1Zma2E0bEhMOEpnZW1rX2d6d0RRb0tVUmk0?oc=5": {
+    "title": "Буддын шашны лам Антропикт хиймэл оюун ухааны талаар юу заахыг хүсэж байна - Сан Франциско Стандарт",
+    "summary": "Буддын шашны лам Антропикт хиймэл оюун ухааны талаар юу заахыг хүсэж байна  Сан Франциско Стандарт"
+  },
+  "https://news.google.com/rss/articles/CBMiyAJBVV95cUxPN0thOU1qYUlVSG56U0hjSjlxWGZiWVBSOUJCd2JkQ2IzdGJOZGIyMUR3RWtJbzRINnBBeGdlYzBNbGJoUFVXYVptYTJzSW5XSVNmOFhmTzEzNjlJWG1EczlYUGJndXVtUTVoc2l0ZUpEQVQ5aEtKVHdnU1BYU1kwaGFBVHBja3JQWWNza1psUGxKVFdVdkdKMjZ5LWlJZzd2bmFkLVBLQmlyclVZdDF4ZXptRlc5UTk3a3ZjRzZoekpQY1kxNXMxOVhDUzUyRkR0dV9xeHZxUndaX3lFTDI1ZjZvRGlLMmJSUGNSR3NRb0lSSWlaWVdOdndiUHJKaWJVMzZhTHJoUXpGWFAwTG5RWWlzSktOS1h3blV3NDBiZFJFYThmVlZmY1R0MFF2NWk3MVZtcUdkaVJLUWo2VllWZU5kVjZIOFE30gHOAkFVX3lxTE9KWXdHVHNTWWF3clZ5UVlOQ0pCdzNFRDBWRjBabmlGSWx3MUEzZjhlUWJDWFZsNDUtSlB3cm44cC0zNG93U3pyclFGNEJ0dkZISHhidnhnb3I0QVd3QkE2SF90dFFGdVd1eDFpOEZ6OUNpMVMwRGZnbkpzMWpMQlBBNy1UeHI0RlJwYVlCVjRYQmlLSjVaM1ozbndkdUpfS2lZbEN1YlpRVnBHMVZlSUthYV9ub25OQk0ycm1DM1FvRkxuQ1lLeEdSdHhWMWlKUGEyRUVCQ3k1MEdmaHBXYjd1MDItSzYwZS1YNEVDRmh4SVZGdHpiUWhuejFRWXJNeTNsbThVZmJKd090ZmFnaHRCNmtSUWZEZkdPY1BNRWc2eWY2T2hYMjlweVZSUHhIWEQ2UHc0dVg0ODk5MXlqaHR1Tm8tUVI0a0ZWSTFDMnc?oc=5": {
+    "title": "Програм хангамжийн инженерчлэл \"үхсэн\" гэж мэдэгдсэн Anthropic-ийн хамтран үүсгэн байгуулагч Борис Черни Клаудад итгэдэггүй гэжээ - The Times of India",
+    "summary": "Програм хангамжийн инженерчлэл \"үхсэн\" гэж мэдэгдсэн Anthropic-ийн хамтран үүсгэн байгуулагч Борис Черни нь Клаудад итгэдэггүй гэжээ  The Times of India"
+  },
+  "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPaXF2TTNlM2JJZ08xcnZQYjdZd1htQWZkUTlyVDhnT0lrX0E2TFo1dmxBTHNNM1dfemlzb0VvLWtqcDBoQTFqNXRMbUtHOUZ2RXZEaG9OZkZoaFFneFoyRUZCSHF2Y3NaUUdtZmFBX0J0N3diRG1QaWJSSXVmemo1VTZCQ09RMmhrWDZBemhtOW9FNXFreV9zRlZVclROeThaQlcwd2dia01aakd4blNYaDVpbzA5Sy1rcGtnN1RCRkE5Nl9SLUlJbk1hbEpEQVpRR04taVpEWFphVGR4QXQwVm5EMjhubnVUT2xoMVltb2p5VFF0Q3FN0gH8AUFVX3lxTE1BSV9oSy1hY0dIQktZU0wzUTFOdm9PVjczTWw3eUhnSVlxLUkyNkhBUWt4Rms1LUpkeElaS1ZmVTFxWVNQU0kxdEE2YzhvWkhHWGMzSUxReERjclRNbXFXdm94V0lyZmFhMVlvVXhZZzd5Tmk1Ujd4ZXNIQVgzQjJPU1NUWFN6d0ZYQkJQNEowa3ZUMS13em1hMHV4UF9lS3I1MzRsT0lSaFU1RHFNV1VqdlA2M0QyckNpemlWdkNUZzdMV05SZDhVX25RaUQ0eUpJbGxmb1JNTFdyVnpiSnFQbmVCU1dOODliN0NxM1RheF9IVUhVNkJXeU1heg?oc=5": {
+    "title": "Харвардын судлаач Антропикийн Клод таамаглалууд нь 100 сая долларын биологийн судалгааны хүрээнд ноцтой алдаануудыг илрүүлсний дараа \"Бүгдийн цагийг үрэн таран хийж байна\" гэж мэдэгдэв - Wccftech",
+    "summary": "Харвардын судлаач $100 сая долларын биологийн судалгаанд ноцтой алдаа илрүүлсний дараа Антропикийн Клод таамаглалууд нь \"бүгдийн цагийг үрэн таран хийж байна\" гэж мэдэгдэв  Wccftech"
+  },
+  "https://news.google.com/rss/articles/CBMiakFVX3lxTE80UFQ1LU00Y25BbzJ4THhlMjJIRTlkVDh1ck1JOGMwakF4V01hUkNmakJLOVh4QU9zZ21TM2hXTmhrNUtTdDFnRVRFaEhZdkxrMndXUEpuYUhJQ3p2MDFUMUMxd2dXcUxqb3c?oc=5": {
+    "title": "Клодын 270 таамаглал шинжлэх ухааны ертөнцийг донсолгож байна: \"Олон жилийн судалгаа хэрэггүй боллоо\" - Ynetnews",
+    "summary": "Клодын 270 таамаглал шинжлэх ухааны ертөнцийг догдлуулж байна: \"Олон жилийн судалгаа хэрэггүй боллоо\"  Ynetnews"
+  },
+  "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOOWhXT3RCNGt2TTZZRmc1alhSZlBqXzk2WkZQUHNEU2FXT1d1d2pKQmt5aUpPeTlvMXlPazBULXg4aktLWF83N3RBSVA3b0FZUGtLNFFaY0xUNUdJTXV6NktuM21iVHNqYWx0V1k3SHFVRGxsUy1yYWExOEx0c2JNVEJ2OXhpdGJDbnpDSUVtVThhVVZVT2xSZWwtNlA2SzEybVkteWFTRC1KeUlBcnAtMkdYSF9kaGZScGE4bHZjZjJqZmRoNXh2RElzYjdvSHo3RVQwQl9CZktnNzlmMkdNTU5odzlvZ0JaSDFnT3ZSRXg3Zzg?oc=5": {
+    "title": "Anthropic нь хиймэл оюун ухаан оюутнууд болон ажилчдын сэтгэлгээг \"сулруулж\" болзошгүй гэдгийг хүлээн зөвшөөрч, хиймэл оюун ухааны алдааг анзаарахгүй өнгөрөх эрсдэлийг нэмэгдүүлж байна - TechRadar",
+    "summary": "Anthropic нь хиймэл оюун ухаан оюутнууд болон ажилчдын сэтгэлгээг \"сунжруулж\" болзошгүй гэдгийг хүлээн зөвшөөрч байна — хиймэл оюун ухааны алдааг анзаарахгүй өнгөрөх эрсдэлийг нэмэгдүүлж байна  TechRadar"
+  },
+  "https://www.bloomberg.com/news/audio/2026-12-22/congress-passes-chip-bill-commerce-readies-china-cloud-curbs": {
+    "title": "Конгресс чипний хуулийг баталж, Худалдааны яам Хятадын үүлэн үйлчилгээнд хязгаарлалт тогтооход бэлтгэж байна",
+    "summary": "Эх сурвалж: Bloomberg, 0:00"
+  },
+  "https://www.bloomberg.com/news/audio/2026-12-22/congress-clears-ai-chip-curbs-spacex-aims-for-double-catch": {
+    "title": "Конгресс хиймэл оюун ухааны чипний хязгаарлалтыг цуцалж, SpaceX хоёр дахин барих зорилго тавилаа",
+    "summary": "Эх сурвалж: Bloomberg, 0:00"
+  },
+  "https://www.bloomberg.com/news/audio/2026-12-22/ai-chip-bill-clears-congress-spacex-catches-booster-more": {
+    "title": "Хиймэл оюун ухааны чипний хууль Конгрессоор батлагдав, SpaceX хөөрөгчийг барьж авлаа, бусад мэдээ",
+    "summary": "Эх сурвалж: Bloomberg, 0:00"
+  },
+  "https://www.bloomberg.com/news/audio/2026-12-22/congress-passes-ai-chip-curbs-spacex-lands-starship-booster": {
+    "title": "Конгресс хиймэл оюун ухааны чипний хязгаарлалтыг баталж, SpaceX Starship Booster-ийг буулгалаа",
+    "summary": "Эх сурвалж: Bloomberg, 0:00"
+  },
+  "https://www.bloomberg.com/news/audio/2026-12-21/bloomberg-businessweek-daily-designing-wine-podcast": {
+    "title": "Bloomberg Businessweek Daily: Дарсны загвар зохион бүтээх (Подкаст)",
+    "summary": "Эх сурвалж: Bloomberg, 0:00"
+  },
+  "https://www.bloomberg.com/news/audio/2026-12-21/bloomberg-businessweek-daily-anthropic-slips-podcast": {
+    "title": "Bloomberg Businessweek Daily: Антропопик алдаанууд (Подкаст)",
+    "summary": "Эх сурвалж: Bloomberg, 0:00"
+  },
+  "https://www.bloomberg.com/news/newsletters/2026-12-21/lame-duck-congress-passes-ai-trifecta-evening-briefing-americas": {
+    "title": "Хүчин мөхөж буй Конгресс хиймэл оюун ухааны гурвалсан хуулийг баталлаа: Америкийн оройн мэдээ",
+    "summary": "Хоцрогдсон зүйлээ гүйцээрэй."
+  },
+  "https://www.bloomberg.com/news/audio/2026-12-21/ai-chip-curbs-passed-by-congress-spacex-launches-starship-more": {
+    "title": "Конгрессоор батлагдсан хиймэл оюун ухааны чипний хязгаарлалт, SpaceX-ийн Starship хөөргөлт, бусад мэдээ",
+    "summary": "Эх сурвалж: Bloomberg, 0:00"
+  },
+  "https://www.bloomberg.com/news/features/2026-12-21/china-s-human-drug-trials-become-the-world-s-innovation-engine": {
+    "title": "Хятадын хүний эмнэлзүйн туршилтууд дэлхийн анагаах ухааны хөгжлийг тэргүүлж байна",
+    "summary": "Хятадад хүний эмийн туршилтууд эрчимтэй өсч байгаа нь гэр бүлүүдэд найдвар төрүүлж, тэднийг бүрэн ойлгохгүй байж болох эрсдэлд оруулж байна."
+  },
+  "https://www.bloomberg.com/news/audio/2026-12-21/house-passes-chip-export-control-spacex-lands-starship-booster": {
+    "title": "Төлөөлөгчдийн танхим чип экспортын хяналтыг баталж, SpaceX Starship Booster-ийг газардууллаа",
+    "summary": "Эх сурвалж: Bloomberg, 0:00"
+  },
+  "https://www.entrepreneur.com/building-a-business/ai-is-taking-over-the-work-that-trains-future-leaders-heres-how-to-fill-the-gap": {
+    "title": "Хиймэл оюун ухаан ирээдүйн удирдагчдыг бэлтгэх ажлыг гартаа авч байна. Энд цоорхойг нөхөх арга байна.",
+    "summary": "Хэрэв хиймэл оюун ухаан нь нэгэн цагт шүүмжлэлтэй хандлагыг бий болгож байсан ажлуудыг гүйцэтгэдэг бол удирдагчид эхлэн суралцагч ажилтнуудыг хөгжүүлэх шинэ төлөвлөгөө хэрэгтэй болно."
+  },
+  "https://www.entrepreneur.com/building-a-business/our-christmas-experience-had-a-million-person-waitlist-this-season-heres-how-we-turned-demand-into-growth": {
+    "title": "Манай Зул сарын баярын туршлага энэ улиралд нэг сая хүний хүлээлгийн жагсаалттай байсан. Бид эрэлтийг хэрхэн өсөлт болгосныг эндээс харж болно.",
+    "summary": "Эрэлт таны хүчин чадлаас хэтэрсэн үед хариулт нь үргэлж илүү том байр байдаггүй."
+  },
+  "https://www.entrepreneur.com/business-news/what-more-grads-are-doing-instead-of-waiting-for-a-job-offer": {
+    "title": "Ажлын санал хүлээхийн оронд илүү олон төгсөгчид юу хийж байна вэ?",
+    "summary": "Илүү олон шинэ төгсөгчид бизнес эрхэлж эхэлж байгаа бөгөөд зургаан сарын хугацаанд санаагаа туршиж үзэх нь ажил хайхаас татгалзах гэсэн үг биш юм."
+  },
+  "https://www.entrepreneur.com/building-a-business/how-meta-can-help-b2b-companies-reach-more-buyers-at-a-lower-cost": {
+    "title": "Meta нь B2B компаниудад бага зардлаар илүү олон худалдан авагчид хүрэхэд хэрхэн тусалж чадах вэ",
+    "summary": "Meta нь төлбөртэй нийгмийн B2B стратегид LinkedIn-ийн хүчирхэг өрсөлдөгч болсон талаар мэдэж аваарай."
+  },
+  "https://www.entrepreneur.com/building-a-business/dont-just-tell-customers-what-your-business-does-show-them-what-it-changes": {
+    "title": "Зөвхөн танай бизнес юу хийдгийг үйлчлүүлэгчдэд хэлэхээс гадна Энэ нь юуг өөрчилдгийг тэдэнд харуул.",
+    "summary": "Олон бизнес эрхлэгчид юу зардагаа тайлбарладаг боловч юу чухал болохыг тайлбарладаггүй. Энэхүү дөрвөн үе шаттай хүрээ нь үйлчлүүлэгчдийн анхаарлыг итгэл, чанартай эрэлт, борлуулалт болгон хувиргадаг."
+  },
+  "https://www.entrepreneur.com/business-news/tech/your-crm-has-clean-accurate-data-but-it-still-leaves-your-ai-agents-half-blind-heres-why": {
+    "title": "Таны CRM-д цэвэр, үнэн зөв өгөгдөл байдаг ч таны хиймэл оюун ухааны агентууд хагас сохор хэвээр байна. Үүний шалтгаан нь энд байна.",
+    "summary": "Гайхалтай CRM нь зүгээр л сайжруулсан архив юм. Хиймэл оюун ухааны агентууд таны зах зээлийг мэддэг мэт ажиллахаас өмнө брэнд шинэчлэлт, ажлын шилжилт, өмнөх яриаг холбосон контекст график хэрэгтэй."
+  },
+  "https://www.entrepreneur.com/growing-a-business/how-to-turn-holiday-sales-into-year-round-growth/499772": {
+    "title": "Баярын өдрүүдийн дараа ч биет дэлгүүрийнхээ борлуулалтыг хэрхэн нэмэгдүүлэх вэ",
+    "summary": "Баярын улирал зөвхөн борлуулалтын тухай биш юм. Энэ бол өгөгдлийн тухай."
+  },
+  "https://www.entrepreneur.com/starting-a-business/the-highest-paying-winter-side-hustles-plus-expert/484592": {
+    "title": "Энэ бол өвлийн хамгийн өндөр орлоготой нэмэлт ажил — Мөн таны орлогыг нэмэгдүүлэх боломжтой бусад 7 ажил",
+    "summary": "Улирлын чанартай нэмэлт ажил таны хэтэвчийг хэмнэхэд тус болох уу?"
+  },
+  "https://www.entrepreneur.com/business-news/most-leaders-say-their-ai-investments-fall-short-heres-how-to-fix-yours": {
+    "title": "Ихэнх удирдагчид хиймэл оюун ухаанд хийсэн хөрөнгө оруулалт нь хангалтгүй байгаа гэж хэлдэг. Таныг хэрхэн засахыг эндээс үзнэ үү",
+    "summary": "Бизнесүүд хиймэл оюун ухааны бодит нөлөөлөл, зардал, хөрөнгө оруулалтын өгөөжийг хэмжих тодорхой хэмжүүрүүд хэрэгтэй бөгөөд үнэ цэнээ нотлох боломжгүй санаачилгуудыг үргэлжлүүлэх ёсгүй."
+  },
+  "https://www.entrepreneur.com/business-news/she-runs-marketing-for-a-12-5-billion-ai-startup-after-hours-shes-quietly-taking-airbnb-bookings-as-a-private-chef": {
+    "title": "Тэрээр 12.5 тэрбум долларын үнэтэй хиймэл оюун ухааны стартапын маркетингийг удирддаг. Харин ажлын цагийн дараа тэрээр хувийн тогоочийн хувьд Airbnb-ээр захиалга авдаг.",
+    "summary": "Клэр Берд мэргэжлийн гал тогоонд олон жил ажилласан нь компанийн удирдах зөвлөлтэй харьцах ажлыг хялбар болгосон гэж хэлдэг."
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-22/china-s-rare-earth-magnet-exports-to-us-highest-since-early-2025": {
+    "title": "Хятадын ховор шороон соронзон экспорт АНУ руу 2025 оны эхнээс хойш хамгийн өндөр байна",
+    "summary": "Хоёр улс худалдааны түр зогсолтоо хадгалахыг эрмэлзэж байсан тул Хятадын АНУ руу гаргах ховор элементийн соронзонгийн экспорт энэ сарын 20-ын бүлгийн дээд хэмжээний уулзалтаас өмнөх бараг хоёр жилийн хугацаанд хамгийн өндөр түвшинд хүрсэн байна."
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-21/tock-market-today-dow-s-p-live-updates": {
+    "title": "Хөрөнгө оруулагчид эргэлт хийж байгаа тул Азийн чип үйлдвэрлэгчдийн хувьцаа унаж байна: Зах зээлийн тойм",
+    "summary": "Хөрөнгө оруулагчид хагас дамжуулагчаас бусад салбар руу шилжсэнтэй холбоотойгоор Азийн чип үйлдвэрлэгчдийн хувьцааны ханш буурсан нь Уолл Стрийт дээр томоохон технологийн компаниуд гол ашиг хүртэгчид болсон өөрчлөлтийг давтсан юм. Долларын ханш өсчээ."
+  },
+  "https://www.bloomberg.com/news/newsletters/2026-12-22/india-banking-cash-crunch-deepens-as-government-spending-slows": {
+    "title": "Засгийн газрын зарлага удааширсантай холбоотойгоор Энэтхэгийн банкны бэлэн мөнгөний хомсдол улам гүнзгийрч байна",
+    "summary": "Энэтхэгийн Төв банк одоогоор богино хугацааны үйл ажиллагаагаар мөнгө оруулж, нэг өдрийн зээлийн зардлыг хянаж байна."
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-22/india-finds-trade-allies-in-west-to-counter-china-s-dominance": {
+    "title": "Энэтхэг Хятадын давамгайллыг эсэргүүцэхээр Барууны орнуудаас худалдааны холбоотнуудаа олж байна",
+    "summary": "Хятадын эдийн засгийн давамгайллын өсөлт, тарифын дайн дэлхийн тогтолцоог өөрчилж байгаа тул Энэтхэг улс худалдаа, стратегийн ашиг сонирхлоо Барууны орнуудтай улам бүр нийцүүлж байна."
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-21/latest-oil-market-news-and-analysis-for-dec-22": {
+    "title": "12-р сарын 22-ны газрын тосны зах зээлийн хамгийн сүүлийн үеийн мэдээ, шинжилгээ",
+    "summary": "Ойрхи Дорнодод хөлөг онгоцнуудад халдлага үйлдэж, Израилийн шинэ удирдагч, Ерөнхийлөгч Дональд Трамп нарын уулзалт болсонтой холбогтойгоор газрын тосны үнэ өсөлтөө хадгалсан байна."
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-22/akasa-air-eyes-new-jet-order-within-two-years-india-ipo-by-2030": {
+    "title": "Акаса Эйр хоёр жилийн дотор шинэ онгоц захиалах, 2030 он гэхэд Энэтхэгт IPO гаргахыг зорьж байна",
+    "summary": "Акаса Эйр нь ойрын хоёр жилийн дотор илүү олон онгоц захиалахыг төлөвлөж байгаа бөгөөд Энэтхэгийн хамгийн залуу нисэх онгоцны компани болохын хувьд дотоодын тэнгэрт ИндиГо болон Эйр Индиа Лтд-ийн давамгай байдалд сорилт үүсгэхийг эрмэлзэж байгаа тул 2030 он гэхэд анхны олон нийтийн хувьцаагаа гаргахаар зорьж байна."
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-21/gold-holds-loss-as-rally-in-crude-oil-revives-inflation-risks": {
+    "title": "Түүхий нефтийн үнэ өсөлт инфляцийн эрсдэлийг сэргээснээр алтны үнэ буурсан хэвээр байна",
+    "summary": "Эрчим хүчний үнэ сүүлийн үед өссөн нь инфляцийн талаарх болгоомжлолыг нэмэгдүүлж, АНУ-ын Сангийн газрын үнэт цаасны өгөөжийг өсгөж, Холбооны Нөөцийн Сангийн хүүг цаашид нэмэгдүүлэх хүлээлтийг бий болгосноор алтны үнэ буурсан хэвээр байна."
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-21/korea-turns-to-ceo-behind-1-800-rally-to-fix-its-stock-market": {
+    "title": "Солонгос улс хөрөнгийн зах зээлээ засахын тулд 1,800%-ийн өсөлтийн ард байгаа гүйцэтгэх захирлыг хандлаа",
+    "summary": "Өмнөд Солонгосын \"Meritz Financial Group Inc.\" компанийн гүйцэтгэх захирал нэгэн уриаг тийм ч олон удаа давтан хэлдэг учраас түүнийг компанийн вэб хуудас дээр бичсэн байдаг: бага хувьцаа эзэмшигчийн хувьцаа их хувьцаа эзэмшигчийнхтэй адил үнэ цэнэтэй."
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-21/chinese-built-railway-offers-hope-to-malaysia-s-poor-east-coast": {
+    "title": "Хятадын барьсан төмөр зам Малайзын зүүн эрэгийн ядуу иргэдэд найдвар төрүүлж байна",
+    "summary": "Ахмад Назри Че Омарын хувьд энэ сард Малайзын ядуу зүгийн зүүн хойд хэсгийг хөгжингүй баруун эрэгтэй холбосон төмөр замын нээлт хэзээ ч хурдан болохгүй байсан."
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-21/lng-glut-fears-resurface-with-300-billion-investment-splurge": {
+    "title": "LNG-ийн хэт их нийлүүлэлтийн айдас 300 тэрбум долларын хөрөнгө оруулалтын өсөлттэй хамт дахин гарч ирлээ",
+    "summary": "Ойрхи Дорнодын дайн дэлхийн шингэрүүлсэн байгалийн хийн зах зээлийг шахаж байгаа ч энэ салбар хомсдлыг хэт их хэмжээнд хүргэх аюултай 300 тэрбум долларын шинэ нийлүүлэлтийн давалгаанд бэлтгэж байна."
+  },
+  "https://www.ft.com/content/e517cb5f-6522-4c66-af47-6707fc99d8ae?syn-25a6b1a6=1": {
+    "title": "АНУ-ын хууль тогтоогчид Хятад руу хиймэл оюун ухааны чип экспортлохыг хатуу хянахыг дэмжлээ",
+    "summary": "Хууль тогтоомжид хоёр намын дэмжлэг үзүүлэх нь Трампын засаг захиргааны Nvidia-гийн дуулианыг шийдвэрлэх арга хэмжээнд шүүмжлэл үзүүлж байна."
+  },
+  "https://www.ft.com/content/81145e9f-60c9-48e9-9015-5d350969cbbc?syn-25a6b1a6=1": {
+    "title": "Абрамович Кремльд хориг аргалах сүлжээ байгуулахад тусалсан гэж дотоод эх сурвалжууд хэлж байна",
+    "summary": "Олигарх ба Челси ФК-ийн хуучин эзэн нь Оросын гадаад төлбөрийн гол суваг болох мөнгө угаах аж ахуйн нэгж А7-ийн өсөлтөд чухал үүрэг гүйцэтгэсэн."
+  },
+  "https://www.ft.com/content/ddced099-f39e-4e15-be13-6ec3b378d46b?syn-25a6b1a6=1": {
+    "title": "Нэг үгээр хэлбэл: Бохир шавьж",
+    "summary": "Хуурамч сэтгэгдэл Энэтхэгт эсэргүүцлийн хөдөлгөөн өрнүүлжээ"
+  },
+  "https://www.ft.com/content/b3e7cf9f-5f08-4ffd-a7ca-5466e2774abb?syn-25a6b1a6=1": {
+    "title": "Трампын ерөнхийлөгчийн засаглал нуран унаж магадгүй",
+    "summary": "Түүний Бүгд найрамдах намыг удирдаж буй эрх мэдэл нь алга болж байна"
+  },
+  "https://www.ft.com/content/2af2ea79-00f5-4151-aab3-a82b988c46fd": {
+    "title": "OpenAI-ийн агентууд шинэ аюулгүй байдлын айдаст хиймэл оюун ухааны \"охин\"-ыг бүтээжээ",
+    "summary": "Лаборатори нь агентууд \"өөрсдийн онцлогийн зарим хэсгийг хадгалахыг оролдсон\"-ыг олж мэдсэний дараа дотоод дасгалаа зогсоосон."
+  },
+  "https://www.ft.com/content/1f60edc8-3a9b-4632-b3f2-bb8ad04c146f": {
+    "title": "Их Британийн 10 жилийн төлөвлөгөөнд хиймэл оюун ухааны гүйцэтгэх харамсалтай үүрэг",
+    "summary": "Энди Бёрнхэм үүний ач холбогдлын талаар бодлоо өөрчилсөн байж магадгүй, гэхдээ тэр хангалттай хол явсангүй."
+  },
+  "https://www.ft.com/content/f3c17260-3955-4ae3-96f8-0a94ab97c3f8?syn-25a6b1a6=1": {
+    "title": "Маск болон SpaceX-ийн Трампын дансанд хийсэн хандив 20 тэрбум доллараас хэтэрч магадгүй байна",
+    "summary": "Сансар-агаарын компанид бэлэглэсэн хувьцаа нь бүртгэлтэй байгаа хамгийн том хоёр дахь хандив болж магадгүй байна"
+  },
+  "https://www.ft.com/content/eeeb63b5-ffcd-4fb1-9e59-ab2dc2bca602?syn-25a6b1a6=1": {
+    "title": "Энэтхэгийн хувьцаанууд \"хиймэл оюун ухааны эсрэг арилжаа\"-гаар жилийн бүх алдагдлаа нөхлөв",
+    "summary": "Дэлхийн технологийн хямралаас зугтаж буй хөрөнгө оруулагчид зах зээлийг 2026 он хүртэл дэлхийн хамгийн муу үзүүлэлттэй байдлаас тогтвортой байдалд шилжүүлж байна."
+  },
+  "https://www.ft.com/content/1acd8be5-a828-401e-8a68-53f19ecfdf81?syn-25a6b1a6=1": {
+    "title": "Энэтхэг улс төрийн өмчийн банкуудад гадаадын эзэмшлийн хувийг нэмэгдүүлэхийг зорьж байна",
+    "summary": "Мөн таны 2026 оны шилдэг мэдээ"
+  },
+  "https://www.ft.com/content/bc6036b8-57df-4bbb-a890-f940e60cfc40?syn-25a6b1a6=1": {
+    "title": "НҮБ 60 гаруй жилийн дараа анхны түр удирдагчаа томилох гэж байна",
+    "summary": "Аюулгүй байдлын зөвлөлийн эрх мэдэлтнүүд энэ албан тушаалыг урт хугацаанд хаших хүнтэй тохиролцож чадаагүй тул туршлагатай албан хаагч Кэтрин Поллард хоёр сарын хугацаанд ерөнхий нарийн бичгийн даргын үүрэг гүйцэтгэхээр боллоо."
+  },
+  "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories": {
+    "title": "Зул сарын баярын өмнөхөн гэр бүлийн гишүүнээс зээл авах нь шударга уу?",
+    "summary": "“Би 12 алхмын хөтөлбөрт оролцдог бөгөөд бидний хийдэг зүйл биш.”"
+  },
+  "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories": {
+    "title": "Би цэцэг дээрээ 5,000 доллар 529 төлөвлөгөөнд оруулсан. Дараа нь түүний ээж 1,000 долларын нохой авсан. Би үүнийг хариулах уу?",
+    "summary": "“Хэрэв тэд 1,000 долларын нохой худалдаж авах боломжтой бол миний тусламж хэрэггүй.”"
   }
 }
