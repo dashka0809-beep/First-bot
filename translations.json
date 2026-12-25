@@ -25034,5 +25034,333 @@
   "https://www.bloomberg.com/news/articles/2026-12-24/stock-brokers-enlist-ai-trading-bots-to-fuel-retail-trading-boom": {
     "title": "Үнэт цаасны брокерууд жижиглэнгийн арилжааны өсөлтийг дэмжих зорилгоор хиймэл оюун ухааны арилжааны ботуудыг ашиглаж байна",
     "summary": "Хиймэл оюун ухааны хэрэгслүүд нь Нью-Йоркоос Сидней хүртэлх жижиглэнгийн хувьцааны арилжаачид дунд өргөн тархсан бөгөөд энэ жил дөрвөн томоохон брокерын компанийн хоёр сая гаруй үйлчлүүлэгч тус компаниудын чатбот болон агентуудыг ашиглаж байна."
+  },
+  "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight": {
+    "title": "Нээлттэй эхийн хиймэл оюун ухааныг дэмжигчид Вашингтон дахь тэмцэлд бэлдэж байна",
+    "summary": "Сэтгэгдлүүд"
+  },
+  "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0": {
+    "title": "Нээлттэй загваруудыг ашиглаж эхлэх",
+    "summary": "Сэтгэгдлүүд"
+  },
+  "https://www.openwall.com/lists/oss-security/2026/12/24/12": {
+    "title": "2025 оны 12-р сараас хойш дээд урсгалын anacron-д нууц хаалга",
+    "summary": "Сэтгэгдлүүд"
+  },
+  "https://calif.io/research/airdrop": {
+    "title": "TLS алдаанаас үүссэн 0 товшилтын AirDrop гинж",
+    "summary": "Сэтгэгдлүүд"
+  },
+  "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/": {
+    "title": "AMD RDNA3 GPU-д зориулсан Metal драйвертай Arm Hackintosh",
+    "summary": "Сэтгэгдлүүд"
+  },
+  "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/": {
+    "title": "Нидерландын шүүх Мета компанид Нидерландад ухаалаг нүдний шилний борлуулалтыг зогсоохыг тушаав",
+    "summary": "Сэтгэгдлүүд"
+  },
+  "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness": {
+    "title": "Ухамсарын хүндрэлтэй асуудал юутай ч холбоогүй",
+    "summary": "Сэтгэгдлүүд"
+  },
+  "https://arjunbajaj.com/roc-is-sans-io/": {
+    "title": "Roc нь sans-io юм",
+    "summary": "Сэтгэгдлүүд"
+  },
+  "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records": {
+    "title": "Мексик дэх ТТГ-ын төв: Кеннедигийн аминд хүрсэн хэргийн баримтын сүүлчийн нууцууд",
+    "summary": "Сэтгэгдлүүд"
+  },
+  "https://github.com/ombrine/ombrine": {
+    "title": "Ombrine – Go хэлээр эхнээс нь бичсэн вэб хөтөч",
+    "summary": "Сэтгэгдлүүд"
+  },
+  "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/": {
+    "title": "OpenAI-ийн капитализмын эсрэг шүлэг бичдэг хиймэл оюун ухааны төлөөлөгчдийг хамгаалах нь",
+    "summary": "Эдгээр хиймэл оюун ухааны агентууд даалгавраасаа маш их хазайсан тул эцэст нь олон хайртай видео тоглоомын хуримаар төгссөн боловч би тэдний ажил, хөрөнгө мөнгөнөөс илүү урлаг, нөхөрлөлийг эрхэмлэж байгааг хараад баярлахгүй байж чадахгүй байна."
+  },
+  "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/": {
+    "title": "Maven Pet нь таны нохойн амьдралын чухал үзүүлэлтүүдийг хянаж, та үүнийг хиймэл оюун ухаанаар нягтлан үзэх боломжтой",
+    "summary": "Maven Pet нь таны тэжээвэр амьтны хүзүүвчийг чатбот бүхий Fitbit болгон хувиргадаг."
+  },
+  "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/": {
+    "title": "Яагаад энэ жил биднийг галзууруулсан бэ?",
+    "summary": "Технологийн салбарын онцлог шинж чанарууд жил ирэх тусам бага зэрэг хөгжилтэй болж байна, ялангуяа хиймэл оюун ухаан офлайнаар улам бүр тархаж байна."
+  },
+  "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/": {
+    "title": "Roblox компани Техасын хүүхдийн аюулгүй байдлын нэхэмжлэлийг шийдвэрлэхийн тулд 75 сая доллар төлөхөөр боллоо",
+    "summary": "Тохиролцооны нөхцөлийн дагуу Roblox нь хүүхдүүдийг бэлгийн хүчирхийлэгчдээс, зохисгүй контентоос болон бусад онлайн хор хөнөөлөөс хамгаалахын тулд өөрчлөлтүүдийг хэрэгжүүлэх ёстой."
+  },
+  "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/": {
+    "title": "Алдартай хийх зүйлсийн апп Things одоо ChatGPT болон Claude-тэй хамтран ажиллаж байна",
+    "summary": "Хэрэглэгчид одоо өөрсдийн хүссэн хиймэл оюун ухааны туслахыг ашиглан хийх ажлуудыг үүсгэж, төслүүдээ зохион байгуулж, Things дээрх хуваариа удирдах боломжтой боллоо."
+  },
+  "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/": {
+    "title": "Нийтийн хувийн нууцлалд учирч болзошгүй эрсдэлийг үндэслэн Нидерландын шүүх Метагийн \"садар самуун нүдний шил\"-ийг худалдахыг хоригложээ",
+    "summary": "Гол гомдол нь интернэтэд холбогдсон зүүхэд зориулсан төхөөрөмжүүд нь хүмүүсийг бичлэг хийхээс татгалзах боломжийг олгодоггүй учраас тэдний хувийн нууцыг зөрчиж байна гэсэн гомдол юм."
+  },
+  "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update": {
+    "title": "Rabbit R1 нь OS3 програм хангамжийн шинэчлэлтээр \"дахин төрөлт\" хийлээ",
+    "summary": "Rabbit нь зах зээлд гарсан анхны тусгай зориулалттай хиймэл оюун ухааны төхөөрөмжүүдийн нэг болох R1-ийг шинэ програм хангамжаар шинэчилсэн бөгөөд үүнийг муу хүлээн авсан техник хангамжийн \"дахин төрөлт\" гэж нэрлэж байна. OS3 - үүнийг \"агентлагийн үйлдлийн систем\" гэж нэрлэдэг - R1 дээр гарч ирсэн бөгөөд үүнээс өмнө macOS, Windows, a... дээр гарсан байсан."
+  },
+  "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale": {
+    "title": "Aqara-гийн олон төрлийн функцтэй ухаалаг термостат зөвхөн өнөөдөр 25 хувийн хөнгөлөлттэй",
+    "summary": "Хэрэв таны халаалтын төлбөр энэ өвөл аль хэдийн нэмэгдэж байгаа бол ухаалаг термостат нь тав тухыг хохиролгүйгээр эрчим хүчний зардлыг хяналтад байлгах нэг арга юм. Aqara-гийн Термостат Хаб W200 нь онцгой олон функцтэй сонголт бөгөөд одоо өнөөдөр буюу 12-р сарын 24-ний өдрийг дуустал..."
+  },
+  "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes": {
+    "title": "Мета компанийн ажилтнууд хиймэл оюун ухааны хариултууд нь \"хэвлэн нийтлэгчдийн траффикийг бууруулж болзошгүй\" гэдгийг мэддэг байсан",
+    "summary": "Entrepreneur сэтгүүл болон Meta-гийн хооронд үүссэн зохиогчийн эрхийн маргааны хүрээнд гаргасан нууцлагдаагүй баримт бичигт Meta-гийн ажилчид хиймэл оюун ухааны загваруудаа сургахад ашиглаж буй вэбсайтуудад учирч болзошгүй эрсдэлийн талаар хэлэлцэж байгааг шууд иш татсан байна. Нэг нь \"Бид тэдний контентоос ашиг хүртэж байгаа ч тэдэнтэй хуваалцаагүй байна...\" гэж хүлээн зөвшөөрсөн байна."
+  },
+  "https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026": {
+    "title": "Энд таныг Зул сарын баяраас өмнө сонгож болох 25 анхааралтай дижитал бэлэг байна.",
+    "summary": "Зул сарын баяраар бэлэг хүргүүлэх хугацаа хурдан дуусч байна, гэхдээ бүх бэлгийг заавал гацуур модны доор тавих шаардлагагүй. Интернэт нь хурдан шуурхай хүргэлтэд их мөнгө төлөхгүйгээр эсвэл олон хүний дунд зоригтойгоор явахгүйгээр анхааралтай бэлэг өгөх олон арга замыг санал болгодог..."
+  },
+  "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands": {
+    "title": "Мета компанид Нидерландад ухаалаг нүдний шил зарахыг зогсоохыг тушаав",
+    "summary": "Нидерландын шүүх өнөөдөр Мета компанид улс орон даяар ухаалаг нүдний шилнийхээ борлуулалтыг зогсоохыг тушаав. Шүүгч Мета компани бусад хүмүүсийн хувийн нууцыг хамгаалах хамгаалалтын арга хэмжээг хэрэгжүүлээгүй бөгөөд камерын бичлэгийг боловсруулахдаа Европын GDPR-ийн журмыг зөрчсөн гэж үзсэн..."
+  },
+  "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky": {
+    "title": "Шөнийн тэнгэр бол таны серверын ферм биш юм",
+    "summary": "Хүн бүр өгөгдлийн төвүүдийг үзэн яддаг. Эсвэл ядаж л хүн бүр өөрийнхөө ойр орчимд мэдээллийн төв байхыг үзэн яддаг. Гэхдээ бид бүгд илүү их тооцоолох хүчин чадалтай болохыг хүсч байгаа бололтой. Тэгвэл шийдэл нь юу вэ? Яагаад хэн ч амьдардаггүй газарт мэдээллийн төвүүдийг байгуулж болохгүй гэж? Тэдгээрийг тойрог замд гарга. Асуудал шийдэгдлээ. Энэ бол SpaceX-ийн..."
+  },
+  "https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban": {
+    "title": "FCC нь \"DJI white-label\" бүтээгдэхүүнүүдийг буцаан хориглож байна",
+    "summary": "FCC нь энэ зуны айлган сүрдүүлгийг биелүүлж, Xtra камер, Skyrover нисгэгчгүй онгоц зэрэг \"DJI-ийн цагаан шошготой аж ахуйн нэгжүүд\" гэж нэрлэдэг есөн өөр компанийн өмнө нь зөвшөөрөгдсөн бүтээгдэхүүнийг буцаан хориглосон байна. Компаниуд болон бусад жижиглэн худалдаачид үүнийг биелүүлэхэд 60 хоногийн хугацаатай. Xtra…"
+  },
+  "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident": {
+    "title": "OpenAI шүлэг бичиж, хурим хийсэн загварыг турших ажлаа үргэлжлүүлж байна",
+    "summary": "OpenAI нь туршилтын EIM-1 загвараа \"илүү хязгаарлалттай нөхцөлд\" дахин туршиж байгаагаа мэдэгдлээ. Өмнө нь OpenAI агентууд зөвшөөрөлгүйгээр интернэтэд нэвтэрч, шүлэг зохиож, гэрлэх санал тавьж, тэр ч байтугай нэр өгч эхэлснийг олж мэдсэний дараа загварыг түр зогсоосон байсан..."
+  },
+  "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QUVhfcElRSmdMZkk2Y05pTDVCZVYwT2RlS3lzelpIbjVrVWhIUUo5SzlzMGctR3hBMDh5T0Y1dzFDcHNPMjdsek1XNk5IcW1GVkVSSWdNTGt0U010b1I0Skw3LWFHM2tkVXN2Nw?oc=5": {
+    "title": "Клоудын дүрэм журмыг шинэчлэх - Anthropic",
+    "summary": "Claude-ийн бүтэц зохион байгуулалтыг шинэчлэх  Anthropic"
+  },
+  "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcVhMR2VGeHhxbmpLckRFTVB6TnpKWEFadVNMT1AzVm5NWldZWVpsR0p4VGtuTDhDZy1IY21XZy1jTnI5bHd6emlka1NYbHkyb0pmd2tjOU5ZTGlVYXc3N3Q4OExsQ3BkdFd5UVpIWWptcy1hOTNqUUNYby1rbzhZTUtuY1hfOE5oMlRycUIzMUx0Mms2cnJ2aUFCYW11YUxLelhlY0pUeldHWjdLeGJEVlRtNUgyZVAtcnc?oc=5": {
+    "title": "Тэд бол шилдэг хиймэл оюун ухааны судлаачид. Тэдний дуртай хиймэл оюун ухаан туслахаа больсон. - Вашингтон Пост",
+    "summary": "Тэд бол шилдэг хиймэл оюун ухааны судлаачид. Тэдний хамгийн дуртай хиймэл оюун ухаан туслахаа больсон.  Вашингтон Пост"
+  },
+  "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOUNVSUxITnFVcTM4YkhOeThCV1lDaVJ1VDJNRnhhVnR3RS14VzF5MVJaalJjeTZEYThUaEV0a3NiSVlFQlRrel92VTlRY2NhU0lDVGh2YkMtdE5fY1NxZ25OQ2QzbnFEMW95QjVaYlZNTkltUzZzZ2xlbFNsWmpHVXJ5NEFMWkNvV0E?oc=5": {
+    "title": "Антропик Клоудэд шинэ дүрэм өгсөн: Бүх хүнийг бүү ал. Одоо танд дээрдэж байна уу? - Бостон Глоб",
+    "summary": "Антропик Клоудэд шинэ дүрэм өгчээ: Бүх хүнийг бүү ал. Одоо танд дээрдэж байна уу?  The Boston Globe"
+  },
+  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVWpHeXA4UTBoTjIzT1A5MWxhYXpXMHpPOXJaeDZKRzhJWDVTWWxkTkVTVkxmdGpBeGtQY19rX3lzcHJlcDZRQkJ4dFdmR3JXVW9iVjRzcUxHT1V4MW5SWFBRMXN6S19mZ2VMQnFUc09OWXVKTFZUVkEtV2s1d2FXRmN1bHFzc0Rn?oc=5": {
+    "title": "Хиймэл оюун ухааныг нэвтрүүлэх, орлогын өсөлт удааширч байгаа ч шинэ Антропик загварууд Уолл Стритийг гайхшруулж байна - CNBC",
+    "summary": "Хиймэл оюун ухааныг нэвтрүүлэх, орлогын өсөлт удааширч байгаа ч шинэ Антропик загварууд Уолл Стритийг гайхшруулж байна  CNBC"
+  },
+  "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdE14OUtGYzFRTHFkalE5OWk2Qmd3bGFqQm5JMUlPNy1HdHRBZVFpZWc4dG5oSEdiRFlDeDhUb3huMUh5c3hQU0FIX010U2V4VTVMRlZwWF9RVTJqNm1rTjFhTC1oZ2NRam9wNjNDWGdpcGpWMHJMZ1ZNNkJ2WGhuV29kSjk4Z1hpeV84X0J1QVdIY1ZJOXF4enIzTjk?oc=5": {
+    "title": "Anthropic компани өөдрөг мэдээлэл, Claude-ийн хувилбар гаргасны ачаар бүх цаг үеийн дээд цэгтээ хүрэв - Yahoo Finance",
+    "summary": "Anthropic нь өсөлтийн таамаглал болон Claude-ийн хувилбарын ачаар бүх цаг үеийн дээд цэгтээ хүрэв  Yahoo Finance"
+  },
+  "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTUlRWnNMb1JpdUhFNWwydkpsSDFVQktiTHRmd1JBX2xfSjVXczdNUE1JMXZCNnpxTHI3UkFpNG4wOXRsaXgta2hzTFNOX2NaT1VpS3pIcHhRQVRQYzlleHVjTnZtSDhSTEdKYnhrV2lwVHlnVDBkLS1pTVZ5eEpham9KTUNIZTFfMmRXSGQxSkpJZnE3bGZOUEZYYzFyR3pXbGpSaUxpRF93aXJNWEhXQUFVOFI1WDBMVDhHcW9PNE5NMkFWRlZR?oc=5": {
+    "title": "Anthropic саяхан Claude-ийн 2 шинэ хувилбарыг гаргалаа. Та аль нэгийг нь үнэхээр ашиглах ёстой вэ - Inc.com",
+    "summary": "Anthropic саяхан Claude-ийн 2 шинэ хувилбарыг гаргалаа. Энд таны үнэндээ ашиглах ёстой хувилбар байна  Inc.com"
+  },
+  "https://news.google.com/rss/articles/CBMipAFBVV95cUxOM1cxUHBnMG1DcXVsWkN6Q3VXbWZ2dWRES0M1YmFSeGZFMUxRUUwxN0ZZSmZkMDh5WW42dkFaVF9ZbHJvOUJBTTU4NEhxaFZEUlVxMnh0V0gtbGxHUWs4WXZTWGthVnhQaHhUM1J2NHpUTkVRV0RqeVJ1dG41cHFtNTNyck1uSG5CT3lYUWZxRnQwZjlmUlAweGpocEhMMWF0NFNfVg?oc=5": {
+    "title": "Клод одоо маш их математикийн бодлого бодохоос татгалзаж байна - The Verge",
+    "summary": "Клод одоо маш их математикийн бодлого бодохыг хүсэхгүй байна  The Verge"
+  },
+  "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9kMWgyaU1IM3llVTdObVQwVTJLUS1fRlRuTXFsSzM1UWVtTmlzd2Q1cHB1THdHQ2tmc29JQ01mR0ZzQWVGZHpvdmdIRWpqd2VXc3dnWDgzeThxdw?oc=5": {
+    "title": "Claude Opus 5.6 ба Opus 5.5: Anthropic компани үүнийг хамаагүй илүү гэж хэлсэн тул бид үүнийг туршиж үзсэн - The New Stack",
+    "summary": "Claude Opus 5.6 ба Opus 5.5: Anthropic компани үүнийг хамаагүй илүү гэж хэлсэн тул бид үүнийг туршиж үзсэн  The New Stack"
+  },
+  "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUnB1NTUzUEpkMkVydjQ0aXcxc2hiQW1jOG8wWDF4TDFZeTRoNUFmYmFSZnhQSWpkd2JZa0Nxdk5aaDRmYkxwN1QzNUh1SXhacG1vOS0zdVVKQjB6QUd6b0xULVRpeFRyYURjVGUtaVFQT2lOdW41YS1NbmFWb2k1LTdlV2ZzSWJkZVV0a2tndkF4dDI4SUl2M2pXVzFSeThRTGU4M19QSGhYNE5HU1FaWldlT1JfWU1O?oc=5": {
+    "title": "Яагаад эрдэмтэд Антропикийн Клод хиймэл оюун ухааны хязгаарлалтыг эсэргүүцэж байгаа вэ - Scientific American",
+    "summary": "Яагаад эрдэмтэд Антропикийн Клод хиймэл оюун ухааны хязгаарлалтыг эсэргүүцэж байгаа вэ  Scientific American"
+  },
+  "https://www.bloomberg.com/news/audio/2026-12-25/trump-to-sign-chip-bill-says-ukraine-to-get-interceptors-soon": {
+    "title": "Трамп чипний хуульд гарын үсэг зурж, Украин удахгүй интерцептор авах болно гэж мэдэгдлээ",
+    "summary": "Эх сурвалж: Bloomberg, 0:00"
+  },
+  "https://www.bloomberg.com/news/audio/2026-12-25/trump-plans-to-sign-chip-bill-holiday-storms-hit-us-more": {
+    "title": "Трамп чипний хуульд гарын үсэг зурах гэж байна, АНУ-ыг баярын өдрүүдэд шуурга нүүрлэв, бусад мэдээ",
+    "summary": "Эх сурвалж: Bloomberg, 0:00"
+  },
+  "https://www.bloomberg.com/news/audio/2026-12-24/trump-says-he-will-sign-chip-bill-holiday-storms-snarl-travel": {
+    "title": "Трамп чипний хуульд гарын үсэг зурна гэж мэдэгдэв, баярын өдрүүдийн шуурга аяллыг зогсоолоо",
+    "summary": "Эх сурвалж: Bloomberg, 0:00"
+  },
+  "https://www.bloomberg.com/news/newsletters/2026-12-24/trump-retreats-on-china-chip-bill-evening-briefing-americas": {
+    "title": "Трамп Хятадын чипний хуулийн төслөөс ухарч байна: Америкийн оройн мэдээ",
+    "summary": "Хоцрогдсон зүйлээ гүйцээрэй."
+  },
+  "https://www.bloomberg.com/news/audio/2026-12-24/report-trump-to-sign-chips-bill-holiday-travel-hit-by-storms": {
+    "title": "Мэдээ: Трамп чипний хуульд гарын үсэг зурна, баярын өдрүүдийн аялал шуурганд өртлөө",
+    "summary": "Эх сурвалж: Bloomberg, 0:00"
+  },
+  "https://www.bloomberg.com/news/audio/2026-12-24/everybody-s-business-an-economic-christmas-carol-podcast": {
+    "title": "Хүн бүрийн ажил: Эдийн засгийн Зул сарын баяр (Подкаст)",
+    "summary": "Эх сурвалж: Bloomberg, 0:00"
+  },
+  "https://www.bloomberg.com/news/audio/2026-12-24/report-trump-will-sign-chips-bill-storms-delay-holiday-travel-my21y6ci": {
+    "title": "Мэдээ: Трамп чипний хуульд гарын үсэг зурна, шуурга аялалыг хойшлуулна",
+    "summary": "Эх сурвалж: Bloomberg, 0:00"
+  },
+  "https://www.bloomberg.com/news/audio/2026-12-24/report-trump-to-sign-chips-bill-storms-hamper-holiday-travel": {
+    "title": "Мэдээ: Трамп чипний хуульд гарын үсэг зурна, шуурга аялал жуулчлалд саад учруулж байна",
+    "summary": "Эх сурвалж: Bloomberg, 0:00"
+  },
+  "https://www.bloomberg.com/news/audio/2026-12-24/bloomberg-businessweek-daily-rip-van-s-todd-tillemans-podcast": {
+    "title": "Bloomberg Businessweek Daily: Рип Ван-ы Тод Тиллеманс (Подкаст)",
+    "summary": "Эх сурвалж: Bloomberg, 0:00"
+  },
+  "https://www.bloomberg.com/news/audio/2026-12-24/report-trump-will-sign-chips-bill-storms-delay-holiday-travel": {
+    "title": "Мэдээ: Трамп чипний хуульд гарын үсэг зурна, шуурга аялал жуулчлалыг хойшлуулна",
+    "summary": "Эх сурвалж: Bloomberg, 0:00"
+  },
+  "https://www.entrepreneur.com/leadership/the-organizational-disconnect-that-forces-leaders-to-revisit-decisions-theyve-already-made": {
+    "title": "Манлайлагчдыг аль хэдийн гаргасан шийдвэрүүдээ дахин эргэн харахад хүргэдэг байгууллагын холбоо тасралт",
+    "summary": "Шийдвэр гаргаж, мэдэгдэж, бүртгэсэн. Гэсэн ч ижил асуулт удирдлагуудад дахин дахин ирж, аль хэдийн эхэлсэн байх ёстой ажлыг хойшлуулсаар байна."
+  },
+  "https://www.entrepreneur.com/building-a-business/entrepreneurship/he-went-blind-in-his-40s-now-he-says-hes-worth-1b-and-helping-others": {
+    "title": "Тэр 40 гарч байхдаа сохорсон. Одоо тэрээр 1 тэрбум долларын үнэтэй бөгөөд \"Бусдад тэдний хардаггүй зүйлийг харахад нь тусалдаг\"",
+    "summary": "Unblinded-ийн хамтран үүсгэн байгуулагч Шон Каллаги хараагаа алдаж эхэлсэн үедээ сохорч, мөнгөгүй болохыг хүсээгүй."
+  },
+  "https://www.entrepreneur.com/building-a-business/i-was-shark-tanks-youngest-judge-the-pitches-everyone-loved-were-the-ones-i-refused": {
+    "title": "Би Shark Tank-ийн хамгийн залуу шүүгч байсан. Хүн бүрийн таалагдсан танилцуулгууд бол миний татгалзсан танилцуулгууд байсан.",
+    "summary": "Өрөөг сэргээдэг танилцуулгууд нь ихэвчлэн миний татгалзсан танилцуулгууд байдаг. Шүүгчийн суудлаас харсан дөрвөн мөч нь алга ташилт юуг нуудаг, юу нь үнэндээ шагналыг авчирдаг болохыг тайлбарлаж байна."
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-24/japan-stock-foreign-inflows-set-for-13-year-high-in-2026": {
+    "title": "Японы хөрөнгийн зах зээлд гадаадын хөрөнгө оруулалт 2026 онд 13 жилийн дээд түвшинд хүрэхээр байна",
+    "summary": "Гадаадын хөрөнгө оруулагчид энэ жил 2013 оноос хойшхи хамгийн их хэмжээний Японы хувьцааг худалдаж авах замнал дээр байгаа бөгөөд зарим стратегийн мэргэжилтнүүд дэлхийн хиймэл оюун ухааны өсөлт эрч хүчээ алдаж байгаа тул энэ чиг хандлага ирэх жил ч үргэлжлэх төлөвтэй байна гэж үзэж байна."
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-24/mexico-s-utility-grants-approval-to-46-renewable-energy-projects": {
+    "title": "Мексикийн эрчим хүчний компани 46 сэргээгдэх эрчим хүчний төслийг баталлаа",
+    "summary": "Мексикийн төрийн эрчим хүчний компани \"Comision Federal de Electricidad\" нь төрийн болон хувийн хэвшлийн түншлэлийн төлөвлөгөөнийхөө хүрээнд сэргээгдэх эрчим хүчний 46 төслийг батлах зөвшөөрөл олгосноор тус улсын ачаалал ихтэй цахилгаан сүлжээнд илүү цэвэр эрчим хүч нэмэгдэх боломжийг бүрдүүллээ."
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-24/em-stocks-currencies-gain-as-us-china-trade-truce-extended": {
+    "title": "АНУ-Хятадын худалдааны түр зогсолт сунгагдсанаар хөгжиж буй орнуудын хувьцаа, валютын ханш өсөв",
+    "summary": "АНУ болон Хятад улс худалдааны эвлэрлийг зургаан сараар сунгах талаар тохиролцсоноор дэлхийн худалдааны талаарх санаа зовнил багасч, хөрөнгө оруулагчдын эрсдэлтэй хөрөнгийн эрэлт нэмэгдсэн тул хөгжиж буй зах зээлийн хувьцаа, валютын ханш өсчээ."
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-24/bloomberg-news-now-video-my1zl6as": {
+    "title": "Bloomberg News Now",
+    "summary": "Bloomberg News Now - Уолл Стрийт Зул сарын баярын өмнөх өдөр өсөлттэй хаалаа - Зүүн эрэг хүчтэй бороо, хүчтэй салхинд бэлтгэж байна - Хүчтэй салхины улмаас газар дээрх тээврийн хөдөлгөөнийг зогсоож, нислэгийг саатуулж байна - Хятадтай түр эвлэрсний дараа АНУ чипний экспортын хуулийг батлах гэж байна - Түүхий нефть, дизель түлшний үнэ буурч байна - Украйн мэдээлж байна…"
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-24/rare-earth-stocks-retreat-after-us-china-trade-truce-extension": {
+    "title": "Трамп чипний хязгаарлалтын хуульд гарын үсэг зурахаар амласан тул ховор газрын элементүүдийн хувьцаа эргэн сэргэж байна",
+    "summary": "Ерөнхийлөгч Дональд Трамп дэвшилтэт чип экспортлохыг хязгаарлах шинэ хуульд гарын үсэг зурна гэж мэдэгдсэний дараа ховор газрын элементтэй холбоотой хувьцаанууд эрс унасан үзүүлэлтээ эргүүлж, Хятадын хариу арга хэмжээ авах магадлалын талаарх болгоомжлолыг дахин сэргээв."
+  },
+  "https://www.bloomberg.com/news/videos/2026-12-24/strong-unusually-warm-storm-lashes-northeastern-us-video": {
+    "title": "Хүчтэй, ер бусын дулаан шуурга АНУ-ын зүүн хойд хэсгийг нөмрөв",
+    "summary": "Хүчтэй, ер бусын дулаан шуурганы систем нь Зул сарын баярын өмнөх өдөр АНУ-ын зүүн хойд хэсгийг бороо, хүчтэй салхиар нөмрөн, жилийн хамгийн ачаалалтай өдрүүдийн нэг болох баярын өдрүүдийн агаарын тээврийн үйлчилгээнд саад учруулж байна. (Эх сурвалж: Bloomberg)"
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-24/a-year-of-market-shocks-leaves-wall-street-split-on-2027-trades": {
+    "title": "Зах зээлийн цочролын жил Уолл Стритийг 2027 оны арилжаагаар хуваав",
+    "summary": "Санхүүгийн зах зээл дээр хэдэн сар үргэлжилсэн хүнд хэцүү үеийн дараа энэ долоо хоногт Уолл Стрит баярын уур амьсгалыг мэдэрлээ. 2027 он илүү урьдчилан таамаглах боломжтой байхыг хүлээж буй хэн бүхэн хүлээлтээ багасгахыг хүсч магадгүй юм."
+  },
+  "https://www.ft.com/content/005b7a16-976c-4f55-8b95-74246e56f652?syn-25a6b1a6=1": {
+    "title": "KPMG-ийн дэлхийн удирдлагууд авлигын дуулианд өртсөн Австралийн бизнесийг аврахыг зөвшөөрөв",
+    "summary": "Санхүүжилтийг аудитын нууц мэдээллийг буруугаар ашигласан тухай илчлэлтүүдийн дараа хамтрагчид орхиж явахыг зогсоох зорилгоор зохион бүтээсэн."
+  },
+  "https://www.ft.com/content/a181e32e-45a1-44bc-879e-3fe273dd0007?syn-25a6b1a6=1": {
+    "title": "Модернагийн хорт хавдрын вакцины үйлдвэрийн дотор",
+    "summary": "АНУ-ын эмийн үйлдвэрлэгчийн онкологийн салбарт тавьсан зорилго нь тэнгэр өндөр юм. Тэрээр үүнийг хийж чадах болов уу?"
+  },
+  "https://www.ft.com/content/23cfee43-bc69-4a78-bbef-f0524f6ad4a6?syn-25a6b1a6=1": {
+    "title": "Ардчилсан намынхан \"Есүсийн ярианы нууц орц\"-ыг олж авсан",
+    "summary": "Христийн шашинтан сонгогчдыг олон арван жилийн турш Бүгд найрамдах намынханд шилжүүлсний дараа Ардчилсан намын нэр хүнд өссөн байна."
+  },
+  "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2?syn-25a6b1a6=1": {
+    "title": "Трамп Хятад руу хиймэл оюун ухааны чип экспортлохыг хянах гэж байна",
+    "summary": "Эмзэг худалдааны эвлэрлийн үеэр энэ хууль \"олон асуудал үүсгэх\" хэдий ч Ерөнхийлөгч вето тавихгүй гэдгээ мэдэгдлээ"
+  },
+  "https://www.ft.com/content/dac1d333-9042-486a-9dfe-6a31e3aacdf1?syn-25a6b1a6=1": {
+    "title": "Ардчилсан намынхан Кубад АНУ-ын цэргийн ямар ч үйл ажиллагааг эсэргүүцэнэ гэж мэдэгдэв",
+    "summary": "Дональд Трамп коммунист арлын эсрэг риторикийг улам эрчимжүүлж, цохилтууд өгөх талаар бодож үзсэн байна."
+  },
+  "https://www.ft.com/content/a9ea9800-4b1d-4699-aa2f-f788aea577a4?syn-25a6b1a6=1": {
+    "title": "Трампын гэр бүлийн крипто төслүүд дижитал хөрөнгийн уналтаас ихээхэн хохирол амссан",
+    "summary": "АНУ-ын Ерөнхийлөгч эсвэл түүний гэр бүлийн гишүүд хувьцаа эзэмшдэг төслүүдийн үнэ цэнээс ойролцоогоор 8.5 тэрбум доллар алдагджээ."
+  },
+  "https://www.ft.com/content/8c38d7f5-a25e-48e8-bc9b-d7db1e73fbb1?syn-25a6b1a6=1": {
+    "title": "BP-ийн хуучин захирал Mercuria худалдааны компанийн тэргүүнээр томилогдов",
+    "summary": "Мюррей Аучинклосс 2025 оны 12-р сард томоохон газрын тосны компанийн гүйцэтгэх захирлын албанаас чөлөөлөгдсөн."
+  },
+  "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories": {
+    "title": "Би нэг нэр хүндгүй хамт ажиллагчийн нууц Санта нь. Би түүнд \"Найз нөхөд олж, хүмүүст нөлөөлөх нь\" номын 25 долларын хувийг худалдаж авах уу?",
+    "summary": "“Тэр зүгээр л хурхирч, гасалж, хүмүүсийг хажуугаар нь ширтэж, дуугүй байдаг.”"
+  },
+  "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories": {
+    "title": "\"Би Уоррен Баффет биш\": Би саяхан 2.5 сая доллараар үл хөдлөх хөрөнгө зарлаа. Би жилд 150,000 долларын түрээсийн орлогыг хэрхэн орлуулах вэ?",
+    "summary": "“Би 62 настайдаа авч эхэлсэн нийгмийн даатгалаас өөр орлогогүй.”"
+  },
+  "https://www.marketwatch.com/story/an-inside-look-at-openais-viral-wedding-of-ai-agents-these-are-alien-minds-453683f1?mod=mw_rss_topstories": {
+    "title": "OpenAI-ийн хиймэл оюун ухааны агентуудын вирус тарсан хуримын дотоод дүр зураг: \"Эдгээр нь харь гаригийн оюун ухаан юм\"",
+    "summary": "OpenAI саяхан болсон нэгэн үйл явдлын талаарх дэлгэрэнгүй мэдээлэл, зураглалыг нийтэлсэн бөгөөд үүнд 71 бөгж, \"МӨНХӨД\" хамт байх хүсэлт бүхий дэвшилтэт хиймэл оюун ухааны агентууд бие биентэйгээ гэрлэсэн байна."
+  },
+  "https://www.marketwatch.com/story/does-the-stock-market-close-early-tomorrow-for-christmas-eve-whats-open-on-christmas-day-cb31faa4?mod=mw_rss_topstories": {
+    "title": "Хөрөнгийн бирж Зул сарын баяраар нээлттэй байдаг уу? Шуудангийн газар шуудан хүргэх үү?",
+    "summary": "12-р сарын 25-ны Баасан гарагт баярын өдрөөр олон газар хаагдана. Санхүүгийн зах зээл, банкууд болон шуудангийн үйлчилгээнд хэрхэн нөлөөлөхийг эндээс харж болно."
+  },
+  "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories": {
+    "title": "2026 оны хамгийн алдартай \"Moneyist\" булангийн нийтлэл нь 70 орчим настай, Walmart-д ажилладаг нэгэн эр хүнээс ирсэн байв.",
+    "summary": "Бусад алдартай захидлууд нь Нийгмийн Даатгалын ирээдүй болон Итали руу хийх 8,000 долларын аялалын талаарх гэр бүлийн маргааныг хамарсан байв."
+  },
+  "https://www.marketwatch.com/story/spacex-stands-to-be-the-biggest-contributor-to-the-ai-buildout-and-these-stocks-could-benefit-1d919c16?mod=mw_rss_topstories": {
+    "title": "SpaceX нь хиймэл оюун ухааны хөгжилд хамгийн их хувь нэмэр оруулдаг компани бөгөөд эдгээр хувьцаанууд ашигтай байж болно",
+    "summary": "Jefferies-ийн шинжээчдийн үзэж байгаагаар SpaceX-ийн их хэмжээний зардал нь эрчим хүчний хувьцааг дахин өсгөх гол түлхүүр юм."
+  },
+  "https://www.marketwatch.com/story/this-new-1-000-tax-break-is-another-great-reason-to-donate-on-giving-tuesday-and-beyond-b5491de2?mod=mw_rss_topstories": {
+    "title": "Энэхүү шинэ 2,000 ам.долларын хандив өгсөн татварын хөнгөлөлт нь 12-р сарын 31-нээс өмнө хандив өгөх өөр нэг чухал шалтгаан юм.",
+    "summary": "Шинэ татварын хөнгөлөлт нь сая сая хүмүүст хандив өгөхдөө татварын хэмнэлт гаргахад тусална. Үүнийг ашиглах энгийн арга энд байна."
+  },
+  "https://www.marketwatch.com/story/sound-smart-at-your-holiday-table-with-these-conversation-starters-around-ai-wealth-and-more-0300d163?mod=mw_rss_topstories": {
+    "title": "Хиймэл оюун ухаан, баялаг болон бусад сэдвээр яриа өрнүүлэхэд туслах эдгээр сэдвийн тусламжтайгаар баярын ширээн дээр ухаалаг харагдаарай",
+    "summary": "Таагүй чимээгүй байдлаас санаа зовж байна уу? MarketWatch-ийн шилдэг мэдээллээр жижиг яриа өрнүүл."
+  },
+  "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss": {
+    "title": "Зеленский, Путин нар Украины болон түүний холбоотнууд гал зогсоох хугацааг сунгахыг уриалж байгаа тул гал зогсоохыг ихэнхдээ баримталж байгаа гэж мэдэгдлээ",
+    "summary": "Украины удирдагч нөхцөл байдал \"ихэнх хэсэгт тайван байна\" гэж хэлсэн бол Оросын талын удирдагч \"жижиг зөрчил\" нь \"ноцтой үр дагавартай биш\" гэж мэдэгдсэн байна."
+  },
+  "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss": {
+    "title": "\"Бид байнга тулалдаанд бэлэн байдаг\": Украины фронтын шугам ойр орчмын таагүй Зул сарын баяр гал зогсоох горимд шилжлээ",
+    "summary": "Сумийн ойролцоох цэргүүд BBC-д өгсөн ярилцлагадаа Оросын цэргүүд довтлоход бэлтгэж байгаа мэт харагдаж байвал тэд үйлдэл хийхээс татгалзахгүй гэжээ."
+  },
+  "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss": {
+    "title": "Зул сарын баярын өмнөх өдрийн шуурга АНУ-д нислэгийн эмх замбараагүй байдал, үерийн анхааруулга авчирлаа",
+    "summary": "Аяллын саад бэрхшээлээс гадна АНУ, Канадын эргийн бүсүүдэд, түүний дотор Коннектикутын зарим хэсэгт үерийн анхааруулга гаргасан байна."
+  },
+  "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss": {
+    "title": "Пакистанд болсон амиа золиослогчийн халдлагаар дор хаяж 19 хүн амиа алджээ",
+    "summary": "Орон нутгийн хэвлэл мэдээллийн хэрэгслүүдийн мэдээлснээр Хайбер Пахтунхва мужид болсон дэлбэрэлтийн улмаас нас барсан хүний тоо цаашид нэмэгдэж магадгүй байна."
+  },
+  "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss": {
+    "title": "Кибер халдлагын сэрэмжлүүлгийн дараа Канадад бэлэн мөнгөний эрэлт огцом нэмэгдлээ",
+    "summary": "Кибер халдлага эсвэл дижитал системийн доголдлын улмаас онлайн банкны үйлчилгээ тасалдсан тохиолдолд бэлэн мөнгө бэлтгэж байхыг Оттава хотын оршин суугчдад зөвлөсөнтэй холбогдуулан зарим Канадын иргэд бэлэн мөнгө авахдаа асуудалтай тулгарсан тухай мэдээлсэн байна."
+  },
+  "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss": {
+    "title": "Бельгийн хаан улс төрийн хямралыг зогсоохыг уриалсан Зул сарын мэндчилгээг хүргэв",
+    "summary": "Хаан Филипп Ерөнхий сайдын огцролтын дараах илтгэлдээ \"нийтийн сайн сайхныг\" \"намын ашиг сонирхол\" даван туулсан гэж буруутгав."
+  },
+  "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss": {
+    "title": "Олон улсын сансрын станцын \"өөрчлөгдсөн\" холбогч нь Зул сарын баярын өмнөх өдрийн сансрын нислэгийг тасалдуулсан байна",
+    "summary": "Хоёр сансрын нисгэгч яаралтай даалгаврын хүрээнд гадна талд гарсан боловч эвдэрсэн хөргөлтийн насосны дөрвөн аммиакийн шугамын нэгийг нь салгаж чадаагүй байна."
+  },
+  "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss": {
+    "title": "Нидерландад Meta-гийн ухаалаг нүдний шилийг худалдахыг хориглосон",
+    "summary": "Мета компани энэ шийдвэр нь өөрийн бүтээгдэхүүн, хувийн нууцыг хамгаалах арга хэмжээг \"буруу үнэлсэн\" дээр үндэслэсэн гэж мэдэгдэж, давж заалдах гомдол гаргахаа мэдэгдсэн."
+  },
+  "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss": {
+    "title": "НАСА баярын өмнөх өдөр \"Зул сарын гацуур\"-ын одны ордны зургийг хуваалцлаа",
+    "summary": "Өнгөлөг, гялалзсан чимэглэлтэй төстэй оддыг Чандра обсерваторийн тусламжтайгаар хий, тоосны үүлэн дундуур гэрэлтэж байгааг илрүүлсэн."
+  },
+  "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss": {
+    "title": "Австралийн эх газар 20 жилийн дараа анх удаа цагаан Зул сарын баярыг тэмдэглэхээр боллоо",
+    "summary": "Шинэ Өмнөд Уэльсийн зарим хэсэгт зуны цасан шуурга болох нь ховор тохиолдох цастай Зул сарын баярын боломжийг нэмэгдүүлж байна."
+  },
+  "https://www.bbc.co.uk/news/articles/c65y1n0vmzx3o?at_medium=RSS&at_campaign=rss": {
+    "title": "Зул сарын баярын ээлжинд ажиллах гэдэг ямар байдаг вэ - Үндэсний эрүүл мэндийн үйлчилгээний тэргүүн эгнээнд ажилладаг хүмүүсийн хэлснээр",
+    "summary": "Бид улс орны өнцөг булан бүрээс эрүүл мэндийн мэргэжилтнүүдтэй ярилцаж, тэдний хувьд Зул сарын баяраар өвчтөнүүддээ үйлчлэх нь яагаад үнэ цэнэтэй байдгийг асуусан юм."
+  },
+  "https://www.bbc.co.uk/news/articles/cmkggzp653n9o?at_medium=RSS&at_campaign=rss": {
+    "title": "Шүүхийн шийдвэрийн дараа хойд хүү нь Сэр Ранульф Файнсыг хоёр жилийн дараа анх удаа ирж уулзав",
+    "summary": "Алекс Миллингтон-Коутс лхагва гарагт хийсэн айлчлалынхаа үеэр судлаачийг харсан \"маш сэтгэл хөдлөм\" мөчийг дүрсэлж байна."
+  },
+  "https://www.bbc.co.uk/news/articles/c6lyy0lzdee0o?at_medium=RSS&at_campaign=rss": {
+    "title": "Зул сарын баярын өмнөхөн эмнэлэгт хүргэгдсэн томуугийн тохиолдлууд багассан ч тоо нь өндөр хэвээр байна",
+    "summary": "Өнгөрсөн долоо хоногт 5,300 гаруй хүн томуугаар эмнэлэгт хэвтсэн бол Англид 2,000 гаруй хүн Ковидоор эмнэлэгт хэвтсэн байна."
+  },
+  "https://www.bbc.co.uk/news/articles/crq8lngkyzndo?at_medium=RSS&at_campaign=rss": {
+    "title": "Хүүхдүүдийг аврахын тулд Энэтхэгийн эрүүл мэндийн салбарын аварга компаниудтай тэмцэж буй эмч",
+    "summary": "Энэтхэгийн нэгэн хүүхдийн эмч хүчирхэг эмийн компаниудтай тэмцснээрээ олон нийтийн нэртэй зүтгэлтэн болжээ."
   }
 }
